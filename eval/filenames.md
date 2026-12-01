@@ -1,0 +1,647 @@
+# Bundle filenames
+
+Total files: 604
+
+| Type | Count |
+| --- | --- |
+| Category | 91 |
+| FishSpecies | 63 |
+| Guide | 1 |
+| GuideSection | 27 |
+| Ruling | 148 |
+| Territory | 264 |
+| index | 10 |
+
+## (root)
+
+- `index.md` — Knowledge base
+
+## brands
+
+- `index.md` — Brands
+
+## categories
+
+- `alcohol.md` — Alcoholic drinks
+- `aperitif.md` — Aperitifs
+- `arak.md` — Arak
+- `baking-tray.md` — Baking tray
+- `basic-products.md` — Basic products
+- `beer.md` — Beer
+- `bishul-nochri.md` — Bishul nochri
+- `bourbon.md` — Bourbon
+- `brandy.md` — Brandy and cognac
+- `bread.md` — Bread
+- `breakfast-cereal.md` — Breakfast cereal
+- `butter.md` — Butter
+- `cafe.md` — Café
+- `canned-mushrooms.md` — Canned mushrooms
+- `chai.md` — Indian chai
+- `cheese.md` — Cheese
+- `chocolate-spread.md` — Chocolate spread
+- `coffee-whitener.md` — Coffee whitener
+- `coffee.md` — Coffee
+- `cutlery.md` — Metal cutlery
+- `dairy.md` — Dairy
+- `dishwasher.md` — Dishwasher
+- `earthenware.md` — Earthenware, china and porcelain
+- `eating-out.md` — Eating out
+- `electric-hob.md` — Electric or ceramic hob
+- `electric-kettle.md` — Electric kettle
+- `fish.md` — Fish
+- `flavoured-beer.md` — Flavoured beer
+- `flights.md` — Flights and airports
+- `frozen-vegetables.md` — Frozen vegetables
+- `fruit-juice.md` — Fruit juice
+- `fruit-tea.md` — Fruit and herbal tea
+- `frying-pan.md` — Frying pan
+- `gas-hob.md` — Gas hob
+- `gin.md` — Gin
+- `glassware.md` — Glassware
+- `hard-boiled-eggs.md` — Hard-boiled eggs
+- `hard-cheese.md` — Hard cheese
+- `hotel-breakfast.md` — Hotel breakfast
+- `hotel-coffee-kit.md` — Hotel room coffee kit
+- `iced-coffee.md` — Iced coffee
+- `iced-tea.md` — Iced tea
+- `index.md` — Categories
+- `jam.md` — Jam
+- `kitchen-kashering.md` — Kashering a holiday kitchen
+- `liqueur.md` — Liqueur
+- `metal-utensils.md` — Metal utensils
+- `microwave.md` — Microwave
+- `milk.md` — Milk
+- `ouzo.md` — Ouzo and sirtaki
+- `oven.md` — Oven
+- `pasta.md` — Pasta
+- `plastic-utensils.md` — Plastic utensils
+- `restaurant.md` — Vegetarian restaurant
+- `rum.md` — Rum
+- `shabbat-candles-kiddush.md` — Shabbat candles and kiddush in a hotel
+- `shabbat-carrying.md` — Carrying on Shabbat
+- `shabbat-cruise.md` — Sailing and cruises on Shabbat
+- `shabbat-elevator.md` — Elevators and escalators on Shabbat
+- `shabbat-flight.md` — Flying on Shabbat
+- `shabbat-friday-travel.md` — Travel on Friday before Shabbat
+- `shabbat-hot-water.md` — Hot water in a hotel on Shabbat
+- `shabbat-hotel-checkout.md` — Leaving the hotel on Shabbat
+- `shabbat-hotel-dining.md` — Hotel dining rooms and restaurants on Shabbat
+- `shabbat-hotel-eruv.md` — Carrying inside a hotel (eruv chatzerot)
+- `shabbat-hotel-room.md` — Entering the hotel room on Shabbat
+- `shabbat-hotel.md` — Shabbat in a hotel or holiday flat
+- `shabbat-journeys.md` — Travel on Friday and Shabbat
+- `shabbat-museums.md` — Museums and exhibitions on Shabbat
+- `shabbat-outings.md` — Outings and sightseeing on Shabbat
+- `shabbat-public-transport.md` — Public transport on Shabbat
+- `shabbat-sensors.md` — Sensors and automatic doors on Shabbat
+- `shabbat-swimming.md` — Swimming and water on Shabbat
+- `shabbat-tourist-sites.md` — Tourist sites on Shabbat
+- `shabbat-travel.md` — Shabbat while travelling
+- `shabbat-weekday-matters.md` — Shops, markets and timetables on Shabbat
+- `sink.md` — Sink
+- `smoked-salmon.md` — Smoked salmon
+- `soft-cheese.md` — Soft cheese
+- `soft-drinks.md` — Soft drinks
+- `soy-milk.md` — Soy milk
+- `tahini.md` — Raw tahini
+- `tea.md` — Tea
+- `tequila.md` — Tequila
+- `toaster.md` — Toaster
+- `tortilla.md` — Tortilla
+- `utensils-with-handles.md` — Utensils with handles
+- `vegetables.md` — Vegetables and salads
+- `vodka.md` — Vodka
+- `whisky.md` — Whisky
+- `wine.md` — Wine
+- `yogurt.md` — Yogurt
+
+## fish
+
+- `fish-albula.md` — Albula
+- `fish-anabas.md` — Anabas
+- `fish-anchovy.md` — Anchovy
+- `fish-atlantic-salmon.md` — Salmon
+- `fish-bass.md` — Bass and sea bass
+- `fish-black-bass.md` — Black bass
+- `fish-black-cod.md` — Black cod
+- `fish-brill.md` — Brill
+- `fish-buffalo-fish.md` — Buffalo fish and suckers
+- `fish-cod.md` — Cod
+- `fish-dab.md` — Dab and halibut
+- `fish-fingerfin.md` — Fingerfin
+- `fish-flagfin.md` — Flagfin
+- `fish-flying-gurnard.md` — Flying gurnard
+- `fish-garfish.md` — Garfish
+- `fish-goldeye.md` — Goldeye and mooneye
+- `fish-green-mackerel.md` — Green, blue and golden mackerel
+- `fish-grouper.md` — Grouper
+- `fish-herring-smelt.md` — Herring smelt
+- `fish-indian-driftfish.md` — Indian driftfish
+- `fish-leerfish.md` — Leerfish
+- `fish-mackerel-round-scad.md` — Mackerel scad (round scad)
+- `fish-marlin.md` — Marlin
+- `fish-merlan.md` — Merlan
+- `fish-milkfish.md` — Milkfish
+- `fish-moonfish.md` — Moonfish
+- `fish-needlefish.md` — Needlefish
+- `fish-ocean-whitefish.md` — Ocean whitefish
+- `fish-pike.md` — Pike
+- `fish-pompano.md` — Pompano
+- `fish-queenfish.md` — Queenfish
+- `fish-red-drum.md` — Red drum
+- `fish-red-snapper.md` — Red snapper
+- `fish-redfin.md` — Redfin (European perch)
+- `fish-redfish.md` — Redfish
+- `fish-rock-bass.md` — Rock bass
+- `fish-ruff.md` — Ruff
+- `fish-sailfish.md` — Sailfish
+- `fish-sea-carp.md` — Sea carp
+- `fish-shad.md` — Shad
+- `fish-silver-carp.md` — Silver carp
+- `fish-smallmouth-bass.md` — Smallmouth bass
+- `fish-smelt.md` — Smelt
+- `fish-snapper.md` — Snapper
+- `fish-spanish-mackerel.md` — Spanish mackerel
+- `fish-spider-fish.md` — Spider fish
+- `fish-st-peters-fish.md` — St. Peter's fish
+- `fish-sturgeon.md` — Sturgeon
+- `fish-sucker.md` — Sucker
+- `fish-sunfish.md` — Sunfish
+- `fish-surgeonfish.md` — Surgeonfish
+- `fish-tilapia-cichlids.md` — Tilapia and cichlids
+- `fish-tilapia.md` — Tilapia
+- `fish-tilefish.md` — Tilefish
+- `fish-trout.md` — Trout
+- `fish-tuna.md` — Tuna
+- `fish-victoria-perch.md` — Victoria perch
+- `fish-white-bass.md` — White bass
+- `fish-whitebait.md` — Whitebait
+- `fish-whitefish.md` — Whitefish
+- `fish-whiting.md` — Whiting
+- `fish-wolf-herring.md` — Wolf herring
+- `fish-yellowtail.md` — Yellowtail
+- `index.md` — Fish species
+
+## guides
+
+- `getting-started.md` — How this knowledge base is organised
+- `guide-adding-brands.md` — How to add a brand
+- `guide-adding-ingredients.md` — How to add an ingredient
+- `guide-adding-kosher-symbols.md` — How to add a kosher symbol
+- `guide-adding-pictures.md` — How to add pictures
+- `guide-adding-products.md` — How to add a product
+- `guide-alcohol-beer.md` — Beer: ingredients and kashrut concerns
+- `guide-alcohol-liqueur.md` — Liqueurs: how they are made
+- `guide-alcohol-overview.md` — Alcoholic drinks: three groups
+- `guide-alcohol-rum.md` — Rum: white and dark
+- `guide-alcohol-tequila.md` — Tequila: what it is and its four kinds
+- `guide-alcohol-vodka.md` — Vodka: what it is made from
+- `guide-alcohol-whisky.md` — Whisky: why wine casks raise a question
+- `guide-bread-ingredients.md` — Why the ingredients of bread matter
+- `guide-dairy-butter.md` — Butter: how it is made and why it may be permitted
+- `guide-dairy-cheese.md` — Cheese: the prohibition of cheese of non-Jews
+- `guide-dairy-milk.md` — Milk abroad: chalav yisrael and chalav stam
+- `guide-eating-out-coffee.md` — Coffee: how it is made and why it is permitted
+- `guide-eating-out-tea.md` — Tea: how it is made and its kinds
+- `guide-eating-out-vegetarian.md` — Vegetarian restaurants: why 'vegetarian' does not mean kosher
+- `guide-fish-identification.md` — Fish: how to identify a kosher fish
+- `guide-flights-airports.md` — Kashrut on flights and at airports
+- `guide-intro-bishul-nochri.md` — Bishul nochri: why the guide explains it
+- `guide-intro-keeping-kosher-abroad.md` — How to keep kosher abroad
+- `guide-intro-organising.md` — Getting organised before the trip
+- `guide-intro-preface.md` — Preface to the guide
+- `guide-kashering-holiday-kitchen.md` — Kashering a holiday rental kitchen: why and how much
+- `guide-shabbat-intro.md` — Shabbat abroad: introduction to Part 2
+- `index.md` — Guides
+
+## ingredients
+
+- `index.md` — Ingredients
+
+## products
+
+- `index.md` — Products
+
+## rulings
+
+- `alcohol-global.md` — Alcoholic drinks, worldwide
+- `aperitif-global.md` — Aperitifs, worldwide
+- `arak-global.md` — Arak, worldwide
+- `baking-tray-global.md` — Baking tray, worldwide
+- `beer-africa.md` — Beer in Africa
+- `beer-arab-countries.md` — Beer in Arab countries
+- `beer-australia.md` — Beer in Australia
+- `beer-canada.md` — Beer in Canada
+- `beer-china.md` — Beer in China
+- `beer-europe.md` — Beer in Europe
+- `beer-far-east.md` — Beer in the Far East
+- `beer-finland.md` — Beer in Finland
+- `beer-global.md` — Beer, worldwide
+- `beer-india.md` — Beer in India
+- `beer-japan.md` — Beer in Japan
+- `beer-latin-america.md` — Beer in Latin America
+- `beer-new-zealand.md` — Beer in New Zealand
+- `beer-papua-new-guinea.md` — Beer in Papua New Guinea
+- `beer-russia.md` — Beer in Russia
+- `beer-south-africa.md` — Beer in South Africa
+- `beer-sweden.md` — Beer in Sweden
+- `beer-turkey.md` — Beer in Turkey
+- `beer-united-states.md` — Beer in the United States
+- `bishul-nochri-global.md` — Bishul nochri, worldwide
+- `bourbon-global.md` — Bourbon, worldwide
+- `brandy-global.md` — Brandy and cognac, worldwide
+- `bread-austria.md` — Bread in Austria
+- `bread-central-and-south-america.md` — Bread in Central and South America
+- `bread-croatia.md` — Bread in Croatia
+- `bread-czechia.md` — Bread in Czechia
+- `bread-egypt.md` — Bread in Egypt
+- `bread-france.md` — Bread in France
+- `bread-georgia.md` — Bread in Georgia
+- `bread-germany.md` — Bread in Germany
+- `bread-global.md` — Bread, worldwide
+- `bread-greece.md` — Bread in Greece
+- `bread-india.md` — Bread in India
+- `bread-italy.md` — Bread in Italy
+- `bread-jordan.md` — Bread in Jordan
+- `bread-mexico.md` — Bread in Mexico
+- `bread-norway.md` — Bread in Norway
+- `bread-poland.md` — Bread in Poland
+- `bread-portugal.md` — Bread in Portugal
+- `bread-russia.md` — Bread in Russia
+- `bread-spain.md` — Bread in Spain
+- `bread-switzerland.md` — Bread in Switzerland
+- `bread-turkey.md` — Bread in Turkey
+- `bread-united-kingdom.md` — Bread in the United Kingdom
+- `breakfast-cereal-global.md` — Breakfast cereal, worldwide
+- `butter-australia.md` — Butter in Australia
+- `butter-canada.md` — Butter in Canada
+- `butter-europe.md` — Butter in Europe
+- `butter-global.md` — Butter, worldwide
+- `butter-new-zealand.md` — Butter in New Zealand
+- `butter-russia.md` — Butter in Russia
+- `butter-south-america.md` — Butter in South America
+- `butter-united-states.md` — Butter in the United States
+- `canned-mushrooms-global.md` — Canned mushrooms, worldwide
+- `chai-india.md` — Indian chai in India
+- `cheese-global.md` — Cheese, worldwide
+- `chocolate-spread-global.md` — Chocolate spread, worldwide
+- `coffee-global.md` — Coffee, worldwide
+- `cutlery-global.md` — Metal cutlery, worldwide
+- `dishwasher-global.md` — Dishwasher, worldwide
+- `earthenware-global.md` — Earthenware, china and porcelain, worldwide
+- `electric-hob-global.md` — Electric or ceramic hob, worldwide
+- `electric-kettle-global.md` — Electric kettle, worldwide
+- `fish-global.md` — Fish, worldwide
+- `flavoured-beer-global.md` — Flavoured beer, worldwide
+- `flights-global.md` — Flights and airports, worldwide
+- `frozen-vegetables-global.md` — Frozen vegetables, worldwide
+- `fruit-juice-global.md` — Fruit juice, worldwide
+- `fruit-tea-global.md` — Fruit and herbal tea, worldwide
+- `frying-pan-global.md` — Frying pan, worldwide
+- `gas-hob-global.md` — Gas hob, worldwide
+- `gin-global.md` — Gin, worldwide
+- `glassware-global.md` — Glassware, worldwide
+- `hard-boiled-eggs-global.md` — Hard-boiled eggs, worldwide
+- `hard-cheese-global.md` — Hard cheese, worldwide
+- `hotel-breakfast-global.md` — Hotel breakfast, worldwide
+- `hotel-coffee-kit-global.md` — Hotel room coffee kit, worldwide
+- `iced-coffee-global.md` — Iced coffee, worldwide
+- `iced-tea-global.md` — Iced tea, worldwide
+- `index.md` — Rulings
+- `jam-global.md` — Jam, worldwide
+- `kitchen-kashering-global.md` — Kashering a holiday kitchen, worldwide
+- `liqueur-global.md` — Liqueur, worldwide
+- `metal-utensils-global.md` — Metal utensils, worldwide
+- `microwave-global.md` — Microwave, worldwide
+- `milk-africa.md` — Milk in Africa
+- `milk-arab-countries.md` — Milk in the Arab countries
+- `milk-australia.md` — Milk in Australia
+- `milk-canada.md` — Milk in Canada
+- `milk-central-and-south-america.md` — Milk in Central and South America
+- `milk-china.md` — Milk in China
+- `milk-eastern-europe.md` — Milk in Eastern Europe
+- `milk-eu.md` — Milk in the European Union
+- `milk-europe.md` — Milk in Europe
+- `milk-far-east.md` — Milk in the Far East
+- `milk-former-ussr-europe.md` — Milk in the European former Soviet states
+- `milk-india.md` — Milk in India
+- `milk-mexico.md` — Milk in Mexico
+- `milk-new-zealand.md` — Milk in New Zealand
+- `milk-papua-new-guinea.md` — Milk in Papua New Guinea
+- `milk-russia-and-cis.md` — Milk in the Russia and the CIS
+- `milk-russia.md` — Milk in Russia
+- `milk-south-africa.md` — Milk in South Africa
+- `milk-south-america.md` — Milk in South America
+- `milk-united-states.md` — Milk in the United States
+- `ouzo-global.md` — Ouzo and sirtaki, worldwide
+- `oven-global.md` — Oven, worldwide
+- `pasta-global.md` — Pasta, worldwide
+- `plastic-utensils-global.md` — Plastic utensils, worldwide
+- `restaurant-global.md` — Vegetarian restaurant, worldwide
+- `rum-global.md` — Rum, worldwide
+- `shabbat-candles-kiddush-global.md` — Shabbat candles and kiddush in a hotel, worldwide
+- `shabbat-carrying-global.md` — Carrying on Shabbat, worldwide
+- `shabbat-cruise-global.md` — Ships and cruises on Shabbat, worldwide
+- `shabbat-elevator-global.md` — Elevators and escalators on Shabbat, worldwide
+- `shabbat-flight-global.md` — Flying on Shabbat, worldwide
+- `shabbat-friday-travel-global.md` — Travel on Friday before Shabbat, worldwide
+- `shabbat-hot-water-global.md` — Hot water in a hotel on Shabbat, worldwide
+- `shabbat-hotel-checkout-global.md` — Leaving the hotel on Shabbat, worldwide
+- `shabbat-hotel-dining-global.md` — Hotel dining rooms and restaurants on Shabbat, worldwide
+- `shabbat-hotel-eruv-global.md` — Carrying inside a hotel on Shabbat (eruv chatzerot), worldwide
+- `shabbat-hotel-room-global.md` — Entering the hotel room on Shabbat, worldwide
+- `shabbat-journeys-global.md` — Travel on Friday and Shabbat, worldwide
+- `shabbat-museums-global.md` — Museums and exhibitions on Shabbat, worldwide
+- `shabbat-outings-global.md` — Outings on Shabbat, worldwide
+- `shabbat-public-transport-global.md` — Public transport on Shabbat, worldwide
+- `shabbat-sensors-global.md` — Sensors and automatic doors on Shabbat, worldwide
+- `shabbat-swimming-global.md` — Swimming and water on Shabbat, worldwide
+- `shabbat-tourist-sites-global.md` — Tourist sites on Shabbat, worldwide
+- `shabbat-travel-global.md` — Shabbat while travelling, worldwide
+- `shabbat-weekday-matters-global.md` — Shops, markets and timetables on Shabbat, worldwide
+- `sink-global.md` — Sink, worldwide
+- `smoked-salmon-global.md` — Smoked salmon, worldwide
+- `soft-cheese-global.md` — Soft cheese, worldwide
+- `soy-milk-global.md` — Soy milk, worldwide
+- `tahini-global.md` — Raw tahini, worldwide
+- `tea-global.md` — Tea, worldwide
+- `tequila-global.md` — Tequila, worldwide
+- `toaster-global.md` — Toaster, worldwide
+- `tortilla-latin-america.md` — Tortilla in Latin America
+- `utensils-with-handles-global.md` — Utensils with handles, worldwide
+- `vodka-global.md` — Vodka, worldwide
+- `whisky-global.md` — Whisky, worldwide
+- `wine-global.md` — Wine, worldwide
+- `yogurt-global.md` — Yogurt, worldwide
+
+## symbols
+
+- `index.md` — Kosher symbols
+
+## territories
+
+- `afghanistan.md` — Afghanistan
+- `africa.md` — Africa
+- `aland-islands.md` — Åland Islands
+- `albania.md` — Albania
+- `algeria.md` — Algeria
+- `american-samoa.md` — American Samoa
+- `andorra.md` — Andorra
+- `angola.md` — Angola
+- `anguilla.md` — Anguilla
+- `antarctica.md` — Antarctica
+- `antigua-and-barbuda.md` — Antigua and Barbuda
+- `arab-countries.md` — Arab countries
+- `argentina.md` — Argentina
+- `armenia.md` — Armenia
+- `aruba.md` — Aruba
+- `asia.md` — Asia
+- `australia.md` — Australia
+- `austria.md` — Austria
+- `azerbaijan.md` — Azerbaijan
+- `bahamas.md` — Bahamas
+- `bahrain.md` — Bahrain
+- `bangladesh.md` — Bangladesh
+- `barbados.md` — Barbados
+- `belarus.md` — Belarus
+- `belgium.md` — Belgium
+- `belize.md` — Belize
+- `benin.md` — Benin
+- `bermuda.md` — Bermuda
+- `bhutan.md` — Bhutan
+- `bolivia.md` — Bolivia
+- `bosnia-and-herzegovina.md` — Bosnia and Herzegovina
+- `botswana.md` — Botswana
+- `bouvet-island.md` — Bouvet Island
+- `brazil.md` — Brazil
+- `british-indian-ocean-territory.md` — British Indian Ocean Territory
+- `british-virgin-islands.md` — British Virgin Islands
+- `brunei.md` — Brunei
+- `bulgaria.md` — Bulgaria
+- `burkina-faso.md` — Burkina Faso
+- `burundi.md` — Burundi
+- `cambodia.md` — Cambodia
+- `cameroon.md` — Cameroon
+- `canada.md` — Canada
+- `cape-verde.md` — Cape Verde
+- `caribbean-netherlands.md` — Caribbean Netherlands
+- `cayman-islands.md` — Cayman Islands
+- `central-african-republic.md` — Central African Republic
+- `central-and-south-america.md` — Central and South America
+- `chad.md` — Chad
+- `chile.md` — Chile
+- `china.md` — China
+- `christmas-island.md` — Christmas Island
+- `cocos-islands.md` — Cocos (Keeling) Islands
+- `colombia.md` — Colombia
+- `comoros.md` — Comoros
+- `cook-islands.md` — Cook Islands
+- `costa-rica.md` — Costa Rica
+- `cote-d-ivoire.md` — Côte d'Ivoire
+- `croatia.md` — Croatia
+- `cuba.md` — Cuba
+- `curacao.md` — Curaçao
+- `cyprus.md` — Cyprus
+- `czechia.md` — Czechia
+- `democratic-republic-of-the-congo.md` — Democratic Republic of the Congo
+- `denmark.md` — Denmark
+- `djibouti.md` — Djibouti
+- `dominica.md` — Dominica
+- `dominican-republic.md` — Dominican Republic
+- `eastern-europe.md` — Eastern Europe
+- `ecuador.md` — Ecuador
+- `egypt.md` — Egypt
+- `el-salvador.md` — El Salvador
+- `equatorial-guinea.md` — Equatorial Guinea
+- `eritrea.md` — Eritrea
+- `estonia.md` — Estonia
+- `eswatini.md` — Eswatini
+- `ethiopia.md` — Ethiopia
+- `eu.md` — European Union
+- `europe.md` — Europe
+- `falkland-islands.md` — Falkland Islands
+- `far-east.md` — Far East
+- `faroe-islands.md` — Faroe Islands
+- `fiji.md` — Fiji
+- `finland.md` — Finland
+- `former-ussr-europe.md` — European former Soviet states
+- `france.md` — France
+- `french-guiana.md` — French Guiana
+- `french-polynesia.md` — French Polynesia
+- `french-southern-territories.md` — French Southern Territories
+- `gabon.md` — Gabon
+- `gambia.md` — Gambia
+- `georgia.md` — Georgia
+- `germany.md` — Germany
+- `ghana.md` — Ghana
+- `gibraltar.md` — Gibraltar
+- `global.md` — Global
+- `greece.md` — Greece
+- `greenland.md` — Greenland
+- `grenada.md` — Grenada
+- `guadeloupe.md` — Guadeloupe
+- `guam.md` — Guam
+- `guatemala.md` — Guatemala
+- `guernsey.md` — Guernsey
+- `guinea-bissau.md` — Guinea-Bissau
+- `guinea.md` — Guinea
+- `guyana.md` — Guyana
+- `haiti.md` — Haiti
+- `heard-island-and-mcdonald-islands.md` — Heard Island and McDonald Islands
+- `honduras.md` — Honduras
+- `hong-kong.md` — Hong Kong
+- `hungary.md` — Hungary
+- `iceland.md` — Iceland
+- `index.md` — Territories
+- `india.md` — India
+- `indonesia.md` — Indonesia
+- `iran.md` — Iran
+- `iraq.md` — Iraq
+- `ireland.md` — Ireland
+- `isle-of-man.md` — Isle of Man
+- `israel.md` — Israel
+- `italy.md` — Italy
+- `jamaica.md` — Jamaica
+- `japan.md` — Japan
+- `jersey.md` — Jersey
+- `jordan.md` — Jordan
+- `kazakhstan.md` — Kazakhstan
+- `kenya.md` — Kenya
+- `kiribati.md` — Kiribati
+- `kuwait.md` — Kuwait
+- `kyrgyzstan.md` — Kyrgyzstan
+- `laos.md` — Laos
+- `latin-america.md` — Latin America
+- `latvia.md` — Latvia
+- `lebanon.md` — Lebanon
+- `lesotho.md` — Lesotho
+- `liberia.md` — Liberia
+- `libya.md` — Libya
+- `liechtenstein.md` — Liechtenstein
+- `lithuania.md` — Lithuania
+- `luxembourg.md` — Luxembourg
+- `macao.md` — Macao
+- `madagascar.md` — Madagascar
+- `malawi.md` — Malawi
+- `malaysia.md` — Malaysia
+- `maldives.md` — Maldives
+- `mali.md` — Mali
+- `malta.md` — Malta
+- `marshall-islands.md` — Marshall Islands
+- `martinique.md` — Martinique
+- `mauritania.md` — Mauritania
+- `mauritius.md` — Mauritius
+- `mayotte.md` — Mayotte
+- `mexico.md` — Mexico
+- `micronesia.md` — Micronesia
+- `moldova.md` — Moldova
+- `monaco.md` — Monaco
+- `mongolia.md` — Mongolia
+- `montenegro.md` — Montenegro
+- `montserrat.md` — Montserrat
+- `morocco.md` — Morocco
+- `mozambique.md` — Mozambique
+- `myanmar.md` — Myanmar
+- `namibia.md` — Namibia
+- `nauru.md` — Nauru
+- `nepal.md` — Nepal
+- `netherlands.md` — Netherlands
+- `new-caledonia.md` — New Caledonia
+- `new-zealand.md` — New Zealand
+- `nicaragua.md` — Nicaragua
+- `niger.md` — Niger
+- `nigeria.md` — Nigeria
+- `niue.md` — Niue
+- `norfolk-island.md` — Norfolk Island
+- `north-america.md` — North America
+- `north-korea.md` — North Korea
+- `north-macedonia.md` — North Macedonia
+- `northern-mariana-islands.md` — Northern Mariana Islands
+- `norway.md` — Norway
+- `oceania.md` — Oceania
+- `oman.md` — Oman
+- `pakistan.md` — Pakistan
+- `palau.md` — Palau
+- `palestinian-territories.md` — Palestinian Territories
+- `panama.md` — Panama
+- `papua-new-guinea.md` — Papua New Guinea
+- `paraguay.md` — Paraguay
+- `peru.md` — Peru
+- `philippines.md` — Philippines
+- `pitcairn.md` — Pitcairn
+- `poland.md` — Poland
+- `portugal.md` — Portugal
+- `puerto-rico.md` — Puerto Rico
+- `qatar.md` — Qatar
+- `republic-of-the-congo.md` — Republic of the Congo
+- `reunion.md` — Réunion
+- `romania.md` — Romania
+- `russia-and-cis.md` — Russia and the CIS
+- `russia.md` — Russia
+- `rwanda.md` — Rwanda
+- `saint-barthelemy.md` — Saint Barthélemy
+- `saint-helena.md` — Saint Helena, Ascension and Tristan da Cunha
+- `saint-kitts-and-nevis.md` — Saint Kitts and Nevis
+- `saint-lucia.md` — Saint Lucia
+- `saint-martin.md` — Saint Martin
+- `saint-pierre-and-miquelon.md` — Saint Pierre and Miquelon
+- `saint-vincent-and-the-grenadines.md` — Saint Vincent and the Grenadines
+- `samoa.md` — Samoa
+- `san-marino.md` — San Marino
+- `sao-tome-and-principe.md` — Sao Tome and Principe
+- `saudi-arabia.md` — Saudi Arabia
+- `senegal.md` — Senegal
+- `serbia.md` — Serbia
+- `seychelles.md` — Seychelles
+- `sierra-leone.md` — Sierra Leone
+- `singapore.md` — Singapore
+- `sint-maarten.md` — Sint Maarten
+- `slovakia.md` — Slovakia
+- `slovenia.md` — Slovenia
+- `solomon-islands.md` — Solomon Islands
+- `somalia.md` — Somalia
+- `south-africa.md` — South Africa
+- `south-america.md` — South America
+- `south-georgia.md` — South Georgia and the South Sandwich Islands
+- `south-korea.md` — South Korea
+- `south-sudan.md` — South Sudan
+- `spain.md` — Spain
+- `sri-lanka.md` — Sri Lanka
+- `sudan.md` — Sudan
+- `suriname.md` — Suriname
+- `svalbard-and-jan-mayen.md` — Svalbard and Jan Mayen
+- `sweden.md` — Sweden
+- `switzerland.md` — Switzerland
+- `syria.md` — Syria
+- `taiwan.md` — Taiwan
+- `tajikistan.md` — Tajikistan
+- `tanzania.md` — Tanzania
+- `thailand.md` — Thailand
+- `timor-leste.md` — Timor-Leste
+- `togo.md` — Togo
+- `tokelau.md` — Tokelau
+- `tonga.md` — Tonga
+- `trinidad-and-tobago.md` — Trinidad and Tobago
+- `tunisia.md` — Tunisia
+- `turkey.md` — Turkey
+- `turkmenistan.md` — Turkmenistan
+- `turks-and-caicos-islands.md` — Turks and Caicos Islands
+- `tuvalu.md` — Tuvalu
+- `uganda.md` — Uganda
+- `ukraine.md` — Ukraine
+- `united-arab-emirates.md` — United Arab Emirates
+- `united-kingdom.md` — United Kingdom
+- `united-states.md` — United States
+- `uruguay.md` — Uruguay
+- `us-minor-outlying-islands.md` — United States Minor Outlying Islands
+- `us-virgin-islands.md` — US Virgin Islands
+- `uzbekistan.md` — Uzbekistan
+- `vanuatu.md` — Vanuatu
+- `vatican-city.md` — Vatican City
+- `venezuela.md` — Venezuela
+- `vietnam.md` — Vietnam
+- `wallis-and-futuna.md` — Wallis and Futuna
+- `western-sahara.md` — Western Sahara
+- `yemen.md` — Yemen
+- `zambia.md` — Zambia
+- `zimbabwe.md` — Zimbabwe

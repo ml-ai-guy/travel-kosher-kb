@@ -85,6 +85,10 @@ link-rulings:
 check-graph:
     cd tools && uv run python -m kb.graph ..
 
+# Write eval/filenames.md: every file under bundle/ by folder, with titles and counts per type.
+filenames:
+    cd tools && uv run python -m kb.filenames ..
+
 okf-check:
     just okf check bundle --base origin/main
 
