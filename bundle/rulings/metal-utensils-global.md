@@ -26,4 +26,12 @@ Also known as: כלי מתכת, Metal utensils, סירים, pots, métal, metal,
 - [Global](../territories/global.md)
 - [Metal utensils](../categories/metal-utensils.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 29.

@@ -28,4 +28,12 @@ Also known as: כלי פלסטיק, Plastic utensils, plastic, plastique, plást
 - [Global](../territories/global.md)
 - [Plastic utensils](../categories/plastic-utensils.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 29.

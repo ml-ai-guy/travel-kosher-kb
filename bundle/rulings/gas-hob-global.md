@@ -30,4 +30,12 @@ Also known as: כיריים של גז, Gas hob, gas stove, gas cooktop, plaque a
 - [Global](../territories/global.md)
 - [Gas hob](../categories/gas-hob.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 30.

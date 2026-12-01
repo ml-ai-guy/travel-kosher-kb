@@ -35,4 +35,12 @@ Also known as: כלי חרס, Earthenware, china and porcelain, חרסינה ו�
 - [Global](../territories/global.md)
 - [Earthenware, china and porcelain](../categories/earthenware.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 29.

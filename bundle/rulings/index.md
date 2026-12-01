@@ -65,7 +65,7 @@
 * [Frozen vegetables, worldwide](frozen-vegetables-global.md) - Frozen vegetables of all kinds, but not frozen chips (fries). On the guide's list of basic products that can mostly be bought without supervision in most countries.
 * [Fruit and herbal tea, worldwide](fruit-tea-global.md) - Flavoured tea and fruit tea may not be drunk without kosher supervision: many 'teas' are made of mint, fruit and herbs, flavour extracts are added (Earl Grey has bergamot oil), and the author saw brandy sprayed on leaves before bagging.
 * [Fruit juice, worldwide](fruit-juice-global.md) - Fresh juices only, after checking there is no added grape juice. On the guide's list of basic products that can mostly be bought without supervision in most countries.
-* [Frying pan, worldwide](frying-pan-global.md) - A frying pan needs libun (boiling suffices in pressing need); the custom is not to kasher one, so bring one from home.
+* [Frying pan, worldwide](frying-pan-global.md) - A frying pan needs libun (boiling suffices in pressing need); the custom is not to kasher one; libun is usually impractical, so bring one from home or use new or disposable pans.
 * [Gas hob, worldwide](gas-hob-global.md) - A gas hob strictly needs no kashering, since people cook meat and dairy on it at home too; one may wrap it in aluminium foil.
 * [Gin, worldwide](gin-global.md) - Gin is on the guide's list of drinks kosher without supervision.
 * [Glassware, worldwide](glassware-global.md) - Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling.
@@ -84,8 +84,9 @@
 * [Iced tea, worldwide](iced-tea-global.md) - Soft drinks called iced tea need kosher certification because of their many ingredients; the guide's diagram lists iced tea of all kinds as forbidden without it.
 * [Indian chai in India](chai-india.md) - Indian chai with milk is permitted in India only.
 * [Jam, worldwide](jam-global.md) - Jams, but not red ones, after checking they contain no grape juice. On the guide's list of basic products that can mostly be bought without supervision in most countries.
+* [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md) - How utensils are kashered, by how they are used ('as it absorbs, so it expels'): cold use needs only washing (but food kept over 24 hours or a knife used for sharp food needs kashering); hot use off the fire needs hagalah in a second vessel of boiling water; utensils reached by pouring need pouring; direct fire without liquid needs libun, impractical, so bring new or disposable utensils; the utensil must be clean; how to do hagalah in a holiday flat.
 * [Liqueur, worldwide](liqueur-global.md) - Liqueur is on the guide's list of drinks that need kosher supervision and may be dairy (Irish cream, egg liqueur): liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty.
-* [Metal cutlery, worldwide](cutlery-global.md) - Metal cutlery is kashered by boiling (hagalah).
+* [Metal cutlery, worldwide](cutlery-global.md) - Metal cutlery is kashered by boiling (hagalah); the chapter's rule for eating cutlery and bowls, used hot but not on the fire, is hagalah in a second vessel, and the water must be boiling.
 * [Metal utensils, worldwide](metal-utensils-global.md) - Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
 * [Microwave, worldwide](microwave-global.md) - A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
 * [Milk in Africa](milk-africa.md) - In African countries, except South Africa, the author holds that one may not drink milk that is not chalav yisrael.

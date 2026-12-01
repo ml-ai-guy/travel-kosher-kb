@@ -28,4 +28,12 @@ Also known as: תבנית אפייה, Baking tray, baking pan, plaque de cuisson
 - [Global](../territories/global.md)
 - [Baking tray](../categories/baking-tray.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 30.

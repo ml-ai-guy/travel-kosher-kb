@@ -28,4 +28,12 @@ Also known as: מיקרוגל, Microwave, micro-ondes, microondas, Mikrowelle
 - [Global](../territories/global.md)
 - [Microwave](../categories/microwave.md)
 
+## Broader ruling
+
+- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+
+## Background
+
+- [Kashering a holiday rental kitchen: why and how much](../guides/guide-kashering-holiday-kitchen.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 30.
