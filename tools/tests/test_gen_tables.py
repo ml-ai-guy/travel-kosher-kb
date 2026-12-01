@@ -284,7 +284,8 @@ def test_background_column_writes_links(tmp_path):
     link_rulings.link_all(bundle)
     e = load_entry(bundle / "rulings" / "rum-global.md")
     assert e.links["Background"][0].name == "getting-started.md"
-    assert e.sections["Background"].splitlines()[0] == "- [Getting started](../guides/getting-started.md)"
+    title = load_entry(bundle / "guides" / "getting-started.md").meta["title"]
+    assert e.sections["Background"].splitlines()[0] == f"- [{title}](../guides/getting-started.md)"
     assert list(e.sections)[-1] == "Background"
     assert "Background" not in load_entry(bundle / "rulings" / "gin-global.md").sections
 
