@@ -1,24 +1,28 @@
 # Rulings
 
+* [Alcoholic drinks, worldwide](alcohol-global.md) - As a rule, the alcoholic drinks that may be drunk without supervision are mainly 'clean drinks': made from one raw material plus water, with alcohol that does not come from grapes or wine.
 * [Aperitifs, worldwide](aperitif-global.md) - Aperitifs are on the guide's list of drinks that need kosher supervision.
 * [Arak, worldwide](arak-global.md) - Arak is on the guide's list of drinks that need kosher supervision.
 * [Baking tray, worldwide](baking-tray-global.md) - A baking tray cannot be kashered, but may be used after covering it on all sides with aluminium foil.
-* [Beer in Africa](beer-africa.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Africa](beer-africa.md) - Only imported beer is kosher without supervision in Africa: local beers should be avoided, but imported beers may be permitted.
 * [Beer in Arab countries](beer-arab-countries.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
 * [Beer in Australia](beer-australia.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
 * [Beer in Canada](beer-canada.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
 * [Beer in China](beer-china.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
-* [Beer in Europe](beer-europe.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Europe](beer-europe.md) - Plain beer without additives is kosher without supervision in Europe, where in most countries most wheat is sown before Pesach, so chadash is usually no problem (Sweden, Finland and Russia aside).
+* [Beer in Finland](beer-finland.md) - In Finland, as in other northern countries such as Sweden, Finland and Russia, most grain is sown after Pesach, so beer there raises a concern of chadash (new grain).
 * [Beer in India](beer-india.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
 * [Beer in Japan](beer-japan.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
 * [Beer in Latin America](beer-latin-america.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
 * [Beer in New Zealand](beer-new-zealand.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
 * [Beer in Papua New Guinea](beer-papua-new-guinea.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
-* [Beer in Russia](beer-russia.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Russia](beer-russia.md) - Plain beer without additives is kosher without supervision in Russia, but in northern countries such as Russia most grain is sown after Pesach, so there is a concern of chadash (new grain).
 * [Beer in South Africa](beer-south-africa.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
-* [Beer in the Far East](beer-far-east.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Sweden](beer-sweden.md) - In Sweden, as in other northern countries such as Sweden, Finland and Russia, most grain is sown after Pesach, so beer there raises a concern of chadash (new grain).
+* [Beer in the Far East](beer-far-east.md) - Only imported beer is kosher without supervision in the Far East: local beers should be avoided, but imported beers may be permitted.
 * [Beer in the United States](beer-united-states.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
 * [Beer in Turkey](beer-turkey.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer, worldwide](beer-global.md) - Beer made in a country with a developed brewing tradition, without added flavourings or other ingredients, is permitted, subject to chadash (on which most authorities are strict abroad too, though some arguments allow leniency, especially for beer); beer has no bishul nochri problem, but some countries make cheap beer with artificial ingredients such as isinglass or foam stabilisers.
 * [Bishul nochri, worldwide](bishul-nochri-global.md) - Food cooked by a non-Jew is rabbinically forbidden even when its ingredients and utensils are kosher, but only food not eaten raw and 'important' enough for a king's table, and not food made from kosher ingredients that still need preparation (soup powder, coffee, pasta) or processed afterwards without cooking (tahini, hummus), nor where a Jew took part in the cooking (for the Rema lighting or raising the fire, or lighting it from a Jew's flame; for the Shulchan Aruch acting on the food itself, though in factories, restaurants and hotels some let his followers rely on the Rema) while the food was not yet edible (Shulchan Aruch) or still improving (Rema, relied on in pressing need or great loss).
 * [Bourbon, worldwide](bourbon-global.md) - Bourbon is on the guide's list of drinks kosher without supervision.
 * [Brandy and cognac, worldwide](brandy-global.md) - Brandy and cognac are on the guide's list of drinks that need kosher supervision.
@@ -58,7 +62,7 @@
 * [Gin, worldwide](gin-global.md) - Gin is on the guide's list of drinks kosher without supervision.
 * [Glassware, worldwide](glassware-global.md) - Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling.
 * [Hard cheese, worldwide](hard-cheese-global.md) - Every hard or semi-hard cheese made with any curdling agent, animal or vegetable (including processed cheese, halloumi, mozzarella and salted cheeses), is rabbinically forbidden unless made under certified kosher supervision, even when all its ingredients are known to be kosher and even for authorities who permit milk of non-Jews.
-* [Liqueur, worldwide](liqueur-global.md) - Liqueur is on the guide's list of drinks that need kosher supervision.
+* [Liqueur, worldwide](liqueur-global.md) - Liqueur is on the guide's list of drinks that need kosher supervision: liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty.
 * [Metal cutlery, worldwide](cutlery-global.md) - Metal cutlery is kashered by boiling (hagalah).
 * [Metal utensils, worldwide](metal-utensils-global.md) - Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
 * [Microwave, worldwide](microwave-global.md) - A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
@@ -82,12 +86,13 @@
 * [Ouzo and sirtaki, worldwide](ouzo-global.md) - Ouzo and sirtaki are on the guide's list of drinks that need kosher supervision.
 * [Oven, worldwide](oven-global.md) - An oven is kashered at maximum heat for half an hour once clean; a pyrolytic oven runs its pyrolytic programme.
 * [Plastic utensils, worldwide](plastic-utensils-global.md) - Plastic utensils may be kashered by boiling, provided they have no cracks.
-* [Rum, worldwide](rum-global.md) - Rum is on the guide's list of drinks kosher without supervision.
+* [Rum, worldwide](rum-global.md) - Rum is on the guide's list of drinks kosher without supervision and most well-known brands (Bacardi, Captain Morgan) are considered kosher, but Negrita is not kosher, flavoured rum and rum-based drinks such as Breezer need kosher approval, and rum for Pesach needs special kosher supervision.
 * [Sink, worldwide](sink-global.md) - A sink is kashered by pouring boiling water over it, even an earthenware sink; Ashkenazim do it three times.
 * [Soft cheese, worldwide](soft-cheese-global.md) - Some authorities permit soft cheeses in time of need, but only after checking that the cheese has no other forbidden ingredients, since almost every soft cheese needs stabilisers that are not always kosher, so even Philadelphia, under OU supervision in most places, is not kosher everywhere.
-* [Tequila, worldwide](tequila-global.md) - Tequila made and bottled in Mexico only is on the guide's list of drinks kosher without supervision.
+* [Tequila, worldwide](tequila-global.md) - Tequila made and bottled in Mexico only (labelled puro agave and Hecho en Mexico) is on the guide's list of drinks kosher without supervision; Tequila Mixto, exported in tanks and bottled elsewhere, must not be drunk without kosher approval.
 * [Toaster, worldwide](toaster-global.md) - A toaster cannot be kashered.
 * [Utensils with handles, worldwide](utensils-with-handles-global.md) - Utensils with handles may be kashered when the handle is firmly attached with no crevice where food collects.
-* [Vodka, worldwide](vodka-global.md) - Vodka is on the guide's list of drinks that need kosher supervision.
-* [Whisky, worldwide](whisky-global.md) - Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision.
+* [Vodka, worldwide](vodka-global.md) - Vodka is on the guide's list of drinks that need kosher supervision: most premium brands are known to be kosher, but flavoured vodka needs kosher certification (Finlandia Blackcurrant, Cranberry and Lime are not kosher), cheap vodka may be fortified with wine alcohol, and all vodka needs special kosher-for-Pesach certification.
+* [Whisky, worldwide](whisky-global.md) - Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision, and the guide permits whisky aged in wine casks at all four levels: bourbon casks, sherry casks, special casks and double-matured or finished whisky.
+* [Wine, worldwide](wine-global.md) - Any drink made from the vine or containing alcohol from the vine or grape juice is rabbinically forbidden as stam yeinam (though not for benefit), and wine mixed into another drink is annulled only at one part in six (in food, one in sixty), which is the problem with many liqueurs, aperitifs and energy drinks fortified with wine or wine alcohol.
 * [Yogurt, worldwide](yogurt-global.md) - Yogurts are permitted depending on their ingredients.

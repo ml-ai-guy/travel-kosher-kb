@@ -1,5 +1,7 @@
 # Guides
 
+* [Alcoholic drinks: three groups](guide-alcohol-overview.md) - Introduction to the alcohol chapter: drinks fall into three groups, those forbidden, those that need kosher supervision and those permitted without it.
+* [Beer: ingredients and kashrut concerns](guide-alcohol-beer.md) - Beer is a 'clean drink' made of water, malt, hops and yeast; its kashrut concerns are chadash (new grain), bishul nochri and the additives.
 * [Bishul nochri: why the guide explains it](guide-intro-bishul-nochri.md) - Why the guide's introduction expands on bishul nochri (food cooked by a non-Jew): most Israelis rarely meet the problem, and its principles underlie later details.
 * [Butter: how it is made and why it may be permitted](guide-dairy-butter.md) - How butter is made without an added curdling agent, and the authorities' reasons for treating butter of non-Jews like milk rather than cheese, especially pasteurised butter.
 * [Cheese: the prohibition of cheese of non-Jews](guide-dairy-cheese.md) - Background to the cheese rulings: the two questions (cheese of non-Jews and ingredients), the history of animal rennet, how hard and soft cheeses are made, and the authorities' debate on soft cheeses.
@@ -7,6 +9,11 @@
 * [Getting started](getting-started.md) - Replace this example with your first document.
 * [How to keep kosher abroad](guide-intro-keeping-kosher-abroad.md) - Introduction to the food-kashrut part of the guide by Rabbi Oren Duvdevani: why kashrut abroad is hard for Israelis, the questions it raises, and a diagram of the topics involved.
 * [Kashrut on flights and at airports](guide-flights-airports.md) - Introduction to the flights chapter: plan ahead for long flights and stopovers, remember that not every airport shop or duty-free product in Israel is kosher, and bring kosher snacks when flying with small children.
+* [Liqueurs: how they are made](guide-alcohol-liqueur.md) - Liqueurs are made from fruit or herbs with added distilled alcohol, in Europe often from surplus wine, and some are dairy (Irish cream, egg liqueur).
 * [Milk abroad: chalav yisrael and chalav stam](guide-dairy-milk.md) - Why the sages forbade milk milked by a non-Jew, the lenient view that milk may be relied on where non-kosher milk is not mixed in or the state supervises it (chalav stam), the strict view, and the author's view that a family with children may rely on the lenient one.
 * [Preface to the guide](guide-intro-preface.md) - The Tzohar rabbis' preface to the second, expanded edition: why the guide was written, how it is laid out, whose rulings it follows, and the advice to consult one's own rabbi.
+* [Rum: white and dark](guide-alcohol-rum.md) - Rum is fermented and distilled from sugar-cane molasses: white rum for cocktails, mainly from the Spanish Caribbean, and dark rum drunk straight, from the French and Dutch Caribbean.
+* [Tequila: what it is and its four kinds](guide-alcohol-tequila.md) - What may be called tequila (made in Jalisco, at least 51% agave, 35–49% alcohol, distillery number and council seal) and its four kinds: Blanco, Oro, Reposado and Añejo.
+* [Vodka: what it is made from](guide-alcohol-vodka.md) - Background on vodka: once simple and cheap, now a premium drink, made mostly from wheat or barley (Absolut, Grey Goose, Van Gogh) and a few from potatoes or rye (Chopin, Wyborowa), so it may be chametz on Pesach.
+* [Whisky: why wine casks raise a question](guide-alcohol-whisky.md) - Whisky law forbids mixing in other ingredients; the kashrut question arises from ageing whisky in casks that held non-kosher wine.
 * [Why the ingredients of bread matter](guide-bread-ingredients.md) - Background to the bread chapter: industrial bread uses ingredients that may be non-kosher, such as animal fat, greased tins, added milk, emulsifiers (E420–E475), raising agents and enzyme-based improvers with ascorbic acid (E300).

@@ -160,7 +160,11 @@ def test_imported_beer_descriptions_say_imported(bundle_by_stem):
 
 
 def test_flavoured_beer_is_its_own_ruling(bundle_by_stem):
-    assert "beer-global" not in bundle_by_stem
+    from kb.gen_tables import GEN_BY
+
+    beer = bundle_by_stem.get("beer-global")
+    assert beer is None or (beer.meta["generated"]["by"] != GEN_BY
+                            and "בירות עם תוספות וטעמים" not in beer.sections["Ruling"])
     assert "בירות עם תוספות וטעמים" in bundle_by_stem["flavoured-beer-global"].sections["Ruling"]
 
 
@@ -213,7 +217,7 @@ def test_unmapped_table_row_raises():
 _RUM_LINE = "רוב מותגי הרום המפורסמים (Bacardi, Capitan Morgan) נחשבים כשרים (Negrita אינו כשר!)."
 
 
-def _tmp_data(tmp_path, extra_rows=(), background=None):
+def _tmp_data(tmp_path, extra_rows=(), background=None, extra_summaries=()):
     """A copy of tools/data and the bundle; extra_rows go in table-extra-lines.tsv, background maps
     (table, row) -> background cell of table-map.tsv."""
     data = tmp_path / "data"
@@ -221,6 +225,9 @@ def _tmp_data(tmp_path, extra_rows=(), background=None):
     shutil.copytree(ROOT / "bundle", tmp_path / "bundle")
     (data / "table-extra-lines.tsv").write_text(
         "stem\tpage\ttext\n" + "".join(f"{s}\t{p}\t{t}\n" for s, p, t in extra_rows), encoding="utf-8")
+    (data / "table-extra-summaries.tsv").write_text(
+        "stem\tdescription\tsummary\taka\n" + "".join("\t".join(r) + "\n" for r in extra_summaries),
+        encoding="utf-8")
     if background:
         lines = (data / "table-map.tsv").read_text(encoding="utf-8").splitlines()
         head = lines[0].split("\t")
@@ -271,7 +278,8 @@ def test_background_column_writes_links(tmp_path):
     from kb import gen_tables, link_rulings
     from kb.entries import load_entry
 
-    data, bundle = _tmp_data(tmp_path, background={("alcohol-kosher", "6"): "getting-started"})
+    data, bundle = _tmp_data(tmp_path, background={("alcohol-kosher", "6"): "getting-started",
+                                                   ("alcohol-kosher", "7"): ""})
     gen_tables.write_tables(data, ROOT / "source", bundle)
     link_rulings.link_all(bundle)
     e = load_entry(bundle / "rulings" / "rum-global.md")
@@ -295,3 +303,29 @@ def test_pages_text_collapses_runs():
     assert _pages_text([18]) == "18"
     assert _pages_text([16, 18]) == "16, 18"
     assert _pages_text([15, 16, 18]) == "15–16, 18"
+
+
+def test_extra_summary_is_per_ruling(tmp_path):
+    """A row shared by several territories gets a per-ruling description, an added summary and aliases."""
+    from kb import gen_tables
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, extra_summaries=[
+        ("beer-russia", "Plain beer in Russia, with a chadash concern.", "Chadash is a concern in Russia.", "chadash")])
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    russia = load_entry(bundle / "rulings" / "beer-russia.md")
+    turkey = load_entry(bundle / "rulings" / "beer-turkey.md")
+    assert russia.meta["description"] == "Plain beer in Russia, with a chadash concern."
+    first = russia.sections[""].splitlines()[0]
+    assert first.startswith("English summary (not the ruling): The guide lists plain beer")
+    assert first.endswith(" Chadash is a concern in Russia.")
+    assert "chadash" in russia.sections[""]
+    assert "Chadash" not in turkey.body and "chadash" not in turkey.meta["description"]
+
+
+def test_extra_summary_for_unknown_stem_raises(tmp_path):
+    from kb import gen_tables
+
+    data, bundle = _tmp_data(tmp_path, extra_summaries=[("beer-atlantis", "x", "y", "")])
+    with pytest.raises(ValueError, match="beer-atlantis"):
+        gen_tables.write_tables(data, ROOT / "source", bundle)

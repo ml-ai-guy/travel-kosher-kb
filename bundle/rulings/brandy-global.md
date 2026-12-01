@@ -24,4 +24,12 @@ Also known as: ברנדי וקוניאק, Brandy and cognac, ברנדי, קונ�
 - [Global](../territories/global.md)
 - [Brandy and cognac](../categories/brandy.md)
 
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Alcoholic drinks: three groups](../guides/guide-alcohol-overview.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

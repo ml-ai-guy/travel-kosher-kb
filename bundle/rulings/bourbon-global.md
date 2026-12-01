@@ -28,4 +28,8 @@ Also known as: בורבון, Bourbon, bourbon whiskey, Jack Daniel's
 
 - [Whisky, worldwide](whisky-global.md)
 
+## Background
+
+- [Whisky: why wine casks raise a question](../guides/guide-alcohol-whisky.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

@@ -16,6 +16,9 @@ Where the guide's prose rules on a category and territory that a table row alrea
 are listed in `tools/data/table-extra-lines.tsv` (stem, page, text) and appended under `## Ruling` after the
 table cells, so one ruling holds both; the entry then cites every page it quotes. The `background` column of
 `table-map.tsv` names guide sections (stems under `bundle/guides/`) linked under `## Background`.
+When a row is shared by several rulings but their prose lines differ, `tools/data/table-extra-summaries.tsv`
+(stem, description, summary, aka) gives one ruling its own description (replacing the row's), a summary
+sentence added after the row's, and more aliases.
 """
 
 import hashlib
@@ -279,8 +282,12 @@ def _front(title, description, tags, page, digest, extra) -> list[str]:
 
 
 def _texts(p: Planned, summaries: dict) -> tuple[str, str, list[str], str]:
-    """(description, summary, extra aliases, title) for an entry from its rows in table-summaries.tsv."""
+    """(description, summary, extra aliases, title) for an entry from its rows in table-summaries.tsv, then
+    from its own line in table-extra-summaries.tsv (under the key (stem, 0))."""
     rows = [summaries.get((part.table, part.row), {}) for part in p.parts]
+    own = summaries.get((p.stem, 0))
+    if own:
+        rows = [{**own, "summary": ""}, *rows, {"summary": own["summary"], "aka": own["aka"]}]
     description = next((r["description"] for r in rows if r.get("description")), "")
     summary = " ".join(r["summary"] for r in rows if r.get("summary"))
     title = next((r["title"] for r in rows if r.get("title")), "")
@@ -401,7 +408,13 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
             raise ValueError(f"table-extra-lines: {r['stem']}: bad page {r['page']}")
         plan[r["stem"]].extra.append((int(r["page"]), r["text"]))
     summaries = {(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}
+    for r in _rows(data / "table-extra-summaries.tsv"):
+        if r["stem"] not in plan or plan[r["stem"]].kind != "Ruling":
+            raise ValueError(f"table-extra-summaries: {r['stem']} is not a ruling made from a table")
+        summaries[(r["stem"], 0)] = r
     for (table, row) in summaries:
+        if row == 0:
+            continue
         if table not in tables or not 1 <= row <= len(tables[table]["rows"]):
             raise ValueError(f"table-summaries: no {table} row {row}")
     for folder in ("rulings", "fish"):

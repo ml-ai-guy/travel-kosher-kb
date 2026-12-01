@@ -32,20 +32,20 @@ milk	7	row	milk	south-africa		11		guide-dairy-milk
 milk	8	row	milk	india		11		guide-dairy-milk
 milk	9	row	milk	far-east		11		guide-dairy-milk
 milk	10	row	milk	australia new-zealand papua-new-guinea		11		guide-dairy-milk
-alcohol-kosher	1	row	whisky			18		
-alcohol-kosher	2	row	bourbon			18		
-alcohol-kosher	3	row	tequila			18		
-alcohol-kosher	4	row	beer	europe united-states canada latin-america south-africa russia australia new-zealand papua-new-guinea turkey		18		
-alcohol-kosher	5	row	beer	india china far-east japan africa arab-countries		18		
-alcohol-kosher	6	row	rum			18		
-alcohol-kosher	7	row	gin			18		
-alcohol-supervision	1	row	liqueur			18		
-alcohol-supervision	2	row	vodka			18		
-alcohol-supervision	3	row	flavoured-beer			18		
-alcohol-supervision	4	row	ouzo			18		
-alcohol-supervision	5	row	arak			18		
-alcohol-supervision	6	row	brandy			18		
-alcohol-supervision	7	row	aperitif			18		
+alcohol-kosher	1	row	whisky			18		guide-alcohol-whisky
+alcohol-kosher	2	row	bourbon			18		guide-alcohol-whisky
+alcohol-kosher	3	row	tequila			18		guide-alcohol-tequila
+alcohol-kosher	4	row	beer	europe united-states canada latin-america south-africa russia australia new-zealand papua-new-guinea turkey		18		guide-alcohol-beer
+alcohol-kosher	5	row	beer	india china far-east japan africa arab-countries		18		guide-alcohol-beer
+alcohol-kosher	6	row	rum			18		guide-alcohol-rum
+alcohol-kosher	7	row	gin			18		guide-alcohol-overview
+alcohol-supervision	1	row	liqueur			18		guide-alcohol-liqueur
+alcohol-supervision	2	row	vodka			18		guide-alcohol-vodka
+alcohol-supervision	3	row	flavoured-beer			18		guide-alcohol-beer
+alcohol-supervision	4	row	ouzo			18		guide-alcohol-overview
+alcohol-supervision	5	row	arak			18		guide-alcohol-overview
+alcohol-supervision	6	row	brandy			18		guide-alcohol-overview
+alcohol-supervision	7	row	aperitif			18		guide-alcohol-overview
 fish-21	1	fish			fish-surgeonfish	21		
 fish-21	2	fish			fish-sturgeon	21		
 fish-21	3	fish			fish-albula	21		

@@ -1,27 +1,37 @@
 ---
 type: Ruling
 title: "Liqueur, worldwide"
-description: Liqueur is on the guide's list of drinks that need kosher supervision.
+description: "Liqueur is on the guide's list of drinks that need kosher supervision: liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty."
 tags: [liqueur, global, alcohol, needs-supervision]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
-  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
+  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 17–18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: liqueur
 territory: global
 ---
-English summary (not the ruling): The guide lists liqueur as needing kosher supervision.
+English summary (not the ruling): The guide lists liqueur as needing kosher supervision. The guide adds (p17): liqueurs made from high-sugar fruits (peaches, pomegranates, oranges) usually have no kashrut problem; but to avoid a prohibition, the liqueur's kashrut must be verified with certainty.
 
-Also known as: ליקר, Liqueur, ליקרים, ליקר ביצים, אייריש קרים, Irish cream, egg liqueur, licor, Likör
+Also known as: ליקר, Liqueur, ליקרים, ליקר ביצים, אייריש קרים, Irish cream, egg liqueur, licor, Likör, fruit liqueur, peach liqueur, orange liqueur, pomegranate liqueur
 
 ## Ruling
 
 - חייב השגחה
   - ליקר[^guide-2024]
 
+בליקרים העשויים מפירות מרובי סוכר (אפרסקים, רימונים, תפוזים) לא קיימת בדרך כלל בעיית כשרות. אולם כדי להימנע מאיסור יש לברר בצורה ודאית את כשרות הליקר.[^guide-2024]
+
 ## Applies to
 
 - [Global](../territories/global.md)
 - [Liqueur](../categories/liqueur.md)
 
-[^guide-2024]: כשרות בחו״ל, עמ׳ 18.
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Liqueurs: how they are made](../guides/guide-alcohol-liqueur.md)
+
+[^guide-2024]: כשרות בחו״ל, עמ׳ 17–18.

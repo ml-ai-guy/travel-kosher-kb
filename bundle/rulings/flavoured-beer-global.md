@@ -24,4 +24,12 @@ Also known as: בירה עם תוספות וטעמים, Flavoured beer, בירו
 - [Global](../territories/global.md)
 - [Flavoured beer](../categories/flavoured-beer.md)
 
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Beer: ingredients and kashrut concerns](../guides/guide-alcohol-beer.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

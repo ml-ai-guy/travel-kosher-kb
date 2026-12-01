@@ -24,4 +24,12 @@ Also known as: אפריטיפים, Aperitifs, אפריטיף, aperitif, apériti
 - [Global](../territories/global.md)
 - [Aperitifs](../categories/aperitif.md)
 
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Alcoholic drinks: three groups](../guides/guide-alcohol-overview.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

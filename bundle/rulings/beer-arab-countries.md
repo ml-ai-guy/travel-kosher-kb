@@ -24,4 +24,12 @@ Also known as: בירה, Beer, בירות, bière, cerveza, Bier, lager, ale, מ
 - [Arab countries](../territories/arab-countries.md)
 - [Beer](../categories/beer.md)
 
+## Broader ruling
+
+- [Beer, worldwide](beer-global.md)
+
+## Background
+
+- [Beer: ingredients and kashrut concerns](../guides/guide-alcohol-beer.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

@@ -24,4 +24,12 @@ Also known as: ג'ין, Gin, genièvre, ginebra
 - [Global](../territories/global.md)
 - [Gin](../categories/gin.md)
 
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Alcoholic drinks: three groups](../guides/guide-alcohol-overview.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.

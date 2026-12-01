@@ -24,4 +24,12 @@ Also known as: אוזו וסירטקי, Ouzo and sirtaki, אוזו, סירטקי
 - [Global](../territories/global.md)
 - [Ouzo and sirtaki](../categories/ouzo.md)
 
+## Broader ruling
+
+- [Alcoholic drinks, worldwide](alcohol-global.md)
+
+## Background
+
+- [Alcoholic drinks: three groups](../guides/guide-alcohol-overview.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 18.
