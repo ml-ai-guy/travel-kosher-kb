@@ -10,7 +10,7 @@ sources:
 ---
 Far East is a group of countries that the guide rules on together (page 11); it contains Bangladesh, Bhutan, Brunei, Cambodia, China, Hong Kong, India, Indonesia, Japan, Laos, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, North Korea, Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste and Vietnam.
 
-Also known as: ארצות המזרח, Far East, המזרח, המזרח הרחוק, the East, East Asia, Southeast Asia, Extrême-Orient, Lejano Oriente, Ferner Osten
+Also known as: ארצות המזרח, Far East, המזרח, המזרח הרחוק, the East, Extrême-Orient, Lejano Oriente, Ferner Osten
 
 ## Broader territory
 

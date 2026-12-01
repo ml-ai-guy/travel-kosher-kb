@@ -10,7 +10,7 @@ sources:
 ---
 Milk is a category under dairy that rulings are filed by; the guide discusses it on page 11.
 
-Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל, חלב עמיד, חלב ניגר, chalav stam, cholov stam, chalav akum, chalav yisrael, cholov yisroel, UHT milk, long-life milk, fresh milk, lait, leche, Milch
+Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל, חלב עמיד, חלב ניגר, chalav stam, cholov stam, chalav akum, chalav yisrael, cholov yisroel, UHT milk, long-life milk, fresh milk, lait, leche, Milch, latte, leite, mleko, молоко
 
 ## Broader category
 

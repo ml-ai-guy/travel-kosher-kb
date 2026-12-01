@@ -8,7 +8,7 @@ generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 16", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---
-Latin America is a group of countries that the guide rules on together (page 16); it contains Cuba, Dominican Republic, Guadeloupe, Haiti, Martinique, Mexico, Puerto Rico, Saint Barthélemy, Saint Martin and the countries of Central and South America.
+Latin America is a group of countries that the guide rules on together (page 16); it contains Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Uruguay and Venezuela.
 
 Also known as: אמריקה הלטינית, Latin America, ארצות לטינו-אמריקה, Latinoamérica, América Latina, Amérique latine, Lateinamerika
 

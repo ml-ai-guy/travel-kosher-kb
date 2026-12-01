@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Liberia
-description: "The country or territory Liberia (ISO 3166-1 LR), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-lr]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Moldova
-description: "The country or territory Moldova (ISO 3166-1 MD), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-md]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
@@ -10,7 +10,7 @@ sources:
 ---
 Moldova (ISO 3166-1 code MD) sits under these broader territories: European former Soviet states and Russia and the CIS.
 
-Also known as: מולדובה, Moldova, Moldova, Republic of, Republic of Moldova, MDA
+Also known as: מולדובה, Moldova, Republic of Moldova, MDA
 
 ## Broader territory
 

@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Vanuatu
-description: "The country or territory Vanuatu (ISO 3166-1 VU), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-vu]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

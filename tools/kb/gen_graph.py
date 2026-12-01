@@ -44,6 +44,7 @@ class Node:
     aliases: list[str] = field(default_factory=list)
     alpha2: str = ""
     members: list[str] = field(default_factory=list)  # groups and continents: direct member stems
+    note: str = ""  # groups: an extra summary sentence from groups.tsv
 
 
 @dataclass
@@ -144,7 +145,7 @@ def build(data) -> BuiltGraph:
     groups, group_members = [], {}
     for r in _rows(data / "groups.tsv"):
         add(Node(r["stem"], r["en"], r["he"], "group", r["page"], _list(r["parents"], " "),
-                 _list(r["aliases"])), terr)
+                 _list(r["aliases"]), note=r.get("note", "")), terr)
         groups.append(r["stem"])
         group_members[r["stem"]] = _list(r["members"], " ")
     for g in groups:
@@ -163,7 +164,11 @@ def build(data) -> BuiltGraph:
         he = he_names.get(code)
         if not he:
             raise ValueError(f"no Hebrew name for {code}")
-        names = [title, c.name, getattr(c, "common_name", ""), getattr(c, "official_name", "")]
+        # CLDR adds a parenthetical to a few names ("הונג קונג (אזור מנהלי מיוחד של סין)"): keep the short name.
+        he = re.sub(r"\s*\([^)]*\)$", "", he)
+        # pycountry's inverted forms ("Korea, Republic of") are not names anyone types.
+        names = [n for n in (title, c.name, getattr(c, "common_name", ""), getattr(c, "official_name", ""))
+                 if "," not in n]
         node = Node(stems[code], title, he, "country", alpha2=code,
                     aliases=_dedupe([n for n in names if n != title] + extra.get(code, []) + [c.alpha_3]))
         add(node, terr)
@@ -237,17 +242,17 @@ def _describe(g: BuiltGraph, n: Node) -> tuple[str, str]:
     """(description, summary sentence)."""
     T = g.territories
     if n.kind == "country":
-        return (f"The country or territory {n.title} (ISO 3166-1 {n.alpha2}), linked to the groups and "
-                f"continent whose rulings can apply there.",
+        return ("Country; links to the groups whose rulings apply here.",
                 f"{n.title} (ISO 3166-1 code {n.alpha2}) sits under these broader territories: "
                 f"{_join(_titles(T, n.parents))}.")
     if n.kind == "group":
         subgroups = [m for m in n.members if T[m].kind == "group"]
         countries = [m for m in n.members if T[m].kind == "country"]
         parts = _titles(T, countries) + [f"the countries of {t}" for t in _titles(T, subgroups)]
+        note = f" {n.note}" if n.note else ""
         return (f"The group {n.title} as the guide uses it, with the countries it contains.",
                 f"{n.title} is a group of countries that the guide rules on together (page {n.page}); "
-                f"it contains {_join(parts)}.")
+                f"it contains {_join(parts)}.{note}")
     if n.kind == "continent":
         named = f", named by the guide on page {n.page}" if n.page else ""
         return (f"The continent {n.title}, the broadest territory below global for its countries.",

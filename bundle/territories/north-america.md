@@ -10,7 +10,7 @@ sources:
 ---
 North America is a continent (UN M49 region); a country links here directly unless one of its groups already sits inside North America.
 
-Also known as: צפון אמריקה, North America, Amérique du Nord, América del Norte, Nordamerika, Caribbean, הקריביים
+Also known as: צפון אמריקה, North America, Amérique du Nord, América del Norte, Nordamerika
 
 ## Broader territory
 

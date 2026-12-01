@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Bosnia and Herzegovina
-description: "The country or territory Bosnia and Herzegovina (ISO 3166-1 BA), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-ba]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

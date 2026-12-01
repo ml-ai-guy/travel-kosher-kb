@@ -10,7 +10,7 @@ sources:
 ---
 Cheese is a category under dairy that rulings are filed by; the guide discusses it on page 12.
 
-Also known as: גבינות, Cheese, גבינה, גבינת נוכרי, gevinat akum, gvinas akum, fromage, queso, Käse
+Also known as: גבינות, Cheese, גבינה, גבינת נוכרי, gevinat akum, gvinas akum, fromage, queso, Käse, formaggio, queijo
 
 ## Broader category
 

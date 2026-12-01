@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: New Caledonia
-description: "The country or territory New Caledonia (ISO 3166-1 NC), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-nc]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

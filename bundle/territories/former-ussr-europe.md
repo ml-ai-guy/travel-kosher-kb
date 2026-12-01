@@ -10,7 +10,7 @@ sources:
 ---
 European former Soviet states is a group of countries that the guide rules on together (page 11); it contains Belarus, Estonia, Latvia, Lithuania, Moldova and Ukraine.
 
-Also known as: מדינות אירופאיות שהיו שייכות לברית המועצות, European former Soviet states, ברית המועצות לשעבר, former Soviet Union, former USSR, Baltic states, ex-URSS, antigua Unión Soviética, ehemalige Sowjetunion
+Also known as: מדינות אירופאיות שהיו שייכות לברית המועצות, European former Soviet states, ex-Soviet European countries, pays européens de l'ex-URSS
 
 ## Broader territory
 

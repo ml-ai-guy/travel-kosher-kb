@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Solomon Islands
-description: "The country or territory Solomon Islands (ISO 3166-1 SB), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-sb]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

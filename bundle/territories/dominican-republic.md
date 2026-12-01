@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Dominican Republic
-description: "The country or territory Dominican Republic (ISO 3166-1 DO), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-do]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

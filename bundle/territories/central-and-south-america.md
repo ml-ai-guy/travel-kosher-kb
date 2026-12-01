@@ -10,8 +10,8 @@ sources:
 ---
 Central and South America is a group of countries that the guide rules on together (page 11); it contains Argentina, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands, French Guiana, Guatemala, Guyana, Honduras, Nicaragua, Panama, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
-Also known as: מרכז ודרום אמריקה, Central and South America, דרום ומרכז אמריקה, Central America, Centroamérica y Sudamérica, Amérique centrale et du Sud, Mittel- und Südamerika
+Also known as: מרכז ודרום אמריקה, Central and South America, דרום ומרכז אמריקה, Centroamérica y Sudamérica, Amérique centrale et du Sud, Mittel- und Südamerika
 
 ## Broader territory
 
-- [Latin America](latin-america.md)
+- [Global](global.md)

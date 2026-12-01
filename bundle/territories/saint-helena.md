@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: "Saint Helena, Ascension and Tristan da Cunha"
-description: "The country or territory Saint Helena, Ascension and Tristan da Cunha (ISO 3166-1 SH), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-sh]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

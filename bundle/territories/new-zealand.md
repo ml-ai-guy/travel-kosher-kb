@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: New Zealand
-description: "The country or territory New Zealand (ISO 3166-1 NZ), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-nz]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}

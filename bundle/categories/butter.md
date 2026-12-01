@@ -10,7 +10,7 @@ sources:
 ---
 Butter is a category under dairy that rulings are filed by; the guide discusses it on page 12.
 
-Also known as: חמאה, Butter, חמאת נוכרי, חמאה מפוסטרת, ממרח חמאה, butter spread, ghee, גהי, beurre, mantequilla
+Also known as: חמאה, Butter, חמאת נוכרי, חמאה מפוסטרת, ממרח חמאה, butter spread, ghee, גהי, beurre, mantequilla, burro, manteiga
 
 ## Broader category
 

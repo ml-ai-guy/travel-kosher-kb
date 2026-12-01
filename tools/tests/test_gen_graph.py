@@ -125,7 +125,9 @@ def test_group_membership_follows_the_guide(bundle_by_stem):
     assert parents("south-africa") == {"africa"}
     assert "arab-countries" in parents("egypt") and "africa" in parents("egypt")
     assert parents("china") == {"far-east"}
-    assert parents("brazil") == {"central-and-south-america", "south-america"}
+    assert parents("brazil") == {"central-and-south-america", "latin-america", "south-america"}
+    assert parents("guyana") == {"central-and-south-america", "south-america"}
+    assert parents("haiti") == {"north-america"}
     assert parents("mexico") == {"latin-america", "north-america"}
     assert parents("former-ussr-europe") == {"eastern-europe"}
     assert parents("eu") == {"europe"} and parents("europe") == {"global"}
@@ -157,3 +159,42 @@ def test_layout_of_a_category(bundle_by_stem):
     assert src["id"] == "guide-2024" and src["title"] == "כשרות בחו״ל, 2024 edition, page 11"
     assert src["resource"].startswith("urn:sha256:")
     assert "Broader category" not in bundle_by_stem["dairy"].links
+
+
+def test_latin_america_is_spanish_and_portuguese_speaking_only(bundle):
+    from kb.graph import Graph, governing
+    C = Graph.from_entries(bundle, "Category", "Broader category")
+    T = Graph.from_entries(bundle, "Territory", "Broader territory")
+    rulings = {"beer-latin-america", "milk-central-and-south-america"}
+    for country in ("guyana", "suriname", "belize", "falkland-islands", "french-guiana", "haiti", "martinique"):
+        assert governing("beer", country, rulings, C, T) == ([], []), country
+    for country in ("brazil", "mexico", "cuba", "panama"):
+        assert governing("beer", country, rulings, C, T)[0] == ["beer-latin-america"], country
+
+
+def test_country_names_are_clean(bundle_by_stem):
+    def aka(stem):
+        return bundle_by_stem[stem].body.split("Also known as: ")[1].splitlines()[0].split(", ")
+    assert "Republic of" not in aka("south-korea") and "Province of China" not in aka("taiwan")
+    assert "Also known as: הונג קונג, Hong Kong" in bundle_by_stem["hong-kong"].body
+    assert "(" not in bundle_by_stem["hong-kong"].body.split("Also known as: ")[1].split(",")[0]
+
+
+def test_group_aliases_name_the_same_set(bundle_by_stem):
+    def aka(stem):
+        return bundle_by_stem[stem].body.split("Also known as: ")[1].splitlines()[0]
+    assert "former USSR" not in aka("former-ussr-europe") and "Baltic states" not in aka("former-ussr-europe")
+    assert "Southeast Asia" not in aka("far-east") and "Caribbean" not in aka("north-america")
+
+
+def test_eastern_europe_names_its_exception(bundle_by_stem):
+    assert "excludes the states that belonged to the Soviet Union" in bundle_by_stem["eastern-europe"].body
+
+
+def test_milk_aliases_in_destination_languages(bundle_by_stem):
+    for word in ("latte", "leite", "mleko", "молоко"):
+        assert word in bundle_by_stem["milk"].body
+    for word in ("burro", "manteiga"):
+        assert word in bundle_by_stem["butter"].body
+    for word in ("formaggio", "queijo"):
+        assert word in bundle_by_stem["cheese"].body

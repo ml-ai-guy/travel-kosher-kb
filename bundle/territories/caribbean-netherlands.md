@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Caribbean Netherlands
-description: "The country or territory Caribbean Netherlands (ISO 3166-1 BQ), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-bq]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
@@ -10,7 +10,7 @@ sources:
 ---
 Caribbean Netherlands (ISO 3166-1 code BQ) sits under these broader territories: North America.
 
-Also known as: האיים הקריביים ההולנדיים, Caribbean Netherlands, Bonaire, Sint Eustatius and Saba, BES
+Also known as: האיים הקריביים ההולנדיים, Caribbean Netherlands, BES
 
 ## Broader territory
 

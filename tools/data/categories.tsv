@@ -1,8 +1,8 @@
 stem	en	he	page	parent	aliases
 dairy	Dairy	חלב ומוצריו	11		מוצרי חלב; dairy products; produits laitiers; lácteos; productos lácteos; Milchprodukte
-milk	Milk	חלב	11	dairy	חלב סתם; חלב נוכרי; חלב ישראל; חלב עמיד; חלב ניגר; chalav stam; cholov stam; chalav akum; chalav yisrael; cholov yisroel; UHT milk; long-life milk; fresh milk; lait; leche; Milch
-butter	Butter	חמאה	12	dairy	חמאת נוכרי; חמאה מפוסטרת; ממרח חמאה; butter spread; ghee; גהי; beurre; mantequilla; Butter
-cheese	Cheese	גבינות	12	dairy	גבינה; גבינת נוכרי; gevinat akum; gvinas akum; fromage; queso; Käse
+milk	Milk	חלב	11	dairy	חלב סתם; חלב נוכרי; חלב ישראל; חלב עמיד; חלב ניגר; chalav stam; cholov stam; chalav akum; chalav yisrael; cholov yisroel; UHT milk; long-life milk; fresh milk; lait; leche; Milch; latte; leite; mleko; молоко
+butter	Butter	חמאה	12	dairy	חמאת נוכרי; חמאה מפוסטרת; ממרח חמאה; butter spread; ghee; גהי; beurre; mantequilla; Butter; burro; manteiga
+cheese	Cheese	גבינות	12	dairy	גבינה; גבינת נוכרי; gevinat akum; gvinas akum; fromage; queso; Käse; formaggio; queijo
 hard-cheese	Hard cheese	גבינות קשות	14	cheese	גבינה קשה; גבינה צהובה; חלומי; מוצרלה; halloumi; mozzarella; brie; camembert; manchego; blue cheese; fromage à pâte dure; queso curado; Hartkäse
 soft-cheese	Soft cheese	גבינות רכות	13	cheese	גבינה רכה; גבינת שמנת; פילדלפיה; קוטג'; cream cheese; Philadelphia; cottage cheese; fromage frais; queso crema; Frischkäse
 yogurt	Yogurt	יוגורטים	14	dairy	יוגורט; yoghurt; yogurt; yaourt; yogur; Joghurt

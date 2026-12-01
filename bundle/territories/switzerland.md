@@ -1,7 +1,7 @@
 ---
 type: Territory
 title: Switzerland
-description: "The country or territory Switzerland (ISO 3166-1 CH), linked to the groups and continent whose rulings can apply there."
+description: "Country; links to the groups whose rulings apply here."
 tags: [territory, country, iso-ch]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
