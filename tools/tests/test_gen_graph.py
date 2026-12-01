@@ -96,8 +96,8 @@ def test_every_country_reaches_exactly_one_continent(graph):
                 if p not in seen:
                     seen.add(p)
                     todo.append(p)
-        assert len(seen & continents) == (alpha2 != "AQ"), (alpha2, seen & continents)
-        assert "global" in seen
+        assert len(seen & continents) == (alpha2 not in ("AQ", "IL")), (alpha2, seen & continents)
+        assert ("global" in seen) == (alpha2 != "IL"), alpha2
 
 
 def test_country_links_are_not_redundant(graph):
@@ -212,3 +212,42 @@ def test_flavoured_beer_sits_under_alcohol_and_points_to_beer(bundle_by_stem):
 def test_no_flavoured_beer_ties():
     assert not [t for t in check_graph(ROOT / "bundle")[1] if t[0] in ("beer", "flavoured-beer")
                 and any(s.startswith("flavoured-beer") for s in t[2])]
+
+
+def test_israel_is_outside_the_territory_graph(bundle_by_stem, graph):
+    """R25: the guide rules on travel abroad; no ruling, -global included, reaches Israel."""
+    israel = bundle_by_stem["israel"]
+    assert "Broader territory" not in israel.links and graph.territories["israel"].parents == []
+    assert "does not rule on Israel" in israel.sections[""]
+    assert "no ruling in this knowledge base applies" in israel.sections[""]
+    glob = bundle_by_stem["global"]
+    assert "outside Israel" in glob.meta["description"] and "outside Israel" in glob.sections[""]
+    assert "applies everywhere" not in glob.body
+    aka = glob.body.split("Also known as: ")[1].splitlines()[0]
+    assert "abroad" in aka and "חו״ל" in aka
+    for word in ("everywhere", "all countries", "בכל מקום בעולם", "worldwide"):
+        assert word not in aka, word
+
+
+def test_no_ruling_governs_in_israel(bundle):
+    from kb.graph import Graph, governing
+    C = Graph.from_entries(bundle, "Category", "Broader category")
+    T = Graph.from_entries(bundle, "Territory", "Broader territory")
+    rulings = {e.path.stem for e in bundle if e.meta.get("type") == "Ruling"}
+    for category in sorted(C.nodes):
+        assert governing(category, "israel", rulings, C, T) == ([], []), category
+    for category in ("butter", "bread", "beer", "milk", "tea"):
+        assert governing(category, "france", rulings, C, T)[0], category
+
+
+def test_chai_outside_india_has_no_ruling(bundle, bundle_by_stem):
+    """R26: chai sits under eating-out, not tea, so tea-global does not reach it."""
+    from kb.graph import Graph, governing
+    C = Graph.from_entries(bundle, "Category", "Broader category")
+    T = Graph.from_entries(bundle, "Territory", "Broader territory")
+    rulings = {e.path.stem for e in bundle if e.meta.get("type") == "Ruling"}
+    assert governing("chai", "france", rulings, C, T) == ([], [])
+    assert governing("chai", "india", rulings, C, T)[0] == ["chai-india"]
+    chai = bundle_by_stem["chai"]
+    assert [p.stem for p in chai.links["Broader category"]] == ["eating-out"]
+    assert [p.stem for p in chai.links["See also"]] == ["tea"]

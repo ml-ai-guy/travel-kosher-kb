@@ -47,7 +47,7 @@
 * [Hotel room coffee kit](hotel-coffee-kit.md) - The product or topic category hotel room coffee kit under eating out, which rulings are filed by.
 * [Iced coffee](iced-coffee.md) - The product or topic category iced coffee under coffee, which rulings are filed by.
 * [Iced tea](iced-tea.md) - The product or topic category iced tea under tea, which rulings are filed by.
-* [Indian chai](chai.md) - The product or topic category indian chai under tea, which rulings are filed by.
+* [Indian chai](chai.md) - The product or topic category indian chai under eating out, which rulings are filed by.
 * [Jam](jam.md) - The product or topic category jam under basic products, which rulings are filed by.
 * [Kashering a holiday kitchen](kitchen-kashering.md) - The product or topic category kashering a holiday kitchen, which rulings are filed by.
 * [Leaving the hotel on Shabbat](shabbat-hotel-checkout.md) - The product or topic category leaving the hotel on shabbat under shabbat in a hotel or holiday flat, which rulings are filed by.

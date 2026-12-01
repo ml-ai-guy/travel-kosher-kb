@@ -94,7 +94,7 @@
 * [Germany](germany.md) - Country; links to the groups whose rulings apply here.
 * [Ghana](ghana.md) - Country; links to the groups whose rulings apply here.
 * [Gibraltar](gibraltar.md) - Country; links to the groups whose rulings apply here.
-* [Global](global.md) - The whole world, the top of the territory graph.
+* [Global](global.md) - Abroad: everywhere outside Israel, the top of the territory graph.
 * [Greece](greece.md) - Country; links to the groups whose rulings apply here.
 * [Greenland](greenland.md) - Country; links to the groups whose rulings apply here.
 * [Grenada](grenada.md) - Country; links to the groups whose rulings apply here.
@@ -117,7 +117,7 @@
 * [Iraq](iraq.md) - Country; links to the groups whose rulings apply here.
 * [Ireland](ireland.md) - Country; links to the groups whose rulings apply here.
 * [Isle of Man](isle-of-man.md) - Country; links to the groups whose rulings apply here.
-* [Israel](israel.md) - Country; links to the groups whose rulings apply here.
+* [Israel](israel.md) - Israel is outside this knowledge base: the guide does not rule on Israel.
 * [Italy](italy.md) - Country; links to the groups whose rulings apply here.
 * [Jamaica](jamaica.md) - Country; links to the groups whose rulings apply here.
 * [Japan](japan.md) - Country; links to the groups whose rulings apply here.

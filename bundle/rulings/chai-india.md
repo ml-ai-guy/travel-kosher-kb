@@ -27,10 +27,6 @@ Also known as: צ'אי הודי, chai hodi, Indian chai, chai, masala chai, chai
 - [India](../territories/india.md)
 - [Indian chai](../categories/chai.md)
 
-## Broader ruling
-
-- [Tea, worldwide](tea-global.md)
-
 ## Background
 
 - [Tea: how it is made and its kinds](../guides/guide-eating-out-tea.md)

@@ -28,7 +28,10 @@ M49_SOURCE = {
     "resource": "https://unstats.un.org/unsd/methodology/m49/",
 }
 # Antarctica is its own ISO 3166-1 entry and its own continent: it links straight to global.
-NO_CONTINENT = {"AQ"}
+# Israel is in no continent and has no parent at all (R25): the guide rules on travel abroad, so no ruling,
+# `-global` included, may reach Israel through the graph.
+NO_CONTINENT = {"AQ", "IL"}
+NO_PARENT = {"IL"}
 # Stem prefixes kept for other entry types; no territory or category may start with one.
 RESERVED_PREFIXES = ("guide-", "fish-", "ingredient-", "symbol-", "brand-", "product-")
 
@@ -124,9 +127,9 @@ def build(data) -> BuiltGraph:
             raise ValueError(f"duplicate stem {node.stem}")
         into[node.stem] = node
 
-    add(Node("global", "Global", he_names["001"], "global",
-             aliases=["worldwide", "everywhere", "all countries", "כל העולם", "בכל מקום בעולם",
-                      "partout", "en todo el mundo", "weltweit"]), terr)
+    add(Node("global", "Global", "חו״ל", "global",
+             aliases=["abroad", "outside Israel", "חוץ לארץ", "בחו״ל", "à l'étranger", "en el extranjero",
+                      "im Ausland"]), terr)
 
     continent_of: dict[str, str] = {}
     continents = []
@@ -177,6 +180,10 @@ def build(data) -> BuiltGraph:
 
     for code, stem in countries.items():
         direct = [g for g in groups if code in group_members[g]]
+        if code in NO_PARENT:
+            if direct:
+                raise ValueError(f"{code} has no parent but is listed in {direct}")
+            continue
         terr[stem].parents = direct
         reached = set().union(*(_ancestors(terr, g) | {g} for g in direct)) if direct else set()
         cont = continent_of.get(code, "global")
@@ -245,6 +252,11 @@ def _titles(nodes: dict[str, Node], stems) -> list[str]:
 def _describe(g: BuiltGraph, n: Node) -> tuple[str, str]:
     """(description, summary sentence)."""
     T = g.territories
+    if n.kind == "country" and not n.parents:
+        return (f"{n.title} is outside this knowledge base: the guide does not rule on {n.title}.",
+                f"{n.title} (ISO 3166-1 code {n.alpha2}) has no broader territory. The guide rules on keeping "
+                f"kosher and Shabbat abroad (חו״ל) and does not rule on {n.title}; no ruling in this knowledge "
+                f"base applies in {n.title}, including rulings filed under global, which means abroad.")
     if n.kind == "country":
         return ("Country; links to the groups whose rulings apply here.",
                 f"{n.title} (ISO 3166-1 code {n.alpha2}) sits under these broader territories: "
@@ -263,9 +275,10 @@ def _describe(g: BuiltGraph, n: Node) -> tuple[str, str]:
                 f"{n.title} is a continent (UN M49 region{named}); a country links here directly "
                 f"unless one of its groups already sits inside {n.title}.")
     if n.kind == "global":
-        return ("The whole world, the top of the territory graph.",
-                "Global is the top of the territory graph: a ruling filed under global applies everywhere "
-                "unless a more specific ruling overrides it.")
+        return ("Abroad: everywhere outside Israel, the top of the territory graph.",
+                "Global means abroad (חו״ל): every place outside Israel. It is the top of the territory graph: a "
+                "ruling filed under global applies in every place outside Israel unless a more specific ruling "
+                "overrides it. Israel is not under global, and the guide does not rule on Israel.")
     under = f" under {g.categories[n.parents[0]].title.lower()}" if n.parents else ""
     return (f"The product or topic category {n.title.lower()}{under}, which rulings are filed by.",
             f"{n.title} is a category{under} that rulings are filed by; the guide discusses it on page "

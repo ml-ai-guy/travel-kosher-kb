@@ -1,17 +1,13 @@
 ---
 type: Territory
 title: Israel
-description: "Country; links to the groups whose rulings apply here."
+description: "Israel is outside this knowledge base: the guide does not rule on Israel."
 tags: [territory, country, iso-il]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
 sources:
   - {id: iso-3166, title: "ISO 3166-1 via pycountry and CLDR via Babel", resource: "https://www.iso.org/iso-3166-country-codes.html"}
 ---
-Israel (ISO 3166-1 code IL) sits under these broader territories: Asia.
+Israel (ISO 3166-1 code IL) has no broader territory. The guide rules on keeping kosher and Shabbat abroad (חו״ל) and does not rule on Israel; no ruling in this knowledge base applies in Israel, including rulings filed under global, which means abroad.
 
 Also known as: ישראל, Israel, State of Israel, ISR
-
-## Broader territory
-
-- [Asia](asia.md)

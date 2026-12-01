@@ -33,10 +33,10 @@ restaurant	Vegetarian restaurant	מסעדה צמחונית	24	eating-out	מסע�
 cafe	Café	בית קפה	25	eating-out	café; coffee shop; cafetería; Kaffeehaus		
 coffee	Coffee	קפה	25	eating-out	קפוצ'ינו; אספרסו; מקיאטו; אמריקנו; נמס; קפה טורקי; קפסולות קפה; cappuccino; espresso; macchiato; americano; instant coffee; coffee capsules; Kaffee		
 iced-coffee	Iced coffee	אייס קפה	25	coffee	קצפות; פרפוצ'ינו; frappuccino; café glacé; café helado; Eiskaffee		
-tea	Tea	תה	26	eating-out	תה שחור; תה אדום; תה ירוק; תה צהוב; תה לבן; תה אוזבקי; תה רוסי; black tea; green tea; Lipton; Twinings; thé; té; Tee		
+tea	Tea	תה	26	eating-out	תה שחור; תה אדום; תה ירוק; תה צהוב; תה לבן; תה אוזבקי; תה רוסי; black tea; green tea; Lipton; Twinings; thé; té; Tee	Indian chai (tea with milk) is covered under Indian chai, not here.	chai
 iced-tea	Iced tea	אייס תה	26	tea	תה קר; ice tea; thé glacé; té helado; Eistee		
 fruit-tea	Fruit and herbal tea	תה פירות	26	tea	תה בטעמים; תה צמחים; flavoured tea; herbal tea; tisane; infusión; Früchtetee; Kräutertee; Earl Grey		
-chai	Indian chai	צ'אי הודי	26	tea	צ'אי; masala chai; chai latte		
+chai	Indian chai	צ'אי הודי	26	eating-out	צ'אי; masala chai; chai latte	Indian chai is tea made with milk; the guide permits it in India only. Plain tea is covered under Tea.	tea
 hotel-breakfast	Hotel breakfast	ארוחת בוקר במלון	27	eating-out	breakfast buffet; continental breakfast; petit-déjeuner; desayuno; Frühstück		
 hard-boiled-eggs	Hard-boiled eggs	ביצים קשות	27	hotel-breakfast	ביצה קשה; boiled eggs; œufs durs; huevos duros; hartgekochte Eier		
 hotel-coffee-kit	Hotel room coffee kit	ערכת הקפה במלון	27	eating-out	ערכת קפה; tea tray; hospitality tray; plateau de courtoisie; Kaffeeset		
