@@ -103,17 +103,39 @@ def _verify(entries, ref_pages):
             continue
         for raw in text.splitlines():
             line = _line(raw)
+            if not line:
+                continue
+            # Every copied line counts as used (a Latin-only table cell too); only Hebrew lines are checked.
+            used.append(line)
             if not _HEBREW.search(line):
                 continue
-            used.append(line)
             if not _in_reference(line, ref_lines):
                 errors.append(f"{stem}: not in the guide: {line}")
     # Per page, so a sentence spanning a page break shows up as two pieces.
-    unused = {
-        n: [s for s in sentences(ref_pages[n]) if not any(normalise(s) in u for u in used)]
-        for n in sorted(ref_pages)
-    }
+    unused = {n: _unused(ref_pages[n], used) for n in sorted(ref_pages)}
     return errors, unused
+
+
+def _unused(page: str, used: list[str]) -> list[str]:
+    """Reference sentences and table rows of one page that no checked line uses.
+
+    Entries hold a table row one cell per line, so a pipe row is used when every non-empty cell matches a
+    used line at cell or sentence boundaries (a cell of only '-' is empty); other lines are split into sentences, each used when it is
+    contained in a used line.
+    """
+    out = []
+    for raw in page.splitlines():
+        line = normalise(raw)
+        if "|" in line:
+            if not _HEBREW.search(line):
+                continue
+            # A cell with no letter or digit ('-' for a missing fish name) is empty.
+            cells = [c.strip() for c in line.split("|") if tokens(c)]
+            if not all(any(_boundary_match(c, u) for u in used) for c in cells):
+                out.append(line)
+            continue
+        out += [s for s in sentences(raw) if not any(normalise(s) in u for u in used)]
+    return out
 
 
 def check_verbatim(entries, ref_pages: dict[int, str]) -> tuple[list[str], list[str]]:

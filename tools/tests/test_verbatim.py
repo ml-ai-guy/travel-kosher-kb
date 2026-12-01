@@ -244,3 +244,35 @@ def test_short_fragment_ending_in_marker_must_be_whole_sentence(make_entry):
     assert _errs(make_entry, "בישול.50", "אין בעיה של בישול.50 זה הכל.") != []
     assert _errs(make_entry, "של בישול.50", "אין בעיה של בישול.50 זה הכל.") != []
     assert _errs(make_entry, "סעיף א.1", "סעיף א.1 טוב.") != []
+
+
+_TABLE_REF = "פתיח.\nהמדינה | הלחם הכשר | הערות\nפורטוגל | לחם לבן | ללא שומן\nספרד | לחם מחמצת | Pan de masa\n"
+
+
+def test_table_row_whose_cells_are_all_used_is_not_reported(make_entry):
+    """Entries hold one cell per line, so a whole pipe row is never a substring of one used line."""
+    e = make_entry(ruling="פורטוגל\n\nלחם לבן\n\nללא שומן\n\nספרד | לחם מחמצת | Pan de masa")
+    errs, unused = check_verbatim([e], {1: _TABLE_REF})
+    assert errs == []
+    assert unused == ["פתיח.", "המדינה | הלחם הכשר | הערות"]
+
+
+def test_table_row_with_an_unused_cell_is_reported(make_entry):
+    e = make_entry(ruling="פורטוגל\n\nלחם לבן\n\nספרד | לחם מחמצת")
+    errs, unused = check_verbatim([e], {1: _TABLE_REF})
+    assert errs == []
+    assert "פורטוגל | לחם לבן | ללא שומן" in unused and "ספרד | לחם מחמצת | Pan de masa" in unused
+
+
+def test_table_cell_must_match_a_used_line_at_boundaries(make_entry):
+    # "לחם" is inside a used line but is not a whole cell or sentence there.
+    e = make_entry(ruling="פורטוגל\n\nלחם לבן\n\nללא שומן")
+    _, unused = check_verbatim([e], {1: "פורטוגל | לחם | ללא שומן"})
+    assert unused == ["פורטוגל | לחם | ללא שומן"]
+
+
+def test_dash_cell_counts_as_empty(make_entry):
+    """The fish tables write '-' for a missing name; entries leave it out."""
+    e = make_entry(ruling="- שם באנגלית\n  - Spider fish\n- הערות\n  - סוג של סרדין.")
+    _, unused = check_verbatim([e], {1: "- | Spider fish | - | סוג של סרדין."})
+    assert unused == []
