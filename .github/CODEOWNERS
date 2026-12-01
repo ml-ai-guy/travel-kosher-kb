@@ -10,10 +10,10 @@
 #
 # Phase 219: .okf/publish.toml (the publish target and the minimum engine) is under /.okf/ too,
 # so retargeting a publish needs a code owner's review.
-/.github/ @OKF_MAINTAINERS
-/.okf/ @OKF_MAINTAINERS
+/.github/  @ml-ai-guy @guyernest
+/.okf/  @ml-ai-guy @guyernest
 #
 # Phase 214 (D-07, D-09): the rules skill grants nothing, but it steers the agent, and the scripts change
 # repository settings (bootstrap, doctor, seeding). A change to either needs a code owner's review.
-/.claude/ @OKF_MAINTAINERS
-/scripts/ @OKF_MAINTAINERS
+/.claude/  @ml-ai-guy @guyernest
+/scripts/  @ml-ai-guy @guyernest
