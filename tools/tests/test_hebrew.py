@@ -1,0 +1,45 @@
+from kb.hebrew import tokens, normalise, sentences
+
+
+def test_footnote_marker_splits_from_word():
+    assert tokens("10.החליבה") == ["10", "החליבה"]
+
+
+def test_mixed_script_line():
+    assert tokens("בכשרות SKA בית הדין") == ["בכשרות", "ska", "בית", "הדין"]
+
+
+def test_gershayim_and_maqaf_separate_tokens():
+    assert tokens("בחו״ל") == ["בחו", "ל"]
+    assert tokens("הגסט־האוס") == ["הגסט", "האוס"]
+
+
+def test_tokens_ignore_niqqud():
+    assert tokens("שָׁלוֹם עֲלֵיכֶם") == tokens("שלום עליכם") == ["שלום", "עליכם"]
+
+
+def test_punctuation_variants_match():  # Review Focus 1
+    assert normalise('בחו״ל') == normalise('בחו"ל')
+    assert normalise("עמ׳ 3") == normalise("עמ' 3")
+    assert normalise("הגסט־האוס") == normalise("הגסט-האוס")
+    assert normalise("“שלום” ‘כן’") == "\"שלום\" 'כן'"
+
+
+def test_niqqud_is_ignored():
+    assert normalise("שָׁלוֹם") == "שלום"
+
+
+def test_whitespace_collapsed_and_stripped():
+    assert normalise("  שלום \n\t עולם  ") == "שלום עולם"
+
+
+def test_sentences_drop_non_hebrew():
+    assert sentences("חלב מותר. Milk is fine. ומה דין החמאה?") == ["חלב מותר.", "ומה דין החמאה?"]
+
+
+def test_sentences_split_on_colon_bang_and_keep_inner_dots():
+    assert sentences("שימו לב: אסור! סעיף 3.5 מותר") == ["שימו לב:", "אסור!", "סעיף 3.5 מותר"]
+
+
+def test_sentences_split_on_newline():
+    assert sentences("שורה ראשונה\nשורה שנייה") == ["שורה ראשונה", "שורה שנייה"]
