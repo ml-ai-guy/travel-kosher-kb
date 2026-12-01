@@ -6,7 +6,7 @@ import sys
 
 from kb.entries import Entry, load_bundle
 from kb.extract import read_pages
-from kb.hebrew import normalise, sentences
+from kb.hebrew import normalise, sentences, tokens
 
 GUIDE = "guide-2024"
 # entry type -> section holding text copied from the guide
@@ -14,8 +14,44 @@ CHECKED = {"Ruling": "Ruling", "FishSpecies": "Ruling", "GuideSection": "Text"}
 _FOOTNOTE_REF = re.compile(r"\[\^[^\]]+\]")
 
 
+_BULLET = re.compile(r"^\s*[-*•]\s+")
+_HEBREW = re.compile("[א-ת]")
+_END_PUNCT = ".?!:"
+_CELL = " | "
+
+
 def _source_ids(entry: Entry) -> list[str]:
-    return [s.get("id") for s in entry.meta.get("sources") or [] if isinstance(s, dict)]
+    sources = entry.meta.get("sources")
+    if not isinstance(sources, list):
+        return []
+    return [s.get("id") for s in sources if isinstance(s, dict)]
+
+
+def _line(text: str) -> str:
+    return normalise(_BULLET.sub("", text))
+
+
+def _boundary_match(line: str, ref: str) -> bool:
+    """line occurs in ref starting and ending at a sentence or table-cell boundary."""
+    i = ref.find(line)
+    while i != -1:
+        j = i + len(line)
+        starts = i == 0 or ref[:i].endswith(_CELL) or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT)
+        ends = j == len(ref) or ref[j:].startswith(_CELL) or ref[j - 1] in _END_PUNCT
+        if starts and ends:
+            return True
+        i = ref.find(line, i + 1)
+    return False
+
+
+def _in_reference(line: str, ref_lines: list[str]) -> bool:
+    if len(tokens(line)) < 3:
+        # A short fragment must be a whole line or cell; only a punctuated one may be a whole sentence.
+        if any(line == r or line in r.split(_CELL) for r in ref_lines):
+            return True
+        if line[-1] not in _END_PUNCT:
+            return False
+    return any(_boundary_match(line, r) for r in ref_lines)
 
 
 def _checked_text(entry: Entry, text: str) -> str:
@@ -27,7 +63,12 @@ def _checked_text(entry: Entry, text: str) -> str:
 
 
 def _verify(entries, ref_pages):
-    ref = normalise(" ".join(ref_pages[n] for n in sorted(ref_pages)))
+    ref_lines = [
+        r
+        for n in sorted(ref_pages)
+        for r in (_line(l) for l in ref_pages[n].splitlines())
+        if r
+    ]
     errors: list[str] = []
     used: list[str] = []
     for e in entries:
@@ -39,12 +80,16 @@ def _verify(entries, ref_pages):
             errors.append(f"{stem}: cites {GUIDE} but has no '## {section}' section")
             continue
         text = _checked_text(e, e.sections[section])
-        found = sentences(text)
-        if not found:
+        if not sentences(text):
             errors.append(f"{stem}: cites {GUIDE} but '## {section}' has no Hebrew sentence")
             continue
-        used.append(normalise(text))
-        errors += [f"{stem}: not in the guide: {s}" for s in found if normalise(s) not in ref]
+        for raw in text.splitlines():
+            line = _line(raw)
+            if not _HEBREW.search(line):
+                continue
+            used.append(line)
+            if not _in_reference(line, ref_lines):
+                errors.append(f"{stem}: not in the guide: {line}")
     # Per page, so a sentence spanning a page break shows up as two pieces.
     unused = {
         n: [s for s in sentences(ref_pages[n]) if not any(normalise(s) in u for u in used)]

@@ -12,8 +12,8 @@ def test_changed_word_fails(make_entry):
 
 
 def test_sentence_across_page_break(make_entry):
-    errs, _ = check_verbatim([make_entry(ruling="חלב מותר באירופה.")], {1: "חלב מותר", 2: "באירופה."})
-    assert errs == []
+    e = make_entry(ruling="חלב מותר\nבאירופה.")
+    assert check_verbatim([e], {1: "חלב מותר", 2: "באירופה."})[0] == []
 
 
 def test_guide_entry_without_hebrew_fails(make_entry):
@@ -90,3 +90,61 @@ def test_main_writes_unused_by_page(tmp_bundle, tmp_path_factory):
     text = (tmp_bundle / "eval" / "unused-guide-text.md").read_text(encoding="utf-8")
     assert "## Page 1" not in text
     assert text.index("## Page 2") < text.index("חמאה מותרת.") < text.index("גבינה מותרת.")
+
+
+def _errs(make_entry, ruling, ref):
+    return check_verbatim([make_entry(ruling=ruling)], {1: ref})[0]
+
+
+def test_short_fragments_do_not_pass(make_entry):
+    assert _errs(make_entry, "חלב. אסור. כן.", "שבת חלב. לא אסור. אולי כן.") != []
+
+
+def test_match_must_start_at_word_boundary(make_entry):
+    assert _errs(make_entry, "לב מותר.", "אסור חלב מותר.") != []
+
+
+def test_dropped_negation_is_caught(make_entry):
+    assert _errs(make_entry, "חלב מותר.", "לא חלב מותר.") != []
+
+
+def test_no_splice_across_paragraphs(make_entry):
+    assert _errs(make_entry, "אחד התחלה שניה.", "הקדמה סוף אחד\nהתחלה שניה.") != []
+
+
+def test_middle_sentence_passes(make_entry):
+    assert _errs(make_entry, "חלב מותר.", "הקדמה. חלב מותר. סוף.") == []
+
+
+def test_whole_cell_passes(make_entry):
+    assert _errs(make_entry, "כל מוצרי חלב ניגר", "אירופה | כל מוצרי חלב ניגר | הערה") == []
+
+
+def test_whole_row_passes(make_entry):
+    row = "אירופה | כל מוצרי חלב ניגר | הערה"
+    assert _errs(make_entry, row, row) == []
+
+
+def test_short_line_equal_to_cell_passes(make_entry):
+    assert _errs(make_entry, "חלב", "חלב | מותר") == []
+
+
+def test_short_line_not_a_whole_cell_fails(make_entry):
+    assert _errs(make_entry, "חלב", "חלבי | מותר") != []
+
+
+def test_bullet_marker_stripped(make_entry):
+    assert _errs(make_entry, "- חלב מותר.", "• חלב מותר.") == []
+
+
+def test_error_quotes_whole_line(make_entry):
+    errs = _errs(make_entry, "חלב אסור. מאוד", "חלב מותר.")
+    assert len(errs) == 1 and "milk-eu" in errs[0] and "חלב אסור. מאוד" in errs[0]
+
+
+def test_sources_absent_or_not_a_list(make_entry):
+    e = make_entry(ruling="חלב מותר.")
+    e.meta.pop("sources")
+    assert check_verbatim([e], {1: "x"}) == ([], [])
+    e.meta["sources"] = "guide-2024"
+    assert check_verbatim([e], {1: "x"}) == ([], [])
