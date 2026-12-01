@@ -24,14 +24,14 @@ _SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|$)")
 
 
 def _clean(text: str) -> str:
-    """NFC, strip marks, unify punctuation; whitespace is left untouched."""
-    text = unicodedata.normalize("NFC", text)
+    """NFKC, strip marks, unify punctuation; whitespace is left untouched."""
+    text = unicodedata.normalize("NFKC", text)
     return _MARKS.sub("", text).translate(_PUNCT)
 
 
 def tokens(text: str) -> list[str]:
     """Runs of Hebrew letters, lower-cased Latin letters, or digits."""
-    text = unicodedata.normalize("NFC", text)
+    text = unicodedata.normalize("NFKC", text)
     text = _MARKS.sub("", text).lower()
     return _TOKEN.findall(text)
 

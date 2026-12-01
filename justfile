@@ -56,7 +56,11 @@ okf *args:
     fi
     exec docker run --rm --platform "$plat" -v "$PWD:/w" -w /w "$img" .tools/okf-check {{args}}
 
+# Prove source/guide.txt has exactly the raw extraction's words, page by page (order may differ).
+check-reference:
+    cd tools && uv run python -m kb.reference ../source
+
 okf-check:
     just okf check bundle --base origin/main
 
-check: test okf-check
+check: test check-reference okf-check

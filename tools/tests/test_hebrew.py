@@ -43,3 +43,11 @@ def test_sentences_split_on_colon_bang_and_keep_inner_dots():
 
 def test_sentences_split_on_newline():
     assert sentences("שורה ראשונה\nשורה שנייה") == ["שורה ראשונה", "שורה שנייה"]
+
+
+def test_presentation_forms_fold_to_plain_letters():  # R6: page 1 uses U+FB31, U+FB4B
+    assert tokens("\ufb31") == ["ב"]
+    assert tokens("\ufb4b") == ["ו"]
+    assert tokens("\ufb31\u05d9\u05df") == ["בין"]
+    assert tokens("ﬡ") == ["א"]  # wide alef: compatibility-only, needs NFKC
+    assert normalise("ﬡ בּ") == "א ב"
