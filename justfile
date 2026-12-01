@@ -5,6 +5,11 @@
 test:
     uv run --project tools pytest tools/tests -q
 
+# Regenerate source/guide.raw.txt, source/tables/*.tsv and source/pages/*.png from the PDF.
+extract:
+    rm -rf source/tables
+    cd tools && uv run python -m kb.extract ../source
+
 # Download the pinned okf-check engine into .tools/ and verify archive + binary sha256.
 okf-install:
     #!/usr/bin/env bash
