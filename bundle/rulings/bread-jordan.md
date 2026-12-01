@@ -26,4 +26,12 @@ Also known as: לחם, Bread, פת עכו"ם, פת נוכרי, פת פלטר, פ
 - [Jordan](../territories/jordan.md)
 - [Bread](../categories/bread.md)
 
+## Broader ruling
+
+- [Bread, worldwide](bread-global.md)
+
+## Background
+
+- [Why the ingredients of bread matter](../guides/guide-bread-ingredients.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 10.

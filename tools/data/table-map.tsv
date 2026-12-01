@@ -1,27 +1,27 @@
 table	row	kind	category	territories	stem	page	footnotes	background
-bread	1	row	bread	italy		10		
-bread	2	row	bread	united-kingdom		10		
-bread	3	row	bread	georgia		10		
+bread	1	row	bread	italy		10		guide-bread-ingredients
+bread	2	row	bread	united-kingdom		10		guide-bread-ingredients
+bread	3	row	bread	georgia		10		guide-bread-ingredients
 bread	4	more	bread	georgia		10		
-bread	5	row	bread	germany austria		10		
-bread	6	row	bread	central-and-south-america		10		
-bread	7	row	bread	india		10		
-bread	8	row	bread	greece		10		
-bread	9	row	bread	jordan		10		
-bread	10	row	bread	egypt		10		
-bread	11	row	bread	mexico		10		
-bread	12	row	bread	norway		10		
-bread	13	row	bread	spain		10		
-bread	14	row	bread	poland		10		
-bread	15	row	bread	portugal		10		
-bread	16	row	bread	czechia		10		
+bread	5	row	bread	germany austria		10		guide-bread-ingredients
+bread	6	row	bread	central-and-south-america		10		guide-bread-ingredients
+bread	7	row	bread	india		10		guide-bread-ingredients
+bread	8	row	bread	greece		10		guide-bread-ingredients
+bread	9	row	bread	jordan		10		guide-bread-ingredients
+bread	10	row	bread	egypt		10		guide-bread-ingredients
+bread	11	row	bread	mexico		10		guide-bread-ingredients
+bread	12	row	bread	norway		10		guide-bread-ingredients
+bread	13	row	bread	spain		10		guide-bread-ingredients
+bread	14	row	bread	poland		10		guide-bread-ingredients
+bread	15	row	bread	portugal		10		guide-bread-ingredients
+bread	16	row	bread	czechia		10		guide-bread-ingredients
 bread	17	more	bread	czechia		10		
 bread	18	more	bread	czechia		10		
-bread	19	row	bread	france		10		
-bread	20	row	bread	croatia		10		
-bread	21	row	bread	russia		10		
-bread	22	row	bread	switzerland		10		
-bread	23	row	bread	turkey		10		
+bread	19	row	bread	france		10		guide-bread-ingredients
+bread	20	row	bread	croatia		10		guide-bread-ingredients
+bread	21	row	bread	russia		10		guide-bread-ingredients
+bread	22	row	bread	switzerland		10		guide-bread-ingredients
+bread	23	row	bread	turkey		10		guide-bread-ingredients
 milk	1	row	milk	eu		11		
 milk	2	row	milk	eastern-europe		11		
 milk	3	row	milk	former-ussr-europe		11		
