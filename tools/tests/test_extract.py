@@ -1,3 +1,5 @@
+import re
+
 from kb.extract import PAGE_MARK, read_pages
 
 
@@ -33,3 +35,29 @@ def test_read_pages_roundtrip(tmp_path):
     f = tmp_path / "x.txt"
     f.write_text(f"{PAGE_MARK.format(n=1)}\nא\n{PAGE_MARK.format(n=2)}\nב\n", encoding="utf-8")
     assert read_pages(f) == {1: "א\n", 2: "ב\n"}
+
+
+def test_fish_rows_have_hebrew_and_english_name_columns(tables):
+    # Columns are rightmost first: 0 = Hebrew name, 1 = English name. A few printed rows
+    # genuinely have no Hebrew name ("-" or blank), so those are checked only for no Latin.
+    # Two table "rows" are not species: p22 row 24 continues the anchovy Spanish name onto a
+    # second line, and p23's last row is a 4pt sliver holding a stray footnote number (col 0 = "53").
+    no_english = []
+    hebrew_named = 0
+    for key in ("p21-t1", "p22-t1", "p23-t1"):
+        for n, row in enumerate(tables[key][1:], 2):
+            assert not re.search("[\u05d0-\u05ea]", row[1]), (key, row)
+            assert not re.search("[A-Za-z]", row[0]), (key, row)
+            if not row[1].strip():
+                no_english.append((key, n))
+            if re.search("[\u05d0-\u05ea]", row[0]):
+                hebrew_named += 1
+            else:
+                assert row[0].strip() in ("", "-", "53"), (key, row)
+    assert no_english == [("p22-t1", 24), ("p23-t1", 27)]
+    assert hebrew_named >= 50
+
+
+def test_fish_tables_have_four_columns(tables):
+    for key in ("p21-t1", "p22-t1", "p23-t1"):
+        assert {len(r) for r in tables[key]} == {4}, key
