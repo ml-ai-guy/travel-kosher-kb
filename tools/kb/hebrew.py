@@ -20,7 +20,9 @@ _PUNCT = str.maketrans(
 )
 _TOKEN = re.compile("[א-ת]+|[a-z]+|[0-9]+")
 _HEBREW = re.compile("[א-ת]")
-_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|$)")
+# A sentence ends at punctuation before whitespace, or at punctuation after a letter followed by a glued
+# footnote marker ("החליבה.10 לאור"); "3.5 ליטר" does not end a sentence.
+_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|(?<![0-9])[.?!:][0-9]+(?=\s|$)|$)")
 
 
 def _clean(text: str) -> str:

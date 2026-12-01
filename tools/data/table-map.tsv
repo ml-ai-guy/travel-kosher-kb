@@ -1,131 +1,131 @@
-table	row	kind	category	territories	stem	page	footnotes
-bread	1	row	bread	italy		10	
-bread	2	row	bread	united-kingdom		10	
-bread	3	row	bread	georgia		10	
-bread	4	more	bread	georgia		10	
-bread	5	row	bread	germany austria		10	
-bread	6	row	bread	central-and-south-america		10	
-bread	7	row	bread	india		10	
-bread	8	row	bread	greece		10	
-bread	9	row	bread	jordan		10	
-bread	10	row	bread	egypt		10	
-bread	11	row	bread	mexico		10	
-bread	12	row	bread	norway		10	
-bread	13	row	bread	spain		10	
-bread	14	row	bread	poland		10	
-bread	15	row	bread	portugal		10	
-bread	16	row	bread	czechia		10	
-bread	17	more	bread	czechia		10	
-bread	18	more	bread	czechia		10	
-bread	19	row	bread	france		10	
-bread	20	row	bread	croatia		10	
-bread	21	row	bread	russia		10	
-bread	22	row	bread	switzerland		10	
-bread	23	row	bread	turkey		10	
-milk	1	row	milk	eu		11	
-milk	2	row	milk	eastern-europe		11	
-milk	3	row	milk	former-ussr-europe		11	
-milk	4	row	milk	russia-and-cis		11	
-milk	5	row	milk	united-states canada		11	
-milk	6	row	milk	mexico central-and-south-america		11	
-milk	7	row	milk	south-africa		11	
-milk	8	row	milk	india		11	
-milk	9	row	milk	far-east		11	
-milk	10	row	milk	australia new-zealand papua-new-guinea		11	
-alcohol-kosher	1	row	whisky			18	
-alcohol-kosher	2	row	bourbon			18	
-alcohol-kosher	3	row	tequila			18	
-alcohol-kosher	4	row	beer	europe united-states canada latin-america south-africa russia australia new-zealand papua-new-guinea turkey		18	
-alcohol-kosher	5	row	beer	india china far-east japan africa arab-countries		18	
-alcohol-kosher	6	row	rum			18	
-alcohol-kosher	7	row	gin			18	
-alcohol-supervision	1	row	liqueur			18	
-alcohol-supervision	2	row	vodka			18	
-alcohol-supervision	3	row	flavoured-beer			18	
-alcohol-supervision	4	row	ouzo			18	
-alcohol-supervision	5	row	arak			18	
-alcohol-supervision	6	row	brandy			18	
-alcohol-supervision	7	row	aperitif			18	
-fish-21	1	fish			fish-surgeonfish	21	
-fish-21	2	fish			fish-sturgeon	21	
-fish-21	3	fish			fish-albula	21	
-fish-21	4	fish			fish-anabas	21	
-fish-21	5	fish			fish-black-cod	21	
-fish-21	6	fish			fish-sea-carp	21	
-fish-21	7	fish			fish-herring-smelt	21	
-fish-21	8	fish			fish-indian-driftfish	21	
-fish-21	9	fish			fish-ruff	21	
-fish-21	10	fish			fish-smelt	21	
-fish-21	11	fish			fish-whitebait	21	
-fish-21	12	fish			fish-flagfin	21	
-fish-21	13	fish			fish-spider-fish	21	
-fish-21	14	fish			fish-garfish	21	
-fish-21	15	fish			fish-needlefish	21	
-fish-21	16	fish			fish-brill	21	
-fish-22	1	fish			fish-ocean-whitefish	22	
-fish-22	2	fish			fish-tilefish	22	
-fish-22	3	fish			fish-green-mackerel	22	
-fish-22	4	fish			fish-mackerel-round-scad	22	
-fish-22	5	fish			fish-leerfish	22	
-fish-22	6	fish			fish-yellowtail	22	
-fish-22	7	fish			fish-pompano	22	
-fish-22	8	fish			fish-moonfish	22	
-fish-22	9	fish			fish-sucker	22	
-fish-22	10	fish			fish-rock-bass	22	
-fish-22	11	fish			fish-sunfish	22	
-fish-22	12	fish			fish-black-bass	22	
-fish-22	13	fish			fish-smallmouth-bass	22	
-fish-22	14	fish			fish-milkfish	22	
-fish-22	15	fish			fish-fingerfin	22	
-fish-22	16	fish			fish-wolf-herring	22	
-fish-22	17	fish			fish-tilapia	22	
-fish-22	18	fish			fish-st-peters-fish	22	
-fish-22	19	fish			fish-shad	22	
-fish-22	20	fish			fish-silver-carp	22	
-fish-22	21	fish			fish-flying-gurnard	22	
-fish-22	22	fish			fish-anchovy	22	
-fish-22	23	fish-more			fish-anchovy	22	
-fish-23	1	fish			fish-pike	23	
-fish-23	2	fish			fish-cod	23	
-fish-23	3	fish			fish-merlan	23	
-fish-23	4	fish			fish-goldeye	23	
-fish-23	5	fish			fish-dab	23	
-fish-23	6	fish			fish-sailfish	23	
-fish-23	7	fish			fish-victoria-perch	23	
-fish-23	8	fish			fish-whiting	23	
-fish-23	9	fish			fish-bass	23	
-fish-23	10	fish			fish-white-bass	23	
-fish-23	11	fish			fish-whitefish	23	
-fish-23	12	fish			fish-trout	23	
-fish-23	13	fish			fish-red-drum	23	
-fish-23	14	fish			fish-queenfish	23	
-fish-23	15	fish			fish-spanish-mackerel	23	
-fish-23	16	fish			fish-tuna	23	
-fish-23	17	fish			fish-buffalo-fish	23	
-fish-23	18	fish			fish-red-snapper	23	
-fish-23	19	fish			fish-snapper	23	
-fish-23	20	fish			fish-marlin	23	53
-fish-23	21	fish			fish-redfin	23	
-fish-23	22	fish			fish-redfish	23	
-fish-23	23	fish			fish-grouper	23	
-fish-23	24	fish			fish-tilapia-cichlids	23	
-fish-23	25	fish			fish-atlantic-salmon	23	
-fish-23	26	skip				23	
-kashering-types	1	row	earthenware			29	67 68
-kashering-types	2	row	glassware			29	69 70
-kashering-types	3	row	metal-utensils			29	
-kashering-types	4	row	plastic-utensils			29	71
-kashering-types	5	row	utensils-with-handles			29	72
-kashering-practice	1	more	glassware			29	74
-kashering-practice	2	more	earthenware			29	
-kashering-practice	3	row	toaster			29	
-kashering-practice	4	row	sink			29	75
-kashering-practice-30	1	row	gas-hob			30	76
-kashering-practice-30	2	row	electric-hob			30	
-kashering-practice-30	3	row	dishwasher			30	
-kashering-practice-30	4	row	microwave			30	
-kashering-practice-30	5	row	frying-pan			30	77
-kashering-practice-30	6	row	cutlery			30	
-kashering-practice-30	7	row	electric-kettle			30	
-kashering-practice-30	8	row	oven			30	78
-kashering-practice-30	9	row	baking-tray			30	
+table	row	kind	category	territories	stem	page	footnotes	background
+bread	1	row	bread	italy		10		
+bread	2	row	bread	united-kingdom		10		
+bread	3	row	bread	georgia		10		
+bread	4	more	bread	georgia		10		
+bread	5	row	bread	germany austria		10		
+bread	6	row	bread	central-and-south-america		10		
+bread	7	row	bread	india		10		
+bread	8	row	bread	greece		10		
+bread	9	row	bread	jordan		10		
+bread	10	row	bread	egypt		10		
+bread	11	row	bread	mexico		10		
+bread	12	row	bread	norway		10		
+bread	13	row	bread	spain		10		
+bread	14	row	bread	poland		10		
+bread	15	row	bread	portugal		10		
+bread	16	row	bread	czechia		10		
+bread	17	more	bread	czechia		10		
+bread	18	more	bread	czechia		10		
+bread	19	row	bread	france		10		
+bread	20	row	bread	croatia		10		
+bread	21	row	bread	russia		10		
+bread	22	row	bread	switzerland		10		
+bread	23	row	bread	turkey		10		
+milk	1	row	milk	eu		11		
+milk	2	row	milk	eastern-europe		11		
+milk	3	row	milk	former-ussr-europe		11		
+milk	4	row	milk	russia-and-cis		11		
+milk	5	row	milk	united-states canada		11		
+milk	6	row	milk	mexico central-and-south-america		11		
+milk	7	row	milk	south-africa		11		
+milk	8	row	milk	india		11		
+milk	9	row	milk	far-east		11		
+milk	10	row	milk	australia new-zealand papua-new-guinea		11		
+alcohol-kosher	1	row	whisky			18		
+alcohol-kosher	2	row	bourbon			18		
+alcohol-kosher	3	row	tequila			18		
+alcohol-kosher	4	row	beer	europe united-states canada latin-america south-africa russia australia new-zealand papua-new-guinea turkey		18		
+alcohol-kosher	5	row	beer	india china far-east japan africa arab-countries		18		
+alcohol-kosher	6	row	rum			18		
+alcohol-kosher	7	row	gin			18		
+alcohol-supervision	1	row	liqueur			18		
+alcohol-supervision	2	row	vodka			18		
+alcohol-supervision	3	row	flavoured-beer			18		
+alcohol-supervision	4	row	ouzo			18		
+alcohol-supervision	5	row	arak			18		
+alcohol-supervision	6	row	brandy			18		
+alcohol-supervision	7	row	aperitif			18		
+fish-21	1	fish			fish-surgeonfish	21		
+fish-21	2	fish			fish-sturgeon	21		
+fish-21	3	fish			fish-albula	21		
+fish-21	4	fish			fish-anabas	21		
+fish-21	5	fish			fish-black-cod	21		
+fish-21	6	fish			fish-sea-carp	21		
+fish-21	7	fish			fish-herring-smelt	21		
+fish-21	8	fish			fish-indian-driftfish	21		
+fish-21	9	fish			fish-ruff	21		
+fish-21	10	fish			fish-smelt	21		
+fish-21	11	fish			fish-whitebait	21		
+fish-21	12	fish			fish-flagfin	21		
+fish-21	13	fish			fish-spider-fish	21		
+fish-21	14	fish			fish-garfish	21		
+fish-21	15	fish			fish-needlefish	21		
+fish-21	16	fish			fish-brill	21		
+fish-22	1	fish			fish-ocean-whitefish	22		
+fish-22	2	fish			fish-tilefish	22		
+fish-22	3	fish			fish-green-mackerel	22		
+fish-22	4	fish			fish-mackerel-round-scad	22		
+fish-22	5	fish			fish-leerfish	22		
+fish-22	6	fish			fish-yellowtail	22		
+fish-22	7	fish			fish-pompano	22		
+fish-22	8	fish			fish-moonfish	22		
+fish-22	9	fish			fish-sucker	22		
+fish-22	10	fish			fish-rock-bass	22		
+fish-22	11	fish			fish-sunfish	22		
+fish-22	12	fish			fish-black-bass	22		
+fish-22	13	fish			fish-smallmouth-bass	22		
+fish-22	14	fish			fish-milkfish	22		
+fish-22	15	fish			fish-fingerfin	22		
+fish-22	16	fish			fish-wolf-herring	22		
+fish-22	17	fish			fish-tilapia	22		
+fish-22	18	fish			fish-st-peters-fish	22		
+fish-22	19	fish			fish-shad	22		
+fish-22	20	fish			fish-silver-carp	22		
+fish-22	21	fish			fish-flying-gurnard	22		
+fish-22	22	fish			fish-anchovy	22		
+fish-22	23	fish-more			fish-anchovy	22		
+fish-23	1	fish			fish-pike	23		
+fish-23	2	fish			fish-cod	23		
+fish-23	3	fish			fish-merlan	23		
+fish-23	4	fish			fish-goldeye	23		
+fish-23	5	fish			fish-dab	23		
+fish-23	6	fish			fish-sailfish	23		
+fish-23	7	fish			fish-victoria-perch	23		
+fish-23	8	fish			fish-whiting	23		
+fish-23	9	fish			fish-bass	23		
+fish-23	10	fish			fish-white-bass	23		
+fish-23	11	fish			fish-whitefish	23		
+fish-23	12	fish			fish-trout	23		
+fish-23	13	fish			fish-red-drum	23		
+fish-23	14	fish			fish-queenfish	23		
+fish-23	15	fish			fish-spanish-mackerel	23		
+fish-23	16	fish			fish-tuna	23		
+fish-23	17	fish			fish-buffalo-fish	23		
+fish-23	18	fish			fish-red-snapper	23		
+fish-23	19	fish			fish-snapper	23		
+fish-23	20	fish			fish-marlin	23	53	
+fish-23	21	fish			fish-redfin	23		
+fish-23	22	fish			fish-redfish	23		
+fish-23	23	fish			fish-grouper	23		
+fish-23	24	fish			fish-tilapia-cichlids	23		
+fish-23	25	fish			fish-atlantic-salmon	23		
+fish-23	26	skip				23		
+kashering-types	1	row	earthenware			29	67 68	
+kashering-types	2	row	glassware			29	69 70	
+kashering-types	3	row	metal-utensils			29		
+kashering-types	4	row	plastic-utensils			29	71	
+kashering-types	5	row	utensils-with-handles			29	72	
+kashering-practice	1	more	glassware			29	74	
+kashering-practice	2	more	earthenware			29		
+kashering-practice	3	row	toaster			29		
+kashering-practice	4	row	sink			29	75	
+kashering-practice-30	1	row	gas-hob			30	76	
+kashering-practice-30	2	row	electric-hob			30		
+kashering-practice-30	3	row	dishwasher			30		
+kashering-practice-30	4	row	microwave			30		
+kashering-practice-30	5	row	frying-pan			30	77	
+kashering-practice-30	6	row	cutlery			30		
+kashering-practice-30	7	row	electric-kettle			30		
+kashering-practice-30	8	row	oven			30	78	
+kashering-practice-30	9	row	baking-tray			30		

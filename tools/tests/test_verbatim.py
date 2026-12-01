@@ -162,3 +162,30 @@ def test_cell_before_trailing_empty_cell_passes(make_entry):
 
 def test_part_of_cell_before_empty_cell_fails(make_entry):
     assert _errs(make_entry, "המדינה / האזור", "שם המדינה / האזור |") != []
+
+
+# A footnote marker glued after sentence punctuation in mid-line ends the sentence.
+_MARKER_REF = "לכאורה הדרך היחידה היא להשגיח על החליבה.10 לאור זה נשאלת השאלה מה דין החלב בחו\"ל?"
+
+
+def test_line_ending_with_marker_matches_mid_line(make_entry):
+    assert _errs(make_entry, "לכאורה הדרך היחידה היא להשגיח על החליבה.10", _MARKER_REF) == []
+
+
+def test_line_ending_at_punctuation_before_marker_matches(make_entry):
+    assert _errs(make_entry, "לכאורה הדרך היחידה היא להשגיח על החליבה.", _MARKER_REF) == []
+
+
+def test_half_word_before_marker_still_fails(make_entry):
+    assert _errs(make_entry, "לכאורה הדרך היחידה היא להשגיח על החלי", _MARKER_REF) != []
+    assert _errs(make_entry, "לכאורה הדרך היחידה היא להשגיח על החליבה.1", _MARKER_REF) != []
+
+
+def test_decimal_number_is_not_a_marker(make_entry):
+    assert _errs(make_entry, "החמאה מכילה לרוב כ-3.5", "החמאה מכילה לרוב כ-3.5 אחוז שומן.") != []
+
+
+def test_sentence_after_marker_is_reported_unused_on_its_own(make_entry):
+    e = make_entry(ruling="לכאורה הדרך היחידה היא להשגיח על החליבה.10")
+    _, unused = check_verbatim([e], {1: _MARKER_REF})
+    assert unused == ["לאור זה נשאלת השאלה מה דין החלב בחו\"ל?"]

@@ -51,3 +51,8 @@ def test_presentation_forms_fold_to_plain_letters():  # R6: page 1 uses U+FB31, 
     assert tokens("\ufb31\u05d9\u05df") == ["בין"]
     assert tokens("ﬡ") == ["א"]  # wide alef: compatibility-only, needs NFKC
     assert normalise("ﬡ בּ") == "א ב"
+
+
+def test_sentences_split_after_footnote_marker():
+    assert sentences("על החליבה.10 לאור זה נשאלת?") == ["על החליבה.10", "לאור זה נשאלת?"]
+    assert sentences("סעיף 3.5 מותר") == ["סעיף 3.5 מותר"]

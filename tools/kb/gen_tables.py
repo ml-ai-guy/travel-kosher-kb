@@ -11,6 +11,11 @@ Tables are read from `source/guide.txt` (rows one per line, cells separated by `
 
 Two rows giving one name without `more` is an error, and so is a table row missing from the map.
 English summaries come from `tools/data/table-summaries.tsv`; nothing under `## Ruling` is written by hand.
+
+Where the guide's prose rules on a category and territory that a table row already made, the prose sentences
+are listed in `tools/data/table-extra-lines.tsv` (stem, page, text) and appended under `## Ruling` after the
+table cells, so one ruling holds both; the entry then cites every page it quotes. The `background` column of
+`table-map.tsv` names guide sections (stems under `bundle/guides/`) linked under `## Background`.
 """
 
 import hashlib
@@ -123,10 +128,16 @@ class Planned:
     territory: str
     table: str
     parts: list[Part] = field(default_factory=list)
+    extra: list[tuple[int, str]] = field(default_factory=list)
+    background: list[str] = field(default_factory=list)
 
     @property
     def page(self) -> int:
         return self.parts[0].page
+
+    @property
+    def pages(self) -> list[int]:
+        return sorted({self.page, *(n for n, _ in self.extra)})
 
 
 def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planned]:
@@ -158,11 +169,13 @@ def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planne
                 raise ValueError(f"table-map: bad fish stem {r['stem']}")
         else:
             names = [f"{r['category']}-{x}" for x in (r["territories"].split() or ["global"])]
+        background = (r.get("background") or "").split()
         for stem in names:
             if kind in ("more", "fish-more"):
                 if stem not in plan:
                     raise ValueError(f"table-map: {table} row {n}: 'more' but no earlier {stem}")
                 plan[stem].parts.append(part)
+                plan[stem].background += [b for b in background if b not in plan[stem].background]
                 continue
             if stem in plan:
                 first = plan[stem].parts[0]
@@ -171,6 +184,7 @@ def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planne
                 plan[stem] = Planned(stem, "FishSpecies", "fish", "", table, [part])
             else:
                 plan[stem] = Planned(stem, "Ruling", r["category"], stem[len(r["category"]) + 1:], table, [part])
+            plan[stem].background = list(background)
     missing = [f"{name} row {i}" for name, t in tables.items() for i in range(1, len(t["rows"]) + 1)
                if (name, i) not in seen]
     if missing:
@@ -202,7 +216,15 @@ def _ruling_lines(p: Planned) -> list[str]:
         out += [n, ""]
     out = out[:-1]
     out[-1] += FOOT
+    if p.extra:
+        for _, text in p.extra:
+            out += ["", text]
+        out[-1] += FOOT
     return out
+
+
+def _pages_text(pages: list[int]) -> str:
+    return ", ".join(str(n) for n in pages)
 
 
 def _node(root: Path, folder: str, stem: str) -> tuple[str, str, list[str], list[str]]:
@@ -229,6 +251,11 @@ def _in(title: str) -> str:
 
 
 def _front(title, description, tags, page, digest, extra) -> list[str]:
+    """page: one page number, or a list of them."""
+    pages = page if isinstance(page, list) else [page]
+    source = _guide_source(_pages_text(pages), digest)
+    if len(pages) > 1:
+        source["title"] = source["title"].replace(" page ", " pages ")
     return [
         "---",
         f"type: {extra.pop('type')}",
@@ -238,7 +265,7 @@ def _front(title, description, tags, page, digest, extra) -> list[str]:
         "status: draft",
         f"generated: {GEN_GENERATED}",
         "sources:",
-        f"  - {_flow(_guide_source(str(page), digest))}",
+        f"  - {_flow(source)}",
         *(f"{k}: {v}" for k, v in extra.items()),
         "---",
     ]
@@ -265,7 +292,7 @@ def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str
     tags = _dedupe([p.category, p.territory, *_category_ancestors(bundle, p.category),
                     *TABLE_TAGS.get(p.table, [])])
     also = _dedupe([cat_he, cat_title, *cat_names, *([] if glob else [ter_he, ter_title, *ter_names[:3]]), *aka])
-    lines = _front(title, description, tags, p.page, digest,
+    lines = _front(title, description, tags, p.pages, digest,
                    {"type": "Ruling", "category": p.category, "territory": p.territory})
     lines += [
         f"English summary (not the ruling): {summary}",
@@ -281,8 +308,16 @@ def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str
         f"- [{ter_title}](../territories/{p.territory}.md)",
         f"- [{cat_title}](../categories/{p.category}.md)",
         "",
-        f"{FOOT}: כשרות בחו״ל, עמ׳ {p.page}.",
     ]
+    if p.background:
+        lines += ["## Background", ""]
+        for stem in p.background:
+            path = bundle / "guides" / f"{stem}.md"
+            if not path.exists():
+                raise ValueError(f"{p.stem}: background guide section {stem} does not exist")
+            lines.append(f"- [{load_entry(path).meta['title']}](../guides/{stem}.md)")
+        lines.append("")
+    lines.append(f"{FOOT}: כשרות בחו״ל, עמ׳ {_pages_text(p.pages)}.")
     return "\n".join(lines) + "\n"
 
 
@@ -352,6 +387,12 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     pages = read_pages(source / "guide.txt")
     tables = read_tables(source / "guide.txt")
     plan = plan_rulings(_rows(data / "table-map.tsv"), tables, pages)
+    for r in _rows(data / "table-extra-lines.tsv"):
+        if r["stem"] not in plan or plan[r["stem"]].kind != "Ruling":
+            raise ValueError(f"table-extra-lines: {r['stem']} is not a ruling made from a table")
+        if not r["page"].isdigit() or int(r["page"]) not in pages:
+            raise ValueError(f"table-extra-lines: {r['stem']}: bad page {r['page']}")
+        plan[r["stem"]].extra.append((int(r["page"]), r["text"]))
     summaries = {(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}
     for (table, row) in summaries:
         if table not in tables or not 1 <= row <= len(tables[table]["rows"]):

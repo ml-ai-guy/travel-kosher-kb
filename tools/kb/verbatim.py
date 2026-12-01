@@ -20,6 +20,8 @@ _END_PUNCT = ".?!:"
 _CELL = " | "
 # A row that starts or ends with an empty cell is written "| x | y" or "x | y |".
 _LEAD, _TRAIL = "| ", " |"
+# Sentence punctuation after a letter, then a footnote marker (digits) glued to it: "החליבה.10".
+_MARKER_END = re.compile(r"(?<![0-9])[.?!:][0-9]+$")
 
 
 def _source_ids(entry: Entry) -> list[str]:
@@ -40,7 +42,8 @@ def _boundary_match(line: str, ref: str) -> bool:
         j = i + len(line)
         starts = (i == 0 or ref[:i].endswith(_CELL) or ref[:i] == _LEAD
                   or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT))
-        ends = j == len(ref) or ref[j:].startswith(_CELL) or ref[j:] == _TRAIL or ref[j - 1] in _END_PUNCT
+        ends = (j == len(ref) or ref[j:].startswith(_CELL) or ref[j:] == _TRAIL or ref[j - 1] in _END_PUNCT
+                or (ref[j] == " " and _MARKER_END.search(line) is not None))
         if starts and ends:
             return True
         i = ref.find(line, i + 1)

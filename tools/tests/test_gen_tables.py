@@ -206,3 +206,84 @@ def test_unmapped_table_row_raises():
     tables = {"milk": {"page": 11, "header": [], "rows": [["a", "b"], ["c", "d"]]}}
     with pytest.raises(ValueError, match="not mapped"):
         plan_rulings([_row(row="1")], tables)
+
+
+# ---------------------------------------------------------------- R20: prose lines and background links
+
+_RUM_LINE = "רוב מותגי הרום המפורסמים (Bacardi, Capitan Morgan) נחשבים כשרים (Negrita אינו כשר!)."
+
+
+def _tmp_data(tmp_path, extra_rows=(), background=None):
+    """A copy of tools/data and the bundle; extra_rows go in table-extra-lines.tsv, background maps
+    (table, row) -> background cell of table-map.tsv."""
+    data = tmp_path / "data"
+    shutil.copytree(ROOT / "tools" / "data", data)
+    shutil.copytree(ROOT / "bundle", tmp_path / "bundle")
+    (data / "table-extra-lines.tsv").write_text(
+        "stem\tpage\ttext\n" + "".join(f"{s}\t{p}\t{t}\n" for s, p, t in extra_rows), encoding="utf-8")
+    if background:
+        lines = (data / "table-map.tsv").read_text(encoding="utf-8").splitlines()
+        head = lines[0].split("\t")
+        col = head.index("background")
+        out = [lines[0]]
+        for ln in lines[1:]:
+            cells = ln.split("\t")
+            cells[col] = background.get((cells[0], cells[1]), cells[col])
+            out.append("\t".join(cells))
+        (data / "table-map.tsv").write_text("\n".join(out) + "\n", encoding="utf-8")
+    return data, tmp_path / "bundle"
+
+
+def test_extra_lines_follow_table_cells(tmp_path):
+    from kb import gen_tables
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, [("rum-global", "18", _RUM_LINE)])
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    e = load_entry(bundle / "rulings" / "rum-global.md")
+    lines = [l for l in e.sections["Ruling"].splitlines() if l.strip()]
+    assert lines[0].lstrip("- ") == "כשר ללא השגחה"
+    assert lines[-1] == _RUM_LINE + "[^guide-2024]"
+
+
+def test_extra_lines_from_another_page_cite_both_pages(tmp_path):
+    from kb import gen_tables
+    from kb.entries import load_entry
+
+    beer = "בארצות המזרח ואפריקה יש להימנע מלשתות בירות מקומיות, אולם בירות מיובאות אפשר להתיר."
+    data, bundle = _tmp_data(tmp_path, [("beer-africa", "16", beer)])
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    e = load_entry(bundle / "rulings" / "beer-africa.md")
+    assert e.meta["sources"][0]["title"] == "כשרות בחו״ל, 2024 edition, pages 16, 18"
+    assert e.body.rstrip().endswith("[^guide-2024]: כשרות בחו״ל, עמ׳ 16, 18.")
+    assert beer + "[^guide-2024]" in e.sections["Ruling"]
+
+
+def test_extra_line_for_unknown_stem_raises(tmp_path):
+    from kb import gen_tables
+
+    data, bundle = _tmp_data(tmp_path, [("rum-atlantis", "18", _RUM_LINE)])
+    with pytest.raises(ValueError, match="rum-atlantis"):
+        gen_tables.write_tables(data, ROOT / "source", bundle)
+
+
+def test_background_column_writes_links(tmp_path):
+    from kb import gen_tables, link_rulings
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, background={("alcohol-kosher", "6"): "getting-started"})
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    link_rulings.link_all(bundle)
+    e = load_entry(bundle / "rulings" / "rum-global.md")
+    assert e.links["Background"][0].name == "getting-started.md"
+    assert e.sections["Background"].splitlines()[0] == "- [Getting started](../guides/getting-started.md)"
+    assert list(e.sections)[-1] == "Background"
+    assert "Background" not in load_entry(bundle / "rulings" / "gin-global.md").sections
+
+
+def test_background_to_missing_guide_raises(tmp_path):
+    from kb import gen_tables
+
+    data, bundle = _tmp_data(tmp_path, background={("alcohol-kosher", "6"): "guide-nowhere"})
+    with pytest.raises(ValueError, match="guide-nowhere"):
+        gen_tables.write_tables(data, ROOT / "source", bundle)
