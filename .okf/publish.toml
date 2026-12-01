@@ -23,7 +23,7 @@
 # The environment variables OKF_PUBLISH_FUNCTION and OKF_PUBLISH_REGION override `function` and
 # `region` for one run.
 schema_version = 1
-instance = "graphrag-your-kb"
+instance = "graphrag-travel-kosher"
 minimum_engine = "0.2.0"
 region = "us-east-1"
 bundle_root = "bundle"
