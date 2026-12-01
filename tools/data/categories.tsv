@@ -73,3 +73,20 @@ shabbat-travel	Shabbat while travelling	שבת בחו"ל	31		שבת; Shabbat; Sh
 shabbat-journeys	Travel on Friday and Shabbat	נסיעות בערב שבת ובשבת	31	shabbat-travel	תחבורה ציבורית; טיסה בשבת; הפלגה; public transport; flight on Shabbat; cruise; ship		
 shabbat-hotel	Shabbat in a hotel or holiday flat	שהייה במלון ובצימר בשבת	34	shabbat-travel	נרות שבת; קידוש; מעליות; כרטיס מגנטי; חיישנים; עירוב חצרות; Shabbat candles; elevator; lift; key card; sensors; automatic doors; hot water; eruv		
 shabbat-outings	Outings and sightseeing on Shabbat	טיולים ובילויים בשבת	36	shabbat-travel	טלטול; אתרי תיירות; מוזיאונים; carrying; tourist sites; museums; swimming		
+shabbat-friday-travel	Travel on Friday before Shabbat	טיולים, נסיעות וטיסות בערב שבת	31	shabbat-journeys	ערב שבת; יום שישי; Friday travel; Erev Shabbat; arriving before Shabbat		
+shabbat-public-transport	Public transport on Shabbat	נסיעה בתחבורה ציבורית בשבת	31	shabbat-journeys	תחבורה ציבורית; רכבת; אוטובוס; מונית; public transport; train; bus; taxi; tram; metro		
+shabbat-flight	Flying on Shabbat	טיסה	32	shabbat-journeys	טיסה בשבת; נחיתה בשבת; flight on Shabbat; landing on Shabbat	Kosher food on flights is under Flights and airports.	flights
+shabbat-cruise	Sailing and cruises on Shabbat	הפלגה בשבת	32	shabbat-journeys	הפלגה; ספינה; אנייה; cruise; ship; boat; ferry; sailing		
+shabbat-candles-kiddush	Shabbat candles and kiddush in a hotel	נרות שבת וקידוש	34	shabbat-hotel	נרות שבת; קידוש; הבדלה; Shabbat candles; electric candles; kiddush; havdalah		
+shabbat-elevator	Elevators and escalators on Shabbat	מעליות	34	shabbat-hotel	מעלית; מעלית שבת; מדרגות נעות; elevator; lift; Shabbat elevator; escalator		
+shabbat-hotel-room	Entering the hotel room on Shabbat	כניסה לחדר	34	shabbat-hotel	כרטיס אלקטרוני; כרטיס מגנטי; key card; room key; minibar; fridge light		
+shabbat-sensors	Sensors and automatic doors on Shabbat	חיישני תאורה ודלתות אוטומטיות	35	shabbat-hotel	חיישנים; דלת אוטומטית; sensor; motion sensor; automatic door; electric toilet		
+shabbat-hot-water	Hot water in a hotel on Shabbat	מים חמים	36	shabbat-hotel	מים חמים; מקלחת; hot water; shower; boiler		
+shabbat-hotel-eruv	Carrying inside a hotel (eruv chatzerot)	עירוב חצרות – טלטול בתוך המלון	36	shabbat-hotel	עירוב חצרות; eruv chatzerot; carrying in a hotel	Carrying outside is under Carrying on Shabbat.	shabbat-carrying
+shabbat-hotel-dining	Hotel dining rooms and restaurants on Shabbat	חדרי אוכל ומסעדות	36	shabbat-hotel	חדר אוכל; dining room; hotel restaurant; paying for meals		
+shabbat-hotel-checkout	Leaving the hotel on Shabbat	עזיבת המלון	36	shabbat-hotel	צ'ק אאוט; check-out; checkout; leaving the hotel; suitcase		
+shabbat-carrying	Carrying on Shabbat	טלטול והוצאה	37	shabbat-outings	עירוב; טלטול; הוצאה; eruv; carrying; Shabbat belt; stroller; passport	Carrying inside a hotel is under Carrying inside a hotel (eruv chatzerot).	shabbat-hotel-eruv
+shabbat-swimming	Swimming and water on Shabbat	מקורות מים ורחיצה	38	shabbat-outings	רחיצה; בריכה; שחייה; swimming; pool; river; sea; bathing		
+shabbat-tourist-sites	Tourist sites on Shabbat	אתרי תיירות	38	shabbat-outings	גן חיות; כרטיסי כניסה; zoo; tourist attraction; entrance ticket; binoculars		
+shabbat-museums	Museums and exhibitions on Shabbat	מוזיאונים ותערוכות	39	shabbat-outings	מוזיאון; תערוכה; museum; exhibition; captions		
+shabbat-weekday-matters	Shops, markets and timetables on Shabbat	דברי חולין	39	shabbat-outings	חנויות; שוק; לוחות זמנים; shopping; window shopping; market; timetable		

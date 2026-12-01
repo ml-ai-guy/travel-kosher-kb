@@ -38,6 +38,8 @@ Check the page image (`source/pages/pNN.png`, made by `just extract`) against ea
 
 - p26 diagram vs p11 milk table: "צ'אי הודי עם חלב בהודו בלבד" is permitted, but the India milk row allows only imported UHT milk ("חלב עמיד מיובא"). Is Indian chai made with local milk permitted in India (and if so, why does the milk restriction not apply), or only chai made with imported UHT milk? `chai-india` notes the tension.
 
+- p34 fn 40: "אם מפעיל עבור קבוצה שיש בה גויים, אזי אם ברור שהיה עושה זה גם עבור הגויים מצד עצמם, אין צורך בכך שיהיו רוב יהודים (שו"ע או"ח רעו, ו)." Shulchan Aruch OC 276:6 speaks of a majority of non-Jews. Is "רוב יהודים" what is meant, or is it a slip for "רוב גויים" (the non-Jews need not be the majority)? shabbat-elevator-global renders it as 'the share of Jews in the group does not matter' and quotes the words.
+
 ## Every table row and every line mixing Hebrew with Latin text, by page
 
 ### Page 2
