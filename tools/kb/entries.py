@@ -1,0 +1,73 @@
+"""Parse bundle entries: YAML frontmatter, `## ` sections and relative Markdown links."""
+
+import os
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
+
+_FRONTMATTER = re.compile(r"\A---\n(.*?)\n---[ \t]*(?:\n|\Z)(.*)\Z", re.S)
+_HEADING = re.compile(r"^## (.+?)\s*$")
+_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
+
+
+@dataclass
+class Entry:
+    path: Path
+    id: str
+    meta: dict
+    body: str
+    sections: dict[str, str]
+    links: dict[str, list[Path]]
+
+
+def entry_id(path) -> str:
+    return Path(path).stem.upper().replace("-", "_")
+
+
+def _split_sections(body: str) -> dict[str, str]:
+    chunks: dict[str, list[str]] = {"": []}
+    current = ""
+    for line in body.splitlines():
+        m = _HEADING.match(line)
+        if m:
+            current = m.group(1)
+            chunks.setdefault(current, [])
+        else:
+            chunks[current].append(line)
+    return {name: "\n".join(lines).strip() for name, lines in chunks.items()}
+
+
+def _links(path: Path, sections: dict[str, str]) -> dict[str, list[Path]]:
+    out: dict[str, list[Path]] = {}
+    for name, text in sections.items():
+        found = []
+        for target in _LINK.findall(text):
+            target = target.split("#", 1)[0]
+            if not target or re.match(r"[a-z][a-z0-9+.-]*:", target, re.I):
+                continue
+            found.append(Path(os.path.normpath(path.parent / target)))
+        if found:
+            out[name] = found
+    return out
+
+
+def load_entry(path) -> Entry:
+    path = Path(path)
+    m = _FRONTMATTER.match(path.read_text(encoding="utf-8"))
+    if not m:
+        raise ValueError(f"{path}: no YAML frontmatter")
+    try:
+        meta = yaml.safe_load(m.group(1))
+    except yaml.YAMLError as e:
+        raise ValueError(f"{path}: unparseable frontmatter: {e}") from e
+    if not isinstance(meta, dict):
+        raise ValueError(f"{path}: frontmatter is not a mapping")
+    body = m.group(2)
+    sections = _split_sections(body)
+    return Entry(path, entry_id(path), meta, body, sections, _links(path, sections))
+
+
+def load_bundle(root) -> list[Entry]:
+    return [load_entry(p) for p in sorted(Path(root).rglob("*.md")) if p.name != "index.md"]

@@ -14,7 +14,14 @@ def read_pages(path) -> dict[int, str]:
     """Parse a page-marked file into {page number: text}."""
     text = pathlib.Path(path).read_text(encoding="utf-8")
     parts = _MARK_RE.split(text)
-    return {int(n): body for n, body in zip(parts[1::2], parts[2::2])}
+    if parts[0].strip():
+        raise ValueError(f"{path}: text before the first page mark")
+    pages = {}
+    for n, body in zip(parts[1::2], parts[2::2]):
+        if int(n) in pages:
+            raise ValueError(f"{path}: duplicate page {int(n)}")
+        pages[int(n)] = body
+    return pages
 
 
 def extract_raw(pdf, out) -> None:

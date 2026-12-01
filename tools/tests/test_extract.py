@@ -1,5 +1,7 @@
 import re
 
+import pytest
+
 from kb.extract import PAGE_MARK, read_pages
 
 
@@ -61,3 +63,23 @@ def test_fish_rows_have_hebrew_and_english_name_columns(tables):
 def test_fish_tables_have_four_columns(tables):
     for key in ("p21-t1", "p22-t1", "p23-t1"):
         assert {len(r) for r in tables[key]} == {4}, key
+
+
+def test_read_pages_rejects_duplicate_page(tmp_path):
+    f = tmp_path / "g.txt"
+    f.write_text("===== PAGE 1 =====\nא\n===== PAGE 1 =====\nב\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="duplicate page 1"):
+        read_pages(f)
+
+
+def test_read_pages_rejects_text_before_first_mark(tmp_path):
+    f = tmp_path / "g.txt"
+    f.write_text("stray\n===== PAGE 1 =====\nא\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="before the first page mark"):
+        read_pages(f)
+
+
+def test_read_pages_allows_leading_whitespace(tmp_path):
+    f = tmp_path / "g.txt"
+    f.write_text("\n\n===== PAGE 1 =====\nא\n", encoding="utf-8")
+    assert read_pages(f) == {1: "א\n"}

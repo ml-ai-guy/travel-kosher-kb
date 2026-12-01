@@ -60,7 +60,11 @@ okf *args:
 check-reference:
     cd tools && uv run python -m kb.reference ../source
 
+# Prove every Hebrew sentence copied from the guide is in source/guide.txt; writes eval/unused-guide-text.md.
+check-verbatim:
+    cd tools && uv run python -m kb.verbatim ..
+
 okf-check:
     just okf check bundle --base origin/main
 
-check: test check-reference okf-check
+check: test check-reference check-verbatim okf-check
