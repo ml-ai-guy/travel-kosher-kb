@@ -41,7 +41,8 @@ def _boundary_match(line: str, ref: str) -> bool:
     while i != -1:
         j = i + len(line)
         starts = (i == 0 or ref[:i].endswith(_CELL) or ref[:i] == _LEAD
-                  or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT))
+                  or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT)
+                  or (ref[i - 1] == " " and _MARKER_END.search(ref[: i - 1]) is not None))
         ends = (j == len(ref) or ref[j:].startswith(_CELL) or ref[j:] == _TRAIL or ref[j - 1] in _END_PUNCT
                 or (ref[j] == " " and _MARKER_END.search(line) is not None))
         if starts and ends:

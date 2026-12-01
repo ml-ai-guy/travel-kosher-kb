@@ -224,7 +224,14 @@ def _ruling_lines(p: Planned) -> list[str]:
 
 
 def _pages_text(pages: list[int]) -> str:
-    return ", ".join(str(n) for n in pages)
+    """'11', '11–12' (a run), '16, 18'."""
+    runs: list[list[int]] = []
+    for n in sorted(pages):
+        if runs and n == runs[-1][-1] + 1:
+            runs[-1].append(n)
+        else:
+            runs.append([n])
+    return ", ".join(str(r[0]) if len(r) == 1 else f"{r[0]}–{r[-1]}" for r in runs)
 
 
 def _node(root: Path, folder: str, stem: str) -> tuple[str, str, list[str], list[str]]:

@@ -287,3 +287,11 @@ def test_background_to_missing_guide_raises(tmp_path):
     data, bundle = _tmp_data(tmp_path, background={("alcohol-kosher", "6"): "guide-nowhere"})
     with pytest.raises(ValueError, match="guide-nowhere"):
         gen_tables.write_tables(data, ROOT / "source", bundle)
+
+
+def test_pages_text_collapses_runs():
+    from kb.gen_tables import _pages_text
+
+    assert _pages_text([18]) == "18"
+    assert _pages_text([16, 18]) == "16, 18"
+    assert _pages_text([15, 16, 18]) == "15–16, 18"

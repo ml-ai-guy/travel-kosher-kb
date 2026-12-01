@@ -189,3 +189,11 @@ def test_sentence_after_marker_is_reported_unused_on_its_own(make_entry):
     e = make_entry(ruling="לכאורה הדרך היחידה היא להשגיח על החליבה.10")
     _, unused = check_verbatim([e], {1: _MARKER_REF})
     assert unused == ["לאור זה נשאלת השאלה מה דין החלב בחו\"ל?"]
+
+
+def test_line_starting_after_marker_matches(make_entry):
+    assert _errs(make_entry, "לאור זה נשאלת השאלה מה דין החלב בחו\"ל?", _MARKER_REF) == []
+
+
+def test_line_starting_after_decimal_number_fails(make_entry):
+    assert _errs(make_entry, "אחוז שומן ומים.", "החמאה מכילה לרוב כ-3.5 אחוז שומן ומים.") != []
