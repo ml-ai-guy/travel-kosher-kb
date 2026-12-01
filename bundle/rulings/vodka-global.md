@@ -1,7 +1,7 @@
 ---
 type: Ruling
 title: "Vodka, worldwide"
-description: "Vodka is on the guide's list of drinks that need kosher supervision: most premium brands are known to be kosher, but flavoured vodka needs kosher certification (Finlandia Blackcurrant, Cranberry and Lime are not kosher), cheap vodka may be fortified with wine alcohol, and all vodka needs special kosher-for-Pesach certification."
+description: "Vodka is on the guide's list of drinks that need kosher supervision: most premium brands are known to be kosher, but flavoured vodka needs kosher certification (Finlandia Blackcurrant, Cranberry and Lime are not kosher), cheap vodka may be fortified with wine alcohol, and all vodka needs special kosher-for-Pesach certification (vodka may be chametz)."
 tags: [vodka, global, alcohol, needs-supervision]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
@@ -10,9 +10,9 @@ sources:
 category: vodka
 territory: global
 ---
-English summary (not the ruling): The guide lists vodka as needing kosher supervision. The guide adds (p16): most of the world's famous vodka brands are known to be kosher; dozens of flavoured vodkas may be a problem because of the flavour extracts added to them. For example Finlandia (the vodka most drunk in Israel): most Finlandia brands are kosher, but Finlandia Blackcurrant, Finlandia Cranberry and Finlandia Lime are not kosher, as some of their ingredients are uncertain. Footnote 37: mainly in cheap brands ('dirty vodka') the maker sometimes strengthens the vodka with alcohol from another source, often alcohol distilled from surplus wine, forbidden as stam yeinam. In summary: most premium vodka brands are known to be kosher; flavoured vodka needs kosher certification because not every brand is kosher; every vodka needs special kosher-for-Pesach certification.
+English summary (not the ruling): The guide lists vodka as needing kosher supervision. The guide adds (p16): most of the world's famous vodka brands are known to be kosher; dozens of flavoured vodkas may be a problem because of the flavour extracts added to them. For example Finlandia (the vodka most drunk in Israel): most Finlandia brands are kosher, but Finlandia Blackcurrant, Finlandia Cranberry and Finlandia Lime are not kosher, as some of their ingredients are uncertain. Footnote 37: mainly in cheap brands ('dirty vodka') the maker sometimes strengthens the vodka with alcohol from another source, often alcohol distilled from surplus wine, forbidden as stam yeinam. In summary: most premium vodka brands are known to be kosher; flavoured vodka needs kosher certification because not every brand is kosher; every vodka needs special kosher-for-Pesach certification. Footnote 36: vodka may therefore be chametz on Pesach.
 
-Also known as: וודקה, Vodka, vodca, Wodka, flavoured vodka, Finlandia, Absolut, Finlandia Blackcurrant, Finlandia Cranberry, Finlandia Lime, flavored vodka, Grey Goose, Pesach
+Also known as: וודקה, Vodka, vodca, Wodka, flavoured vodka, Finlandia, Absolut, Finlandia Blackcurrant, Finlandia Cranberry, Finlandia Lime, flavored vodka, Grey Goose, Pesach, chametz
 
 ## Ruling
 
@@ -23,7 +23,9 @@ Also known as: וודקה, Vodka, vodca, Wodka, flavoured vodka, Finlandia, Abso
 
 לסיכום: רוב מותגי הוודקה היוקרתיים ידועים ככשרים; וודקה בטעמים חייבת כשרות מפני שלא כל המותגים כשרים. כל וודקה חייבת כשרות מיוחדת לפסח.
 
-37 בעיה אחרת הקיימת בעיקר במותגי הוודקה הזולים (המכונים בשפה המקצועית "וודקה מלוכלכת") נובעת מכך שלעתים היצרן מחזק את הוודקה על ידי הוספת אלכוהול ממקור אחר; לא פעם מדובר באלכוהול מזוקק מעודפי תעשיית היין האסור מדין "סתם יינם".[^guide-2024]
+37 בעיה אחרת הקיימת בעיקר במותגי הוודקה הזולים (המכונים בשפה המקצועית "וודקה מלוכלכת") נובעת מכך שלעתים היצרן מחזק את הוודקה על ידי הוספת אלכוהול ממקור אחר; לא פעם מדובר באלכוהול מזוקק מעודפי תעשיית היין האסור מדין "סתם יינם".
+
+36 ולכן וודקה עשויה להיות חמץ בפסח.[^guide-2024]
 
 ## Applies to
 

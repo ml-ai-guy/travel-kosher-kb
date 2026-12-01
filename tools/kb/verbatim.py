@@ -20,8 +20,9 @@ _END_PUNCT = ".?!:"
 _CELL = " | "
 # A row that starts or ends with an empty cell is written "| x | y" or "x | y |".
 _LEAD, _TRAIL = "| ", " |"
-# Sentence punctuation after a letter, then a footnote marker (digits) glued to it: "החליבה.10".
-_MARKER_END = re.compile(r"(?<![0-9])[.?!:][0-9]+$")
+# A footnote marker glued to sentence punctuation: "החליבה.10". The punctuation must follow a Hebrew word of two
+# letters or more, or a closing bracket or quote, so "א.1" (numbering), "v.2" and "3.5" are not markers.
+_MARKER_END = re.compile(r"(?:(?<=[א-ת][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+$")
 
 
 def _source_ids(entry: Entry) -> list[str]:

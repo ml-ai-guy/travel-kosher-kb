@@ -1,7 +1,7 @@
 ---
 type: Ruling
 title: "Whisky, worldwide"
-description: "Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision, and the guide permits whisky aged in wine casks at all four levels: bourbon casks, sherry casks, special casks and double-matured or finished whisky."
+description: "Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision, and the guide permits all four kinds it distinguishes: whisky aged in bourbon casks that never held wine, sherry-cask whisky, special-cask whisky aged on purpose in wine casks, and double-matured or finished whisky finished in wine casks."
 tags: [whisky, global, alcohol, kosher-without-supervision]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}

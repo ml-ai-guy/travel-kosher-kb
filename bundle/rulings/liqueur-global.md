@@ -1,7 +1,7 @@
 ---
 type: Ruling
 title: "Liqueur, worldwide"
-description: "Liqueur is on the guide's list of drinks that need kosher supervision: liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty."
+description: "Liqueur is on the guide's list of drinks that need kosher supervision and may be dairy (Irish cream, egg liqueur): liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty."
 tags: [liqueur, global, alcohol, needs-supervision]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
@@ -10,14 +10,16 @@ sources:
 category: liqueur
 territory: global
 ---
-English summary (not the ruling): The guide lists liqueur as needing kosher supervision. The guide adds (p17): liqueurs made from high-sugar fruits (peaches, pomegranates, oranges) usually have no kashrut problem; but to avoid a prohibition, the liqueur's kashrut must be verified with certainty.
+English summary (not the ruling): The guide lists liqueur as needing kosher supervision. The guide adds (p17): liqueurs made from high-sugar fruits (peaches, pomegranates, oranges) usually have no kashrut problem; but to avoid a prohibition, the liqueur's kashrut must be verified with certainty. The guide also notes (p17) that there are dairy liqueurs, such as Irish cream or egg liqueur, so a liqueur may be dairy.
 
-Also known as: ליקר, Liqueur, ליקרים, ליקר ביצים, אייריש קרים, Irish cream, egg liqueur, licor, Likör, fruit liqueur, peach liqueur, orange liqueur, pomegranate liqueur
+Also known as: ליקר, Liqueur, ליקרים, ליקר ביצים, אייריש קרים, Irish cream, egg liqueur, licor, Likör, fruit liqueur, peach liqueur, orange liqueur, pomegranate liqueur, dairy liqueur, Baileys
 
 ## Ruling
 
 - חייב השגחה
   - ליקר[^guide-2024]
+
+כמו כן קיימים ליקרים חלביים כמו אייריש קרים או ליקר ביצים.
 
 בליקרים העשויים מפירות מרובי סוכר (אפרסקים, רימונים, תפוזים) לא קיימת בדרך כלל בעיית כשרות. אולם כדי להימנע מאיסור יש לברר בצורה ודאית את כשרות הליקר.[^guide-2024]
 

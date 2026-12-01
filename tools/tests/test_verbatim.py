@@ -197,3 +197,17 @@ def test_line_starting_after_marker_matches(make_entry):
 
 def test_line_starting_after_decimal_number_fails(make_entry):
     assert _errs(make_entry, "אחוז שומן ומים.", "החמאה מכילה לרוב כ-3.5 אחוז שומן ומים.") != []
+
+
+def test_single_letter_numbering_is_not_a_marker(make_entry):
+    assert _errs(make_entry, "טוב מאוד לכולם.", "סעיף א.1 טוב מאוד לכולם.") != []
+    assert _errs(make_entry, "סעיף א.1", "סעיף א.1 טוב מאוד לכולם.") != []
+
+
+def test_latin_version_is_not_a_marker(make_entry):
+    assert _errs(make_entry, "של התוכנה החדשה.", "גרסה v.2 של התוכנה החדשה.") != []
+
+
+def test_marker_after_closing_bracket_or_quote(make_entry):
+    assert _errs(make_entry, "אחר כך נמשיך הלאה.", "כך נאמר (בספר).7 אחר כך נמשיך הלאה.") == []
+    assert _errs(make_entry, "אחר כך נמשיך הלאה.", 'כך נאמר "בספר".7 אחר כך נמשיך הלאה.') == []

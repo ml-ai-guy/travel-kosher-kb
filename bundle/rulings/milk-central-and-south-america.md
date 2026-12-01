@@ -1,7 +1,7 @@
 ---
 type: Ruling
 title: Milk in Central and South America
-description: "Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives."
+description: "Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives; this is the lenient view (chalav stam) that many authorities hold and others reject, and the author holds that a family travelling with children may certainly rely on it."
 tags: [milk, central-and-south-america, dairy, chalav-stam]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
@@ -10,7 +10,7 @@ sources:
 category: milk
 territory: central-and-south-america
 ---
-English summary (not the ruling): In Mexico and Central and South America the guide allows all liquid and UHT milk products without additives, without supervision.
+English summary (not the ruling): In Mexico and Central and South America the guide allows all liquid and UHT milk products without additives, without supervision. The guide frames this list (p11): many authorities hold that it is a question of likelihood: where milk of non-kosher animals is not milked and used, or costs much more than kosher milk, there is no fear of mixing and the milk is permitted; another reason given is government supervision: if the state checks that the product contains cow's milk, that counts as supervising the milking; such milk is called 'chalav stam', not chalav yisrael but not wholly forbidden either. Other authorities hold that the decree applies in every case and government supervision does not help. In the author's opinion a family travelling with children may certainly rely on the lenient view.
 
 Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל, חלב עמיד, חלב ניגר, chalav stam, cholov stam, chalav akum, chalav yisrael, cholov yisroel, UHT milk, long-life milk, fresh milk, lait, leche, Milch, latte, leite, mleko, молоко, מרכז ודרום אמריקה, Central and South America, דרום ומרכז אמריקה
 
@@ -18,6 +18,18 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 
 - מקסיקו, מרכז ודרום אמריקה
 - כל מוצרי חלב ניגר ועמיד ללא תוספות[^guide-2024]
+
+פוסקים רבים סוברים שעקרונית מדובר בשאלה של סבירות. במקום שבו לא נוהגים לחלוב ולהשתמש בחלב בהמות טמאות או שחלב הטמאות יקר בצורה משמעותית מחלב הטהורות, חשש העירוב אינו קיים והחלב מותר.11 נימוק נוסף שמעלים הפוסקים להיתר הוא קיומו של פיקוח ממשלתי. אם המדינה מפקחת על כך שהמוצר מכיל חלב פרה, יש לפיקוח תוקף כשל השגחה על החליבה. מבחינה הלכתית ראוי לכנות חלב כזה "חלב סתם" כיוון שאמנם אין הוא נחשב כ"חלב ישראל" אך גם אינו אסור לגמרי כחלב.12
+
+יש פוסקים הסוברים שהגזירה היא עקרונית ואין להתיר חלב שנחלב על ידי גוי בשום מקרה, וגם הפיקוח הממשלתי אינו מועיל לעניין זה.13
+
+לעניות דעתי, משפחה שנוסעת עם ילדים יכולה בהחלט להסתמך על הדעה המקלה.
+
+11 שו"ת הרדב"ז ד, עה; פרי חדש קטו, ו; חזון אי"ש יו"ד מא, ד.
+
+12 חזון אי"ש שם, אגרות משה יו"ד א, מז–מט.
+
+13 שו"ת חתם סופר יו"ד ב, קז. להרחבה בנושא עיינו מאמרו של הרב זאב וייטמן שליט"א: 'חלב נוכרים בימינו', תחומין כב.[^guide-2024]
 
 ## Applies to
 

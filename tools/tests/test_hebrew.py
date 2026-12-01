@@ -56,3 +56,8 @@ def test_presentation_forms_fold_to_plain_letters():  # R6: page 1 uses U+FB31, 
 def test_sentences_split_after_footnote_marker():
     assert sentences("על החליבה.10 לאור זה נשאלת?") == ["על החליבה.10", "לאור זה נשאלת?"]
     assert sentences("סעיף 3.5 מותר") == ["סעיף 3.5 מותר"]
+
+
+def test_numbering_is_not_a_footnote_marker():
+    assert sentences("סעיף א.1 טוב") == ["סעיף א.1 טוב"]
+    assert sentences("כך נאמר (בספר).7 אחר כך") == ["כך נאמר (בספר).7", "אחר כך"]
