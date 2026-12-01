@@ -63,10 +63,11 @@ def _cells(ref: str) -> list[str]:
 
 def _in_reference(line: str, ref_lines: list[str]) -> bool:
     if len(tokens(line)) < 3:
-        # A short fragment must be a whole line or cell; only a punctuated one may be a whole sentence.
+        # A short fragment must be a whole line or cell; only a punctuated one (or one ending in a footnote
+        # marker, "להתיר.50") may be a whole sentence.
         if any(line == r or line in _cells(r) for r in ref_lines):
             return True
-        if line[-1] not in _END_PUNCT:
+        if line[-1] not in _END_PUNCT and _MARKER_END.search(line) is None:
             return False
     return any(_boundary_match(line, r) for r in ref_lines)
 

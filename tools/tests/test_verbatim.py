@@ -229,3 +229,18 @@ def test_gershayim_marker_reported_unused_on_its_own(make_entry):
     e = make_entry(ruling='דבר זה קורה בחו"ל.34')
     _, unused = check_verbatim([e], {1: _GERSHAYIM_REF})
     assert unused == ["זו בעיה שכיחה מאוד."]
+
+
+# The end of a sentence broken over a page, when it is one word and a footnote marker ("להתיר.50").
+_BREAK_REF = "להתיר.50 לדעת הרוב המוחלט של הפוסקים עישון קר אינו נחשב בישול."
+
+
+def test_short_fragment_ending_in_marker_passes_at_sentence_boundary(make_entry):
+    assert _errs(make_entry, "להתיר.50", _BREAK_REF) == []
+
+
+def test_short_fragment_ending_in_marker_must_be_whole_sentence(make_entry):
+    assert _errs(make_entry, "להתיר.5", _BREAK_REF) != []
+    assert _errs(make_entry, "בישול.50", "אין בעיה של בישול.50 זה הכל.") != []
+    assert _errs(make_entry, "של בישול.50", "אין בעיה של בישול.50 זה הכל.") != []
+    assert _errs(make_entry, "סעיף א.1", "סעיף א.1 טוב.") != []
