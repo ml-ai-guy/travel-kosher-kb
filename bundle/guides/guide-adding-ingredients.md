@@ -4,7 +4,7 @@ title: "How to add an ingredient"
 description: "Convention for Ingredient entries (not yet used): file bundle/ingredients/ingredient-<name>.md, an English summary, an Also known as line with local-script spellings and E-numbers, the Hebrew ruling under ## Ruling and its territories and category under ## Applies to."
 tags: [guide, convention, ingredient]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: travel-kosher-kb, title: "travel-kosher-kb repository: entry conventions", resource: "https://github.com/ml-ai-guy/travel-kosher-kb"}
 ---

@@ -2,9 +2,9 @@
 type: Ruling
 title: "Public transport on Shabbat, worldwide"
 description: "Public transport on Shabbat, even run by non-Jews for non-Jews, involves several prohibitions: be strict about trains leaving the city (techum), especially beyond 12 mil, except in special pressing need on a sage's ruling; even within the techum the authorities forbid it; only in great need (rare on an ordinary trip), where no local Jewish community forbids it and with no other prohibition (such as carrying the ticket), may one rely once on the permitting views; the same for buses and taxis."
-tags: [shabbat-travel, global, shabbat, public-transport, train, bus, taxi]
+tags: [shabbat-public-transport, global, shabbat-journeys, shabbat-travel, shabbat, public-transport, train, bus, taxi]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 31–32", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-public-transport

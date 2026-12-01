@@ -4,7 +4,7 @@ title: Preface to the guide
 description: "The Tzohar rabbis' preface to the second, expanded edition: why the guide was written, how it is laid out, whose rulings it follows, and the advice to consult one's own rabbi."
 tags: [guide, preface, tzohar]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 4", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

@@ -2,9 +2,9 @@
 type: Ruling
 title: "Shabbat candles and kiddush in a hotel, worldwide"
 description: "Where a flame cannot be lit, many authorities hold one fulfils the obligation of Shabbat candles with the electric light in the room; they disagree whether a blessing may be said on it, and the lenient have support. Bring kosher wine for kiddush where there is none; if stuck without wine, make kiddush on Friday night on the bread, and in the morning (and havdalah) on an important drink."
-tags: [shabbat-travel, global, shabbat, hotel, candles, kiddush, wine]
+tags: [shabbat-candles-kiddush, global, shabbat-hotel, shabbat-travel, shabbat, hotel, candles, kiddush, wine]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 34", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-candles-kiddush

@@ -29,7 +29,7 @@ from pathlib import Path
 
 import yaml
 
-from kb.entries import load_entry
+from kb.entries import GENERATED_AT, GENERATED_BY, load_entry
 from kb.extract import read_pages
 from kb.gen_graph import _dedupe, _flow, _guide_source, _q, _rows
 
@@ -63,11 +63,11 @@ TABLE_TAGS = {
 # Territory titles read after "in the".
 _THE = ("United ", "European ", "Far East", "Netherlands", "Philippines", "Czech ", "Dominican ",
         "Central African", "Democratic ", "Republic ", "Bahamas", "Gambia", "Maldives", "Marshall ",
-        "Solomon ", "Comoros", "Palestinian ", "Falkland ", "Cayman ", "Russia and")
+        "Solomon ", "Comoros", "Palestinian ", "Falkland ", "Cayman ")
 FOOT = "[^guide-2024]"
 # The generator's own mark: it writes, overwrites and removes only files carrying it.
-GEN_BY = "agent:travel-kosher-converter/1 (gen-tables)"
-GEN_GENERATED = f'{{by: "{GEN_BY}", at: "2026-12-01"}}'
+GEN_BY = f"{GENERATED_BY} (gen-tables)"
+GEN_GENERATED = f'{{by: "{GEN_BY}", at: "{GENERATED_AT}"}}'
 # The p21 caveat that ends every fish summary.
 FISH_CAVEAT = ("A fish's name never guarantees that it is kosher, so check the fish itself for fins and scales; "
                "the guide's list covers fresh fish only.")

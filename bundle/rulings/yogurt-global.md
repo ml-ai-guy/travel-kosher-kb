@@ -4,7 +4,7 @@ title: "Yogurt, worldwide"
 description: "Yogurts are permitted depending on their ingredients; the hotel-breakfast section adds that in most countries plain yogurt with no flavours or fruit may also be eaten."
 tags: [yogurt, global, dairy]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 14, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: yogurt

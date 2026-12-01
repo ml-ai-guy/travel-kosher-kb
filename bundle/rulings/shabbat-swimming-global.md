@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Swimming and water on Shabbat, worldwide"
-description: "Do not walk where one must wade through water (except for a mitzvah). Bathing in a river, the sea or a pool in a public area, or in a pool without a rim even in a private domain, is forbidden; in a private pool with a rim, with unheated water, swimming is permitted in principle in a synthetic (or clean fabric) swimsuit, but Ashkenazim should refrain (except in great heat and distress) and Sephardim too should be strict; children may be lenient in a low home pool without immersing the whole body."
-tags: [shabbat-travel, global, shabbat, swimming, pool, water]
+description: "Do not walk where one must wade through water (except for a mitzvah). Bathing in a river or in a pool in a public domain or a karmelit, or in a pool without a rim even in a private domain, is forbidden; in a pool with a rim in a private domain, with unheated water, swimming is permitted in principle in a synthetic (or clean fabric) swimsuit, but Ashkenazim should refrain (except in great heat and distress) and Sephardim too should be strict; children may be lenient in a low home pool without immersing the whole body."
+tags: [shabbat-swimming, global, shabbat-outings, shabbat-travel, shabbat, swimming, pool, water]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 38", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-swimming

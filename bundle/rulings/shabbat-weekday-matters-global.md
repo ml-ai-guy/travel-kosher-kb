@@ -2,9 +2,9 @@
 type: Ruling
 title: "Shops, markets and timetables on Shabbat, worldwide"
 description: "One may not go on Shabbat where it is evident one goes to prepare something forbidden on Shabbat for after it: no entering shops to look for goods or prices, no going to stations to study timetables (seeing them in passing, or sheltering in a bus station from cold or heat, is permitted). Avoid strolling in markets and trading places; one may walk the street noting where a shop or station is (without waiting there for Shabbat to end) and look in shop windows even when considering buying after Shabbat."
-tags: [shabbat-travel, global, shabbat, shopping, markets, timetables]
+tags: [shabbat-weekday-matters, global, shabbat-outings, shabbat-travel, shabbat, shopping, markets, timetables]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 39", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-weekday-matters

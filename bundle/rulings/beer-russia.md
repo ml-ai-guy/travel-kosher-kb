@@ -4,7 +4,7 @@ title: Beer in Russia
 description: "Plain beer without additives is kosher without supervision in Russia, but in northern countries such as Russia most grain is sown after Pesach, so there is a concern of chadash (new grain)."
 tags: [beer, russia, alcohol, kosher-without-supervision]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 15, 18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: beer

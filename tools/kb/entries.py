@@ -7,7 +7,11 @@ from pathlib import Path
 
 import yaml
 
-_FRONTMATTER = re.compile(r"\A---\n(.*?)\n---[ \t]*(?:\n|\Z)(.*)\Z", re.S)
+# Groups: 1 the whole frontmatter block with its delimiters, 2 the YAML inside it, 3 the body.
+FRONTMATTER = re.compile(r"\A(---\n(.*?)\n---[ \t]*(?:\n|\Z))(.*)\Z", re.S)
+# The one `generated` mark of the converter: generators write it, hand-written entries carry it too.
+GENERATED_BY = "agent:travel-kosher-converter/1"
+GENERATED_AT = "2026-11-30"
 _HEADING = re.compile(r"^## (.+?)\s*$")
 _LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 
@@ -23,7 +27,8 @@ class Entry:
 
 
 def entry_id(path) -> str:
-    return Path(path).stem.upper().replace("-", "_")
+    """The platform's ID: the file stem upper-cased, every non-alphanumeric run collapsed to `_`."""
+    return re.sub(r"[^A-Z0-9]+", "_", Path(path).stem.upper())
 
 
 def _split_sections(body: str) -> dict[str, str]:
@@ -55,16 +60,16 @@ def _links(path: Path, sections: dict[str, str]) -> dict[str, list[Path]]:
 
 def load_entry(path) -> Entry:
     path = Path(path)
-    m = _FRONTMATTER.match(path.read_text(encoding="utf-8"))
+    m = FRONTMATTER.match(path.read_text(encoding="utf-8"))
     if not m:
         raise ValueError(f"{path}: no YAML frontmatter")
     try:
-        meta = yaml.safe_load(m.group(1))
+        meta = yaml.safe_load(m.group(2))
     except yaml.YAMLError as e:
         raise ValueError(f"{path}: unparseable frontmatter: {e}") from e
     if not isinstance(meta, dict):
         raise ValueError(f"{path}: frontmatter is not a mapping")
-    body = m.group(2)
+    body = m.group(3)
     sections = _split_sections(body)
     return Entry(path, entry_id(path), meta, body, sections, _links(path, sections))
 

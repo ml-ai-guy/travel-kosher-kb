@@ -4,7 +4,7 @@ title: "Hotel room coffee kit, worldwide"
 description: "The kettle in a hotel room's coffee kit, which is for water only, and the plain tea and coffee may be used; the china cups and teaspoons may be used when needed, since ordinary utensils are presumed not used within the day and probably held only coffee and tea."
 tags: [hotel-coffee-kit, global, eating-out, coffee, tea]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: hotel-coffee-kit

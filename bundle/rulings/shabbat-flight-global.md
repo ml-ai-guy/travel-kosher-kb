@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Flying on Shabbat, worldwide"
-description: "It is forbidden to board a flight that, wholly or partly, is due to take place on Shabbat, even at a financial loss; as a rule one may not board a flight that may reasonably continue into Shabbat (certainly not if take-off or landing is on Shabbat), even with a non-Jewish crew (only for a mitzvah is there room to consider a flight that takes off before Shabbat, lands after it and is over the sea during it). Someone whose plane was forced to land on Shabbat may enter the terminal and walk within it; choose a flight landing several hours before Shabbat."
-tags: [shabbat-travel, global, shabbat, flights, airport, techum]
+description: "It is forbidden to board a flight that, wholly or partly, is due to take place on Shabbat, even at a financial loss; as a rule one may not board a flight that may reasonably continue into Shabbat (certainly not if take-off or landing is on Shabbat), even with a non-Jewish crew (for a mitzvah there is room to consider it, especially when the plane takes off before Shabbat, lands after it and is over the sea during it). Someone whose plane was forced to land on Shabbat may enter the terminal and walk within it; choose a flight landing several hours before Shabbat."
+tags: [shabbat-flight, global, shabbat-journeys, shabbat-travel, shabbat, flights, airport, techum]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 32", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-flight

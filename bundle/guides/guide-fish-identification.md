@@ -4,7 +4,7 @@ title: "Fish: how to identify a kosher fish"
 description: "The three topics of the fish chapter, the Torah's two signs (fins and scales) and the auxiliary signs from the Talmud (round head with a front mouth, a spine, a swim bladder, an egg sac, a forked or round tail), and why no complete list of kosher fish exists."
 tags: [guide, fish]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 19", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

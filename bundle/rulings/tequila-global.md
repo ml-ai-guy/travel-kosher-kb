@@ -4,7 +4,7 @@ title: "Tequila, worldwide"
 description: "Tequila made and bottled in Mexico only (labelled puro agave and Hecho en Mexico) is on the guide's list of drinks kosher without supervision; Tequila Mixto, exported in tanks and bottled elsewhere, must not be drunk without kosher approval."
 tags: [tequila, global, alcohol, kosher-without-supervision]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 17–18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: tequila

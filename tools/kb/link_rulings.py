@@ -10,11 +10,10 @@ import re
 import sys
 from pathlib import Path
 
-from kb.entries import load_bundle
+from kb.entries import FRONTMATTER, load_bundle
 from kb.graph import FISH, Graph, broader_rulings, split_ruling
 
 HEADING = "## Broader ruling"
-_FRONT = re.compile(r"\A(---\n.*?\n---[ \t]*\n)(.*)\Z", re.S)
 _FOOTDEF = re.compile(r"^\[\^[^\]]+\]:")
 
 
@@ -28,10 +27,10 @@ def _strip(lines: list[str]) -> list[str]:
 
 def rewrite(text: str, links: list[str]) -> str:
     """Return text with its Broader ruling section replaced by `links` (removed when empty)."""
-    m = _FRONT.match(text)
+    m = FRONTMATTER.match(text)
     if not m:
         raise ValueError("no YAML frontmatter")
-    head, body = m.groups()
+    head, body = m.group(1), m.group(3)
     lines = body.split("\n")
     starts = [i for i, l in enumerate(lines) if l.startswith("## ")]
     if not starts and not links:

@@ -4,7 +4,7 @@ title: Smelt
 description: "Smelt: a fish on the guide's kosher-fish list; also called Silverside; its scales are at the front of the body, behind the front side fin."
 tags: [fish, kosher-fish]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 21", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

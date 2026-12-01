@@ -147,7 +147,7 @@ def test_generated_files_are_up_to_date(tmp_path):
 def test_layout_of_a_country(bundle_by_stem):
     e = bundle_by_stem["portugal"]
     assert e.meta["tags"] == ["territory", "country", "iso-pt"] and e.meta["status"] == "draft"
-    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1", "at": "2026-12-01"}
+    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1", "at": "2026-11-30"}
     assert e.meta["sources"][0]["id"] == "iso-3166"
     assert "Also known as:" in e.body
 

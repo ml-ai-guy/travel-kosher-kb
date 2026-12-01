@@ -4,7 +4,7 @@ title: "How to add a kosher symbol"
 description: "Convention for KosherSymbol entries (not yet used): file bundle/symbols/symbol-<issuer>.md, an English summary, an Also known as line with the symbol's names and letters in local scripts, the Hebrew ruling on whether the symbol may be relied on under ## Ruling, and its territories under ## Applies to."
 tags: [guide, convention, kosher-symbol, hechsher]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: travel-kosher-kb, title: "travel-kosher-kb repository: entry conventions", resource: "https://github.com/ml-ai-guy/travel-kosher-kb"}
 ---

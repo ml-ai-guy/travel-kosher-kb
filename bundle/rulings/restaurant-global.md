@@ -4,7 +4,7 @@ title: "Vegetarian restaurant, worldwide"
 description: "A vegetarian restaurant only as a last resort (stuck with no kosher food or great embarrassment): raw natural vegetables with natural seasoning (spices, olive oil, natural lemon juice, not vinegar or dressings); avoid insect-prone vegetables, though frozen broccoli, cauliflower and berries may be permitted; already-cooked infested-prone vegetables and legumes may be permitted after the fact; cooked dishes only if the pots never cooked anything forbidden and the dish has no forbidden ingredients."
 tags: [restaurant, global, eating-out, vegetarian]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 24–25", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: restaurant

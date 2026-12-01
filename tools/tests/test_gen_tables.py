@@ -85,7 +85,7 @@ def test_baltic_milk_tie_is_reported():
 def test_ruling_layout(bundle_by_stem):
     e = bundle_by_stem["milk-eu"]
     assert e.meta["title"] == "Milk in the European Union"
-    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1 (gen-tables)", "at": "2026-12-01"}
+    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1 (gen-tables)", "at": "2026-11-30"}
     assert e.meta["sources"][0]["resource"].startswith("urn:sha256:797da326")
     assert e.sections[""].startswith("English summary (not the ruling): ")
     assert "Also known as: " in e.sections[""]
@@ -394,3 +394,9 @@ def test_gen_tables_then_link_rulings_links_every_fish_to_fish_global(tmp_path):
         e = load_entry(f)
         assert [p.name for p in e.links["Broader ruling"]] == ["fish-global.md"], f.name
         assert e.sections["Broader ruling"].splitlines()[0] == "- [Fish, worldwide](../rulings/fish-global.md)"
+
+
+def test_territory_titles_after_in():
+    from kb.gen_tables import _in
+    assert _in("Russia and the CIS") == "in Russia and the CIS"
+    assert _in("United States") == "in the United States" and _in("France") == "in France"

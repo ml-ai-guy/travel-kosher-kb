@@ -2,9 +2,9 @@
 type: Ruling
 title: "Leaving the hotel on Shabbat, worldwide"
 description: "Checking out of a hotel without desecrating Shabbat is almost impossible, so arrange with the hotel in advance not to need it; if one must leave the room itself during Shabbat, put the muktzeh items before Shabbat into one suitcase together with items that may be carried, and then one may take the suitcase out and put it in its designated place."
-tags: [shabbat-travel, global, shabbat, hotel, checkout, muktzeh]
+tags: [shabbat-hotel-checkout, global, shabbat-hotel, shabbat-travel, shabbat, hotel, checkout, muktzeh]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 36", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-hotel-checkout

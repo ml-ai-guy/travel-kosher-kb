@@ -4,7 +4,7 @@ title: "How this knowledge base is organised"
 description: "Start page: what each folder holds, how files are named (<category>-<territory> for rulings, -global meaning abroad, never Israel), the rule that the most specific ruling governs, and how to report a wrong or missing answer with the issue forms."
 tags: [starter, guide, conventions]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: travel-kosher-kb, title: "travel-kosher-kb repository: entry conventions", resource: "https://github.com/ml-ai-guy/travel-kosher-kb"}
 ---

@@ -4,7 +4,7 @@ title: "Fruit and herbal tea, worldwide"
 description: "Flavoured tea and fruit tea may not be drunk without kosher supervision: many 'teas' are made of mint, fruit and herbs, flavour extracts are added (Earl Grey has bergamot oil), and the author saw brandy sprayed on leaves before bagging."
 tags: [fruit-tea, global, tea, eating-out]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 26", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: fruit-tea

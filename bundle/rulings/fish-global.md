@@ -4,7 +4,7 @@ title: "Fish, worldwide"
 description: "Kosher fish need fins and scales (even very small scales on part of the fish suffice); doubtful species; buy fish with names known worldwide, whole with removable scales or filleted under known supervision; have the knife and board cleaned; a skinless fillet only when the fish is known by that name (like salmon); check for worms; a non-Jew's kitchen may cook kosher fish only sealed in foil with olive oil and vegetables (no onion), a Jew lighting the fire, eaten from disposables; the species list is no guarantee."
 tags: [fish, global]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 19–21", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: fish

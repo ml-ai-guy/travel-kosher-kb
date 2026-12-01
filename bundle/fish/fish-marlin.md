@@ -4,7 +4,7 @@ title: Marlin
 description: "Marlin: on the guide's kosher-fish list; it was in doubt and was recently ruled kosher by Rabbi Elyashiv and on the CRC lists, but while Rabbi Levinger permits it the OU forbids it; the chapter adds that blue marlin, once forbidden, is generally permitted today except by the Edah Charedit."
 tags: [fish, kosher-fish]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 19, 23", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

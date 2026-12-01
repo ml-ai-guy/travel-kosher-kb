@@ -4,7 +4,7 @@ title: Beer in Europe
 description: "Plain beer without additives is kosher without supervision in Europe, where in most countries most wheat is sown before Pesach, so chadash is usually no problem (Sweden, Finland and Russia aside)."
 tags: [beer, europe, alcohol, kosher-without-supervision]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 15–16, 18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: beer

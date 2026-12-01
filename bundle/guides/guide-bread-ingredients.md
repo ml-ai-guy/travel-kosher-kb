@@ -4,7 +4,7 @@ title: Why the ingredients of bread matter
 description: "Background to the bread chapter: industrial bread uses ingredients that may be non-kosher, such as animal fat, greased tins, added milk, emulsifiers (E420–E475), raising agents and enzyme-based improvers with ascorbic acid (E300)."
 tags: [guide, bread, ingredients, e-numbers]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 9", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

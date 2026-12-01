@@ -2,9 +2,9 @@
 type: Ruling
 title: "Carrying on Shabbat, worldwide"
 description: "Most places abroad have no eruv (ask the local community). Without one, do not carry from a private domain into a public one or karmelit, or four cubits outside: empty pockets, no gum or sweets in the mouth; open areas count unless enclosed (including by a steep slope). Only clothing may be worn out (watches and sunglasses disputed, lenient today); a key only as a key-belt buckle. Do not carry children; a walking child may be carried or pushed in an empty pram in great need; never a baby who cannot walk. Even with an eruv, no tickets for after Shabbat; passports and ID may be carried within an eruv."
-tags: [shabbat-travel, global, shabbat, eruv, carrying, children, passport]
+tags: [shabbat-carrying, global, shabbat-outings, shabbat-travel, shabbat, eruv, carrying, children, passport]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 37–38", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-carrying

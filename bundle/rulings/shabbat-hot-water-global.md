@@ -2,9 +2,9 @@
 type: Ruling
 title: "Hot water in a hotel on Shabbat, worldwide"
 description: "Hotel water-heating runs throughout Shabbat, so it is proper to avoid using the hot water; as long as it is not known how that hotel's particular system works, the hot water should not be used."
-tags: [shabbat-travel, global, shabbat, hotel, hot-water, shower]
+tags: [shabbat-hot-water, global, shabbat-hotel, shabbat-travel, shabbat, hotel, hot-water, shower]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 36", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-hot-water

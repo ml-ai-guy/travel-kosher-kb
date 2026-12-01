@@ -4,7 +4,7 @@ title: "Canned mushrooms, worldwide"
 description: "Canned mushrooms only in water and salt, not in vinegar. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [canned-mushrooms, global, basic-products, kosher-without-supervision]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: canned-mushrooms

@@ -4,7 +4,7 @@ title: Beer in the Far East
 description: "Only imported beer is kosher without supervision in the Far East: local beers should be avoided, but imported beers may be permitted."
 tags: [beer, far-east, alcohol, kosher-without-supervision]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 16, 18", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: beer

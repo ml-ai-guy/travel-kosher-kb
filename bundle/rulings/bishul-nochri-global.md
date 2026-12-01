@@ -4,7 +4,7 @@ title: "Bishul nochri, worldwide"
 description: "Food cooked by a non-Jew is rabbinically forbidden even when its ingredients and utensils are kosher, but only food not eaten raw and 'important' enough for a king's table, and not food made from kosher ingredients that still need preparation (soup powder, coffee, pasta) or processed afterwards without cooking (tahini, hummus), nor where a Jew took part in the cooking (for the Rema lighting the oven or raising the fire, and by a view he cites even the non-Jew lighting it from a Jew's flame; for the Shulchan Aruch acting on the food itself, though in factories, restaurants and hotels some let his followers rely on the Rema) while the food was not yet edible (Shulchan Aruch) or still improving (Rema, relied on in pressing need or great loss)."
 tags: [bishul-nochri, global, bishul-akum]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 6", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: bishul-nochri

@@ -18,12 +18,18 @@ _PUNCT = str.maketrans(
         "‚": "'",
     }
 )
-_TOKEN = re.compile("[א-ת]+|[a-z]+|[0-9]+")
+# Latin letters include the accented ones (Latin-1 and Latin Extended-A/B: å, ø, ñ, é, ł …) so a Spanish or
+# Nordic word stays one token.
+_TOKEN = re.compile("[א-ת]+|[a-zß-öø-ÿĀ-ɏ]+|[0-9]+")
 _HEBREW = re.compile("[א-ת]")
 # A sentence ends at punctuation before whitespace, or at punctuation after a letter followed by a glued
 # footnote marker after a Hebrew word, a gershayim abbreviation ('בחו"ל.34') or closing bracket/quote
 # ("החליבה.10 לאור"); "3.5 ליטר", "א.1" do not.
-_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|(?:(?<=[א-ת][א-ת])|(?<=[א-ת][\"״][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+(?=\s|$)|$)")
+# A footnote marker glued to sentence punctuation: "החליבה.10". The punctuation must follow a Hebrew word of two
+# letters or more, a gershayim abbreviation ('בחו"ל.34'), or a closing bracket or quote, so "א.1" (numbering),
+# "v.2" and "3.5" are not markers. Shared with the verbatim check.
+MARKER = r"(?:(?<=[א-ת][א-ת])|(?<=[א-ת][\"״][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+"
+_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|" + MARKER + r"(?=\s|$)|$)")
 
 
 def _clean(text: str) -> str:

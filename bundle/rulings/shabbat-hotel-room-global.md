@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Entering the hotel room on Shabbat, worldwide"
-description: "An electronic key card may not be used on Shabbat: get a manual key in advance or block or tape the latch; failing that, in need ask (preferably hint to) a non-Jew; with no other way, insert the card in an unusual manner. Where opening the door turns on lights or air-conditioning, avoid such rooms or disconnect them in advance; one may hint to a non-Jew to open and follow him in; if no incandescent bulb lights, open it in an unusual manner in a pressing situation; if one does, only to avoid a night in the corridor. Leaving is permitted. Disable the fridge light; no minibar drinks if logged automatically."
-tags: [shabbat-travel, global, shabbat, hotel, key-card, room, minibar]
+description: "An electronic key card may not be used on Shabbat: get a manual key in advance or block or tape the latch; failing that, in need ask (preferably hint to) a non-Jew; with no other way at all, there is room to rely on the lenient views and insert the card in an unusual manner. Where opening the door turns on lights or air-conditioning, avoid such rooms or disconnect them in advance; one may hint to a non-Jew to open and follow him in; if no incandescent bulb lights, open it in an unusual manner in a pressing situation; if one does, there is room for leniency only when there is no other choice, such as a night in the corridor. Leaving is permitted. Disable the fridge light; no minibar drinks if logged automatically."
+tags: [shabbat-hotel-room, global, shabbat-hotel, shabbat-travel, shabbat, hotel, key-card, room, minibar]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 34–35", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-hotel-room

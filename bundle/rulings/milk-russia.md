@@ -4,7 +4,7 @@ title: "Milk in Russia"
 description: "The hotel-breakfast section names Russia among the places where liquid milk may be eaten at breakfast on the basis of the milk-table permissions: the Russia and CIS row, only fresh and UHT milk, the lenient chalav-stam view some authorities reject."
 tags: [milk, russia, dairy, chalav-stam, hotel-breakfast]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 11, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk
@@ -38,7 +38,7 @@ Also known as: חלב, chalav, milk, lait, leche, Milch, latte, חלב ניגר,
 ## Broader ruling
 
 - [Milk in Europe](milk-europe.md)
-- [Milk in the Russia and the CIS](milk-russia-and-cis.md)
+- [Milk in Russia and the CIS](milk-russia-and-cis.md)
 
 ## Background
 

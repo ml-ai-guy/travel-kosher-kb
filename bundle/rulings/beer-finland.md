@@ -4,7 +4,7 @@ title: Beer in Finland
 description: "Finland is one of the northern countries the guide names (Sweden, Finland and Russia) where most grain is sown after Pesach, so beer there raises a concern of chadash (new grain)."
 tags: [beer, finland, alcohol, chadash]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 15", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: beer

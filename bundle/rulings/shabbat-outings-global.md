@@ -2,9 +2,9 @@
 type: Ruling
 title: "Outings on Shabbat, worldwide"
 description: "Plan the trip to be near a minyan with a Torah scroll and set time for Torah study. Strolling is permitted all day, even with a health benefit, if done for pleasure and not noticeably as exercise; walking to a destination should minimise effort. Do not leave the techum (2,000 cubits from the town's edge, or from each house where houses are scattered); one may walk to its edge intending to go on after Shabbat. Avoid carrying a large hiking pack, even within an eruv."
-tags: [shabbat-travel, global, shabbat, hiking, techum, minyan]
+tags: [shabbat-outings, global, shabbat-travel, shabbat, hiking, techum, minyan]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 36–37", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-outings

@@ -159,3 +159,16 @@ def test_main_says_no_ties(fixture_bundle, tmp_path_factory):
     shutil.copytree(fixture_bundle, root / "bundle")
     assert main([str(root)]) == 0
     assert "No ties." in (root / "eval" / "ties.md").read_text(encoding="utf-8")
+
+
+def test_filenames_must_be_lowercase_stems(fixture_bundle):
+    (fixture_bundle / "territories" / "Bad_Name.md").write_text("---\ntype: Note\n---\nx\n", encoding="utf-8")
+    (fixture_bundle / "territories" / "notes.txt").write_text("x\n", encoding="utf-8")
+    errors, _ = check_graph(fixture_bundle)
+    bad = [m for m in errors if "file name" in m]
+    assert len(bad) == 2 and any("Bad_Name.md" in m for m in bad) and any("notes.txt" in m for m in bad)
+
+
+def test_marker_pattern_is_defined_once():
+    from kb import hebrew, verbatim
+    assert hebrew.MARKER in verbatim._MARKER_END.pattern and hebrew.MARKER in hebrew._SENTENCE.pattern

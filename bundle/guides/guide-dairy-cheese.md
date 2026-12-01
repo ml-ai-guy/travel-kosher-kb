@@ -4,7 +4,7 @@ title: "Cheese: the prohibition of cheese of non-Jews"
 description: "Background to the cheese rulings: the two questions (cheese of non-Jews and ingredients), the history of animal rennet, how hard and soft cheeses are made, and the authorities' debate on soft cheeses."
 tags: [guide, cheese, dairy, gevinat-akum]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 12–13", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

@@ -4,7 +4,7 @@ title: "Hard-boiled eggs, worldwide"
 description: "Hard-boiled eggs at a hotel: there seems to be room for leniency on bishul nochri, since an egg is no longer fit for a king's table (the strict may ask to light the fire), steam-cooked eggs have a further leniency, but the pot must be used for boiling eggs only."
 tags: [hard-boiled-eggs, global, hotel-breakfast, eating-out, bishul-nochri]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: hard-boiled-eggs

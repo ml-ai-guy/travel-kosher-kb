@@ -328,7 +328,7 @@ Total files: 604
 - `milk-mexico.md` — Milk in Mexico
 - `milk-new-zealand.md` — Milk in New Zealand
 - `milk-papua-new-guinea.md` — Milk in Papua New Guinea
-- `milk-russia-and-cis.md` — Milk in the Russia and the CIS
+- `milk-russia-and-cis.md` — Milk in Russia and the CIS
 - `milk-russia.md` — Milk in Russia
 - `milk-south-africa.md` — Milk in South Africa
 - `milk-south-america.md` — Milk in South America

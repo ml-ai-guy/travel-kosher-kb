@@ -2,9 +2,9 @@
 type: Ruling
 title: "Ships and cruises on Shabbat, worldwide"
 description: "A voyage continuing into Shabbat: on a non-Jewish ship whose sailing does not depend on the Jews aboard, setting sail on the days close to Shabbat (from Wednesday, some say Thursday) is forbidden, but large stable modern ships may be boarded even on Friday; a Jewish-run ship may be joined if it sets out by Tuesday and its crew keep Shabbat desecration to the minimum needed, but one that sails on Shabbat without need is not proper for a holiday. A ship sailing on Shabbat may be used only if boarded before Shabbat (Sephardim stay aboard; Ashkenazim may leave after nightfall and return). Arriving on Shabbat: one may disembark and walk 2,000 cubits, or the whole city if forced beyond it; do not carry without an eruv."
-tags: [shabbat-travel, global, shabbat, cruise, ship, sailing, techum]
+tags: [shabbat-cruise, global, shabbat-journeys, shabbat-travel, shabbat, cruise, ship, sailing, techum]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 32–34", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-cruise

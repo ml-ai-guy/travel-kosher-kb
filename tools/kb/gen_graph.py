@@ -16,7 +16,9 @@ from pathlib import Path
 import pycountry
 from babel import Locale
 
-GENERATED = '{by: "agent:travel-kosher-converter/1", at: "2026-12-01"}'
+from kb.entries import GENERATED_AT, GENERATED_BY
+
+GENERATED = f'{{by: "{GENERATED_BY}", at: "{GENERATED_AT}"}}'
 ISO_SOURCE = {
     "id": "iso-3166",
     "title": "ISO 3166-1 via pycountry and CLDR via Babel",

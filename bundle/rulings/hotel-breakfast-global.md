@@ -4,7 +4,7 @@ title: "Hotel breakfast, worldwide"
 description: "At a hotel breakfast (milk and butter are in the milk and butter rulings): no bread or pastry without certain knowledge of its kashrut; in most countries plain yogurt without flavours or fruit; coffee from machines and plain capsules, and black, red or green tea, but no herbal or fruit tea without supervision; in most countries the simplest Kellogg's cereals; orange or yellow jams without gelatine, not red jams."
 tags: [hotel-breakfast, global, eating-out]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: hotel-breakfast

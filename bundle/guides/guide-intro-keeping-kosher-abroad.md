@@ -4,7 +4,7 @@ title: How to keep kosher abroad
 description: "Introduction to the food-kashrut part of the guide by Rabbi Oren Duvdevani: why kashrut abroad is hard for Israelis, the questions it raises, and a diagram of the topics involved."
 tags: [guide, introduction, kashrut-abroad]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 5", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

@@ -4,7 +4,7 @@ title: "Milk in Europe"
 description: "The hotel-breakfast section names Europe among the places where liquid milk may be eaten at breakfast on the basis of the milk-table permissions, the lenient chalav-stam view some authorities reject; the more specific milk rulings (EU, Eastern Europe, European former Soviet states: imported UHT only, Russia) govern where they exist, and for European places outside them this sentence is the guide's only word."
 tags: [milk, europe, dairy, chalav-stam, hotel-breakfast]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 11, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk

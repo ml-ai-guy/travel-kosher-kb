@@ -4,7 +4,7 @@ title: "Shabbat while travelling, worldwide"
 description: "Because a Shabbat abroad raises new questions, devote time and thought both to learning the laws and to preparing in advance and finding out the local reality; for example, find out the times of day in every place, because the relation between sunset and nightfall differs from that in Israel."
 tags: [shabbat-travel, global, shabbat, preparation, zmanim]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 31", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-travel

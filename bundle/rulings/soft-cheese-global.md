@@ -4,7 +4,7 @@ title: "Soft cheese, worldwide"
 description: "Some authorities permit soft cheeses in time of need, but only after checking that the cheese has no other forbidden ingredients, since almost every soft cheese needs stabilisers that are not always kosher, so Philadelphia being under OU supervision in most places does not mean it is kosher everywhere."
 tags: [soft-cheese, global, cheese, dairy]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 13–14", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: soft-cheese

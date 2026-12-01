@@ -4,7 +4,7 @@ title: Milk in the United States
 description: "Milk without supervision in the United States and Canada: all liquid and UHT milk products without additives; this is the lenient view (chalav stam) that many authorities hold and others reject, and the author holds that a family travelling with children may certainly rely on it; the hotel-breakfast section repeats that in the United States liquid milk and plain butter may be eaten at breakfast on the basis of these permissions."
 tags: [milk, united-states, dairy, chalav-stam]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 11, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk

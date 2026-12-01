@@ -4,7 +4,7 @@ title: "Beer, worldwide"
 description: "Beer made in a country with a developed brewing tradition, without added flavourings or other ingredients, is permitted, subject to chadash (on which most authorities are strict abroad too, though some arguments allow leniency, especially for beer); beer has no bishul nochri problem, but some countries make cheap beer with artificial ingredients such as isinglass or foam stabilisers."
 tags: [beer, global, alcohol, chadash]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 15–16", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: beer

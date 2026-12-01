@@ -1,6 +1,7 @@
 """Territory and category graphs, the governing-ruling rule and the bundle graph check."""
 
 import os
+import re
 import sys
 from collections import deque
 from pathlib import Path
@@ -105,6 +106,9 @@ def broader_rulings(stem, category, territory, split_map, cat_graph, terr_graph)
     return _governing(category, territory, others, cat_graph, terr_graph)[0]
 
 
+# Every file under bundle/ (index.md included) has a lowercase stem of letters, digits and hyphens.
+FILENAME = re.compile(r"[a-z0-9-]+\.md")
+
 # A FishSpecies entry's broader ruling is the ruling for fish worldwide.
 FISH = ("fish", "global")
 
@@ -116,6 +120,9 @@ def _norm(path) -> str:
 def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
     root = Path(root)
     errors: list[str] = []
+    for p in sorted(root.rglob("*")):
+        if p.is_file() and not FILENAME.fullmatch(p.name):
+            errors.append(f"{p.relative_to(root)}: file name must match {FILENAME.pattern}")
     entries = []
     for p in sorted(root.rglob("*.md")):
         if p.name == "index.md":

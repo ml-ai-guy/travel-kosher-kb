@@ -4,7 +4,7 @@ title: Butter in Europe
 description: "In Europe 'butter spread' (about 80% butter, the rest sunflower or canola oil) is not butter and needs a hechsher; only pure butter is permitted; the hotel-breakfast section repeats that plain butter may be eaten at breakfast in Europe on the basis of the permissions mentioned."
 tags: [butter, europe, dairy, butter-spread]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 12, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: butter

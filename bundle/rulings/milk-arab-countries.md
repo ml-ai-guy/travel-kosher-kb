@@ -4,7 +4,7 @@ title: Milk in the Arab countries
 description: "In the Arab countries, Turkey not among them, the author holds that one may not drink milk that is not chalav yisrael."
 tags: [milk, arab-countries, dairy, chalav-yisrael]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 11", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk

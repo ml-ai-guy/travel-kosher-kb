@@ -2,9 +2,9 @@
 type: Ruling
 title: "Carrying inside a hotel on Shabbat (eruv chatzerot), worldwide"
 description: "Where Jews stay in several houses or rooms, an eruv chatzerot is needed to carry in the shared space between them (even when enclosed by walls), and if there are also rooms of non-Jews, their rights in the whole hotel are rented from the owner; since hotel guests today only use their rooms and do not rent them, many are lenient and carry without an eruv chatzerot."
-tags: [shabbat-travel, global, shabbat, hotel, eruv, carrying]
+tags: [shabbat-hotel-eruv, global, shabbat-hotel, shabbat-travel, shabbat, hotel, eruv, carrying]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 36", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-hotel-eruv

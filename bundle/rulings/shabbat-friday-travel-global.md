@@ -2,9 +2,9 @@
 type: Ruling
 title: "Travel on Friday before Shabbat, worldwide"
 description: "When travelling or touring on Friday, leave safety margins and arrive at the home or hotel well before Shabbat, allowing for unfamiliar places, traffic, missed connections and delayed flights (choose flights with enough margin even if dearer); someone who sees he cannot reach his destination before Shabbat may ask a non-Jew to drive him there until nightfall (by the local time) and no later, even beyond the techum."
-tags: [shabbat-travel, global, shabbat, friday, erev-shabbat, flights]
+tags: [shabbat-friday-travel, global, shabbat-journeys, shabbat-travel, shabbat, friday, erev-shabbat, flights]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 31", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-friday-travel

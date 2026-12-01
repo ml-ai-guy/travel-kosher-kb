@@ -2,9 +2,9 @@
 type: Ruling
 title: "Travel on Friday and Shabbat, worldwide"
 description: "Travel runs against the nature of Shabbat: from 'let no man go out of his place on the seventh day' the sages forbade going beyond the Shabbat boundary (techum Shabbat) of 2,000 cubits (a little under a kilometre), and since travel often involves other forbidden labours and harms the character of Shabbat, many restrictions were placed on it."
-tags: [shabbat-travel, global, shabbat, techum, travel]
+tags: [shabbat-journeys, global, shabbat-travel, shabbat, techum, travel]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 31", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-journeys

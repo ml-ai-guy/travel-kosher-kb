@@ -4,7 +4,7 @@ title: Kashrut on flights and at airports
 description: "Introduction to the flights chapter: plan ahead for long flights and stopovers, remember that not every airport shop or duty-free product in Israel is kosher, and bring kosher snacks when flying with small children."
 tags: [guide, flights, airport]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 7", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---

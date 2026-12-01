@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Elevators and escalators on Shabbat, worldwide"
-description: "A regular elevator is forbidden when a Jew operates it; one may ride with a non-Jew operating it for himself (without instructing him) but not when he operates it for the Jew, except that in great need (a tall building, difficulty climbing) one may hint to him. Escalators running continuously or on a preset schedule are permitted, not ones started by stepping on them. A Shabbat elevator may be used if it runs automatically, doors included, and entering or leaving turns on no light."
-tags: [shabbat-travel, global, shabbat, hotel, elevator, escalator]
+description: "A regular elevator is forbidden when a Jew operates it; one may ride with a non-Jew operating it for himself (without instructing him) but not when he operates it for the Jew, except that in great need (a tall building, difficulty climbing) there is room to permit hinting to him. Escalators running continuously or on a preset schedule are permitted, not ones started by stepping on them. A Shabbat elevator may be used if it runs automatically, doors included, and entering or leaving turns on no light."
+tags: [shabbat-elevator, global, shabbat-hotel, shabbat-travel, shabbat, hotel, elevator, escalator]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 34", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-elevator

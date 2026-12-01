@@ -4,7 +4,7 @@ title: "Hard cheese, worldwide"
 description: "Every hard or semi-hard cheese made with any curdling agent, animal or vegetable (including processed cheese, halloumi, mozzarella and salted cheeses), is rabbinically forbidden unless made under certified kosher supervision, even when all its ingredients are known to be kosher and even for authorities who permit milk of non-Jews."
 tags: [hard-cheese, global, cheese, dairy, gevinat-akum]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 13–14", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: hard-cheese

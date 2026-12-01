@@ -4,7 +4,7 @@ title: "How to add pictures"
 description: "Convention for pictures (none yet, and not published yet): files in assets/<entry-id>/ beside the bundle folder, added in the same pull request as their entry, referenced under a ## Pictures heading; text stays the answer and the picture helps find a product on the shelf."
 tags: [guide, convention, pictures]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: travel-kosher-kb, title: "travel-kosher-kb repository: entry conventions", resource: "https://github.com/ml-ai-guy/travel-kosher-kb"}
 ---

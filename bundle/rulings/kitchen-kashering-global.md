@@ -4,7 +4,7 @@ title: "Kashering a holiday kitchen, worldwide"
 description: "How utensils are kashered, by how they are used ('as it absorbs, so it expels'): cold use needs only washing (but food kept over 24 hours or a knife used for sharp food needs kashering); hot use off the fire needs hagalah in a second vessel of boiling water; utensils reached by pouring need pouring; direct fire without liquid needs libun, impractical, so bring new or disposable utensils; the utensil must be clean; how to do hagalah in a holiday flat."
 tags: [kitchen-kashering, global, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 28–29", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: kitchen-kashering

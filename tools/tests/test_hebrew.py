@@ -69,3 +69,8 @@ def test_marker_after_gershayim_abbreviation_splits():
     assert sentences('כתב השו"ע:7 "נוטל ידיו"') == ['כתב השו"ע:7', '"נוטל ידיו"']
     assert sentences("סעיף א.1 טוב") == ["סעיף א.1 טוב"]
     assert sentences("גרסה v.2 של התוכנה") == ["גרסה v.2 של התוכנה"]
+
+
+def test_accented_latin_letters_stay_in_their_word():
+    assert tokens("Salmón Ålesund Smørrebrød Façade Łódź") == ["salmón", "ålesund", "smørrebrød", "façade", "łódź"]
+    assert tokens("café") == ["café"]  # NFKC composes the accent first

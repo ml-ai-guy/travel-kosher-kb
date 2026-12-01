@@ -4,7 +4,7 @@ title: "Microwave, worldwide"
 description: A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
 tags: [microwave, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 30", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: microwave

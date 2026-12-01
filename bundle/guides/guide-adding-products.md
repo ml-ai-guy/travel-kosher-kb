@@ -4,7 +4,7 @@ title: "How to add a product"
 description: "Convention for Product entries (not yet used): file bundle/products/product-<brand>-<product>.md with a stale_after date because recipes change, an English summary, an Also known as line with local-script names and the E-numbers on the label, the Hebrew ruling under ## Ruling, its territories and category under ## Applies to, and its brand under ## Broader ruling."
 tags: [guide, convention, product]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: travel-kosher-kb, title: "travel-kosher-kb repository: entry conventions", resource: "https://github.com/ml-ai-guy/travel-kosher-kb"}
 ---

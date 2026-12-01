@@ -4,7 +4,7 @@ title: "Gas hob, worldwide"
 description: "A gas hob strictly needs no kashering, since people cook meat and dairy on it at home too; one may wrap it in aluminium foil."
 tags: [gas-hob, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 30", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: gas-hob

@@ -1,10 +1,10 @@
 ---
 type: Ruling
-title: Milk in the Russia and the CIS
+title: Milk in Russia and the CIS
 description: "Milk without supervision in Russia and the CIS: only fresh and UHT milk; this is the lenient view (chalav stam) that many authorities hold and others reject, and the author holds that a family travelling with children may certainly rely on it."
 tags: [milk, russia-and-cis, dairy, chalav-stam]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 11", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk

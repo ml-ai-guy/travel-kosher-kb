@@ -2,9 +2,9 @@
 type: Ruling
 title: "Sensors and automatic doors on Shabbat, worldwide"
 description: "Sensors and cameras set off by passers-by are not forbidden when one neither wants nor benefits from them (avoid needlessly setting off one that lights an incandescent bulb). A sensor one benefits from (automatic door, lights or air-conditioning in a dark place or one's room) may not be set off: use a side door or enter with a non-Jew; only in great need, when it lights no incandescent bulb (an electric toilet with no alternative, a door late at night with no non-Jew), may one be lenient, in an unusual manner if possible."
-tags: [shabbat-travel, global, shabbat, hotel, sensors, automatic-doors]
+tags: [shabbat-sensors, global, shabbat-hotel, shabbat-travel, shabbat, hotel, sensors, automatic-doors]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 35", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-sensors

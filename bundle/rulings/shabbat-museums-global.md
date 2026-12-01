@@ -2,9 +2,9 @@
 type: Ruling
 title: "Museums and exhibitions on Shabbat, worldwide"
 description: "The sages forbade reading captions beside pictures, but by most views one may look at the pictures themselves; when the captions are read for pleasure and not professionally some are lenient, and those who are lenient about reading newspapers and magazines may read these captions too, preferably skimming them."
-tags: [shabbat-travel, global, shabbat, museums, exhibitions]
+tags: [shabbat-museums, global, shabbat-outings, shabbat-travel, shabbat, museums, exhibitions]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-11-30"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 39", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: shabbat-museums
