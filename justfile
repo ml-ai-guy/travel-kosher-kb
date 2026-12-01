@@ -64,6 +64,14 @@ check-reference:
 check-verbatim:
     cd tools && uv run python -m kb.verbatim ..
 
+# Regenerate bundle/territories and bundle/categories from the tables in tools/data.
+gen-graph:
+    cd tools && uv run python -m kb.gen_graph ..
+
+# Print the group membership list (for source/proofread.md).
+group-membership:
+    cd tools && uv run python -m kb.gen_graph .. --membership
+
 # Check territory/category graphs and rulings; writes eval/ties.md.
 check-graph:
     cd tools && uv run python -m kb.graph ..

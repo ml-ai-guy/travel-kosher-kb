@@ -1,0 +1,159 @@
+import filecmp
+import pathlib
+
+import pycountry
+import pytest
+
+from kb.entries import load_bundle
+from kb.gen_graph import RESERVED_PREFIXES, build, country_stems, write_bundle
+from kb.graph import _splits, check_graph, split_ruling
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+
+@pytest.fixture(scope="module")
+def bundle():
+    return load_bundle(ROOT / "bundle")
+
+
+@pytest.fixture(scope="module")
+def bundle_by_stem(bundle):
+    return {e.path.stem: e for e in bundle}
+
+
+@pytest.fixture(scope="module")
+def graph():
+    return build(ROOT / "tools" / "data")
+
+
+def test_every_iso_country_has_an_entry(bundle):
+    assert len(list(pycountry.countries)) == len([e for e in bundle if "country" in e.meta["tags"]])
+
+
+def test_portugal(bundle_by_stem):
+    e = bundle_by_stem["portugal"]
+    assert e.meta["type"] == "Territory" and "iso-pt" in e.meta["tags"] and "פורטוגל" in e.body
+    assert "eu.md" in {p.name for p in e.links["Broader territory"]}
+
+
+def test_turkey_is_not_in_arab_countries(bundle_by_stem):
+    assert "arab-countries.md" not in {p.name for p in bundle_by_stem["turkey"].links["Broader territory"]}
+
+
+def test_cheese_is_under_dairy(bundle_by_stem):
+    assert [p.name for p in bundle_by_stem["cheese"].links["Broader category"]] == ["dairy.md"]
+
+
+def test_graph_is_clean():
+    assert check_graph(ROOT / "bundle")[0] == []
+
+
+def test_stem_overrides():
+    stems = country_stems(ROOT / "tools" / "data")
+    assert stems["TR"] == "turkey" and stems["KR"] == "south-korea" and stems["KP"] == "north-korea"
+    assert stems["GB"] == "united-kingdom" and stems["US"] == "united-states" and stems["CZ"] == "czechia"
+    assert stems["CI"] == "cote-d-ivoire" and stems["ZA"] == "south-africa" and stems["VA"] == "vatican-city"
+
+
+def test_no_country_stem_from_a_comma_or_parenthesis_name():
+    overrides = (ROOT / "tools/data/country-stems.tsv").read_text(encoding="utf-8")
+    overridden = {line.split("\t")[0] for line in overrides.splitlines()[1:]}
+    for c in pycountry.countries:
+        name = getattr(c, "common_name", None) or c.name
+        if any(ch in c.name + name for ch in ",()"):
+            assert c.alpha_2 in overridden, c.alpha_2
+
+
+def test_stems_are_plain_and_unique(graph):
+    stems = list(graph.territories) + list(graph.categories)
+    assert len(stems) == len(set(stems))
+    for s in stems:
+        assert s == s.lower() and "--" not in s and not s.startswith("-") and not s.endswith("-")
+        assert all(ch.isascii() and (ch.isalnum() or ch == "-") for ch in s), s
+        assert not s.startswith(RESERVED_PREFIXES), s
+    existing = {p.stem for p in (ROOT / "bundle").rglob("*.md")
+                if p.name != "index.md" and p.parent.name not in ("territories", "categories")}
+    assert not existing & set(stems)
+
+
+def test_every_ruling_name_splits_one_way(graph):
+    cats, terrs = set(graph.categories), set(graph.territories)
+    for c in cats:
+        for t in terrs:
+            assert split_ruling(f"{c}-{t}", cats, terrs) == (c, t)
+    # No territory or category name could itself be read as a ruling name.
+    for s in cats | terrs:
+        assert _splits(s, cats, terrs) == [], s
+
+
+def test_every_country_reaches_exactly_one_continent(graph):
+    continents = set(graph.continents)
+    for alpha2, stem in graph.countries.items():
+        seen, todo = set(), [stem]
+        while todo:
+            n = todo.pop()
+            for p in graph.territories[n].parents:
+                if p not in seen:
+                    seen.add(p)
+                    todo.append(p)
+        assert len(seen & continents) == (alpha2 != "AQ"), (alpha2, seen & continents)
+        assert "global" in seen
+
+
+def test_country_links_are_not_redundant(graph):
+    """A country links only to its most specific containers: no parent is an ancestor of another."""
+    def ancestors(n):
+        out, todo = set(), list(graph.territories[n].parents)
+        while todo:
+            p = todo.pop()
+            if p not in out:
+                out.add(p)
+                todo.extend(graph.territories[p].parents)
+        return out
+
+    for stem in graph.countries.values():
+        parents = graph.territories[stem].parents
+        for p in parents:
+            assert p not in set().union(*(ancestors(q) for q in parents if q != p)), (stem, p)
+
+
+def test_group_membership_follows_the_guide(bundle_by_stem):
+    def parents(stem):
+        return {p.stem for p in bundle_by_stem[stem].links["Broader territory"]}
+
+    assert parents("estonia") == {"eu", "former-ussr-europe"}
+    assert parents("south-africa") == {"africa"}
+    assert "arab-countries" in parents("egypt") and "africa" in parents("egypt")
+    assert parents("china") == {"far-east"}
+    assert parents("brazil") == {"central-and-south-america", "south-america"}
+    assert parents("mexico") == {"latin-america", "north-america"}
+    assert parents("former-ussr-europe") == {"eastern-europe"}
+    assert parents("eu") == {"europe"} and parents("europe") == {"global"}
+    assert "Broader territory" not in bundle_by_stem["global"].links
+
+
+def test_generated_files_are_up_to_date(tmp_path):
+    write_bundle(ROOT / "tools" / "data", tmp_path, ROOT / "source" / "kashrut-abroad-2024.pdf")
+    for folder in ("territories", "categories"):
+        got = sorted(p.name for p in (tmp_path / folder).iterdir())
+        want = sorted(p.name for p in (ROOT / "bundle" / folder).iterdir())
+        assert got == want
+        _, mismatch, errors = filecmp.cmpfiles(tmp_path / folder, ROOT / "bundle" / folder, got, shallow=False)
+        assert mismatch == [] and errors == []
+
+
+def test_layout_of_a_country(bundle_by_stem):
+    e = bundle_by_stem["portugal"]
+    assert e.meta["tags"] == ["territory", "country", "iso-pt"] and e.meta["status"] == "draft"
+    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1", "at": "2026-12-01"}
+    assert e.meta["sources"][0]["id"] == "iso-3166"
+    assert "Also known as:" in e.body
+
+
+def test_layout_of_a_category(bundle_by_stem):
+    e = bundle_by_stem["milk"]
+    assert e.meta["type"] == "Category" and e.meta["tags"] == ["category"]
+    src = e.meta["sources"][0]
+    assert src["id"] == "guide-2024" and src["title"] == "כשרות בחו״ל, 2024 edition, page 11"
+    assert src["resource"].startswith("urn:sha256:")
+    assert "Broader category" not in bundle_by_stem["dairy"].links

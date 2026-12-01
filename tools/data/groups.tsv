@@ -1,0 +1,9 @@
+stem	en	he	page	parents	members	aliases
+eu	European Union	מדינות האיחוד האירופי	11	europe	AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE	האיחוד האירופי; EU; Union européenne; Unión Europea; Europäische Union
+eastern-europe	Eastern Europe	מדינות מזרח אירופה	11	europe	AL BA BG CZ HR HU ME MK PL RO RS SI SK	מזרח אירופה; Eastern Bloc; Europe de l'Est; Europa del Este; Osteuropa
+former-ussr-europe	European former Soviet states	מדינות אירופאיות שהיו שייכות לברית המועצות	11	eastern-europe	BY EE LT LV MD UA	ברית המועצות לשעבר; former Soviet Union; former USSR; Baltic states; ex-URSS; antigua Unión Soviética; ehemalige Sowjetunion
+russia-and-cis	Russia and the CIS	רוסיה ומדינות חבר העמים	11	global	AM AZ BY KG KZ MD RU TJ TM UZ	חבר העמים; מדינות חבר העמים; CIS; Commonwealth of Independent States; CEI; Comunidad de Estados Independientes; GUS
+arab-countries	Arab countries	מדינות ערב	11	global	AE BH DJ DZ EG IQ JO KM KW LB LY MA MR OM PS QA SA SD SO SY TN YE	ארצות ערב; Arab League; Arab world; pays arabes; países árabes; arabische Länder
+far-east	Far East	ארצות המזרח	11	asia	BD BN BT CN HK ID IN JP KH KP KR LA LK MM MN MO MV MY NP PH SG TH TL TW VN	המזרח; המזרח הרחוק; the East; East Asia; Southeast Asia; Extrême-Orient; Lejano Oriente; Ferner Osten
+latin-america	Latin America	אמריקה הלטינית	16	global	BL CU DO GP HT MF MQ MX PR	ארצות לטינו-אמריקה; Latinoamérica; América Latina; Amérique latine; Lateinamerika
+central-and-south-america	Central and South America	מרכז ודרום אמריקה	11	latin-america	AR BO BR BZ CL CO CR EC FK GF GT GY HN NI PA PE PY SR SV UY VE	דרום ומרכז אמריקה; Central America; Centroamérica y Sudamérica; Amérique centrale et du Sud; Mittel- und Südamerika
