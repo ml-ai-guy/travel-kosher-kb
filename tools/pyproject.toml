@@ -2,7 +2,7 @@
 name = "kb"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["pymupdf", "pyyaml", "babel", "pycountry"]
+dependencies = ["pymupdf", "pyyaml", "babel", "pycountry", "httpx"]
 
 [dependency-groups]
 dev = ["pytest"]
