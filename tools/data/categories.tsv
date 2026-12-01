@@ -1,0 +1,92 @@
+stem	en	he	page	parent	aliases	note	see_also
+dairy	Dairy	חלב ומוצריו	11		מוצרי חלב; dairy products; produits laitiers; lácteos; productos lácteos; Milchprodukte		
+milk	Milk	חלב	11	dairy	חלב סתם; חלב נוכרי; חלב ישראל; חלב עמיד; חלב ניגר; chalav stam; cholov stam; chalav akum; chalav yisrael; cholov yisroel; UHT milk; long-life milk; fresh milk; lait; leche; Milch; latte; leite; mleko; молоко		
+butter	Butter	חמאה	12	dairy	חמאת נוכרי; חמאה מפוסטרת; ממרח חמאה; butter spread; ghee; גהי; beurre; mantequilla; Butter; burro; manteiga		
+cheese	Cheese	גבינות	12	dairy	גבינה; גבינת נוכרי; gevinat akum; gvinas akum; fromage; queso; Käse; formaggio; queijo		
+hard-cheese	Hard cheese	גבינות קשות	14	cheese	גבינה קשה; גבינה צהובה; חלומי; מוצרלה; halloumi; mozzarella; brie; camembert; manchego; blue cheese; fromage à pâte dure; queso curado; Hartkäse		
+soft-cheese	Soft cheese	גבינות רכות	13	cheese	גבינה רכה; גבינת שמנת; פילדלפיה; קוטג'; cream cheese; Philadelphia; cottage cheese; fromage frais; queso crema; Frischkäse		
+yogurt	Yogurt	יוגורטים	14	dairy	יוגורט; yoghurt; yogurt; yaourt; yogur; Joghurt		
+bread	Bread	לחם	8		פת עכו"ם; פת נוכרי; פת פלטר; פת בעל הבית; פת ישראל; לחמניות; pat akum; pas akum; pat palter; pas palter; pat yisrael; bread rolls; pain; pan; Brot		
+tortilla	Tortilla	טורטייה	24		טורטיות; טורטייריות; tortillas; tortillería; maize; corn tortilla; tortilla de maíz		
+alcohol	Alcoholic drinks	משקאות אלכוהוליים	15		אלכוהול; סתם יינם; stam yeinam; alcohol; spirits; liquor; boissons alcoolisées; bebidas alcohólicas; alkoholische Getränke		
+beer	Beer	בירה	15	alcohol	בירות; bière; cerveza; Bier; lager; ale	For beer with additives or flavourings see Flavoured beer.	flavoured-beer
+flavoured-beer	Flavoured beer	בירה עם תוספות וטעמים	18	alcohol	בירות עם תוספות וטעמים; flavoured beer; flavored beer; radler; shandy; fruit beer; Biermischgetränk; bière aromatisée; cerveza con sabor	Plain beer is covered under Beer.	beer
+vodka	Vodka	וודקה	16	alcohol	vodka; vodca; Wodka; flavoured vodka; Finlandia; Absolut		
+whisky	Whisky	ויסקי	16	alcohol	whiskey; scotch; single malt; sherry cask; special cask; double matured; güisqui; Whisky		
+bourbon	Bourbon	בורבון	18	whisky	bourbon whiskey; Jack Daniel's		
+tequila	Tequila	טקילה	17	alcohol	Tequila Mixto; puro agave; Hecho en Mexico; blanco; reposado; añejo		
+liqueur	Liqueur	ליקר	17	alcohol	ליקרים; ליקר ביצים; אייריש קרים; Irish cream; egg liqueur; licor; Likör		
+rum	Rum	רום	18	alcohol	rhum; ron; Bacardi; Captain Morgan; Breezer		
+gin	Gin	ג'ין	18	alcohol	genièvre; ginebra; Gin		
+wine	Wine	יין	8	alcohol	סתם יינם; יין נסך; stam yeinam; yayin nesech; vin; vino; Wein		
+brandy	Brandy and cognac	ברנדי וקוניאק	18	alcohol	ברנדי; קוניאק; brandy; cognac; coñac; Weinbrand		
+ouzo	Ouzo and sirtaki	אוזו וסירטקי	18	alcohol	אוזו; סירטקי; ouzo; sirtaki		
+arak	Arak	ערק	18	alcohol	arak; araq; arack		
+aperitif	Aperitifs	אפריטיפים	18	alcohol	אפריטיף; aperitif; apéritif; aperitivo; Aperitif		
+soft-drinks	Soft drinks	משקאות קלים	26		משקאות תוססים; Coca-Cola; Sprite; Fanta; soda; boissons gazeuses; refrescos; Erfrischungsgetränke		
+fruit-juice	Fruit juice	מיצי הפירות	8	soft-drinks	מיץ; מיצים טריים; מיץ תפוזים; מיץ תפוחים; orange juice; apple juice; nectar; jus de fruits; zumo; jugo; Saft		
+coffee-whitener	Coffee whitener	מלבין הקפה	8		creamer; non-dairy creamer; blanchisseur de café; blanqueador de café; Kaffeeweißer		
+fish	Fish	דגים	19		דג; דגים טהורים; סנפיר וקשקשת; kosher fish; fins and scales; poisson; pescado; Fisch		
+smoked-salmon	Smoked salmon	סלמון מעושן	20	fish	lox; saumon fumé; salmón ahumado; Räucherlachs		
+eating-out	Eating out	אכילה בחוץ	24		eating out; manger dehors; comer fuera; auswärts essen		
+restaurant	Vegetarian restaurant	מסעדה צמחונית	24	eating-out	מסעדה טבעונית; מסעדה; restaurant; vegetarian; vegan; restaurant végétarien; restaurante vegetariano; vegetarisches Restaurant		
+cafe	Café	בית קפה	25	eating-out	café; coffee shop; cafetería; Kaffeehaus		
+coffee	Coffee	קפה	25	eating-out	קפוצ'ינו; אספרסו; מקיאטו; אמריקנו; נמס; קפה טורקי; קפסולות קפה; cappuccino; espresso; macchiato; americano; instant coffee; coffee capsules; Kaffee		
+iced-coffee	Iced coffee	אייס קפה	25	coffee	קצפות; פרפוצ'ינו; frappuccino; café glacé; café helado; Eiskaffee		
+tea	Tea	תה	26	eating-out	תה שחור; תה אדום; תה ירוק; תה צהוב; תה לבן; תה אוזבקי; תה רוסי; black tea; green tea; Lipton; Twinings; thé; té; Tee	Indian chai (tea with milk) is covered under Indian chai, not here.	chai
+iced-tea	Iced tea	אייס תה	26	tea	תה קר; ice tea; thé glacé; té helado; Eistee		
+fruit-tea	Fruit and herbal tea	תה פירות	26	tea	תה בטעמים; תה צמחים; flavoured tea; herbal tea; tisane; infusión; Früchtetee; Kräutertee; Earl Grey		
+chai	Indian chai	צ'אי הודי	26	eating-out	צ'אי; masala chai; chai latte	Indian chai is tea made with milk; the guide permits it in India only. Plain tea is covered under Tea.	tea
+hotel-breakfast	Hotel breakfast	ארוחת בוקר במלון	27	eating-out	breakfast buffet; continental breakfast; petit-déjeuner; desayuno; Frühstück		
+hard-boiled-eggs	Hard-boiled eggs	ביצים קשות	27	hotel-breakfast	ביצה קשה; boiled eggs; œufs durs; huevos duros; hartgekochte Eier		
+hotel-coffee-kit	Hotel room coffee kit	ערכת הקפה במלון	27	eating-out	ערכת קפה; tea tray; hospitality tray; plateau de courtoisie; Kaffeeset		
+basic-products	Basic products	מוצרים בסיסיים	27		מוצרים ללא השגחה; groceries; supermarket; produits de base; productos básicos; Grundnahrungsmittel		
+breakfast-cereal	Breakfast cereal	דגני בוקר	27	basic-products	Kellogg's; cornflakes; céréales; cereales; Frühstücksflocken		
+soy-milk	Soy milk	חלב סויה	27	basic-products	soya milk; lait de soja; leche de soja; Sojamilch		
+tahini	Raw tahini	טחינה גולמית	27	basic-products	טחינה; tahina; tahin		
+frozen-vegetables	Frozen vegetables	ירקות קפואים	27	basic-products	ברוקולי קפוא; כרובית קפואה; פירות יער קפואים; frozen broccoli; frozen cauliflower; légumes surgelés; verduras congeladas; Tiefkühlgemüse		
+chocolate-spread	Chocolate spread	ממרח נוטלה	27	basic-products	נוטלה; Nutella; pâte à tartiner; crema de cacao; Schokoaufstrich		
+pasta	Pasta	פסטה	27	basic-products	פסטה טרייה; dry pasta; pâtes; Nudeln		
+canned-mushrooms	Canned mushrooms	פטריות בקופסה	27	basic-products	champignons en conserve; champiñones en lata; Dosenpilze		
+jam	Jam	ריבות	27	basic-products	ריבה; confiture; mermelada; Marmelade; Konfitüre		
+vegetables	Vegetables and salads	ירקות	25		סלט; ירקות נגועים; חרקים; salad; raw vegetables; insects; légumes; verduras; Gemüse		
+kitchen-kashering	Kashering a holiday kitchen	הכשרת צימר או דירה	28		הכשרת כלים; הגעלה; ליבון; עירוי; kashering; kashern; hagalah; libun; Airbnb; holiday rental; צימר		
+glassware	Glassware	כלי זכוכית	29	kitchen-kashering	זכוכית; פיירקס; Pyrex; verre; vidrio; Glas		
+earthenware	Earthenware, china and porcelain	כלי חרס, חרסינה ופורצלן	29	kitchen-kashering	חרס; חרסינה; פורצלן; ceramic; porcelain; china; céramique; cerámica; Porzellan		
+metal-utensils	Metal utensils	כלי מתכת	29	kitchen-kashering	סירים; pots; métal; metal; Metall		
+plastic-utensils	Plastic utensils	כלי פלסטיק	29	kitchen-kashering	plastic; plastique; plástico; Kunststoff		
+utensils-with-handles	Utensils with handles	כלים עם ידיות	29	kitchen-kashering	ידיות; handles		
+toaster	Toaster	טוסטר	29	kitchen-kashering	grille-pain; tostadora; Toaster		
+sink	Sink	כיור	29	kitchen-kashering	évier; fregadero; Spüle		
+gas-hob	Gas hob	כיריים של גז	30	kitchen-kashering	gas stove; gas cooktop; plaque au gaz; cocina de gas; Gasherd		
+electric-hob	Electric or ceramic hob	כיריים חשמליות או קרמיות	30	kitchen-kashering	electric stove; ceramic hob; plaque électrique; vitrocerámica; Ceranfeld		
+dishwasher	Dishwasher	מדיח כלים	30	kitchen-kashering	lave-vaisselle; lavavajillas; Geschirrspüler		
+microwave	Microwave	מיקרוגל	30	kitchen-kashering	micro-ondes; microondas; Mikrowelle		
+frying-pan	Frying pan	מחבת	30	kitchen-kashering	poêle; sartén; Pfanne		
+cutlery	Metal cutlery	סכו"ם ממתכת	30	kitchen-kashering	סכו"ם; flatware; couverts; cubiertos; Besteck		
+electric-kettle	Electric kettle	קומקום חשמלי	30	kitchen-kashering	קומקום; kettle; bouilloire; hervidor; Wasserkocher		
+oven	Oven	תנור אפייה	30	kitchen-kashering	תנור פירוליטי; pyrolytic oven; four; horno; Backofen		
+baking-tray	Baking tray	תבנית אפייה	30	kitchen-kashering	baking pan; plaque de cuisson; bandeja de horno; Backblech		
+flights	Flights and airports	כשרות בטיסה ובנמל התעופה	7		טיסה; ארוחה כשרה בטיסה; נמל התעופה; kosher meal; airline meal; code share; low-cost; duty free; comida a bordo; Bordverpflegung		
+bishul-nochri	Bishul nochri	בישול נוכרי	6		בישול עכו"ם; bishul akum; bishul yisrael; food cooked by a non-Jew; עולה על שולחן מלכים		
+shabbat-travel	Shabbat while travelling	שבת בחו"ל	31		שבת; Shabbat; Shabbos; Sabbath; Sabbat; sábado		
+shabbat-journeys	Travel on Friday and Shabbat	נסיעות בערב שבת ובשבת	31	shabbat-travel	תחבורה ציבורית; טיסה בשבת; הפלגה; public transport; flight on Shabbat; cruise; ship		
+shabbat-hotel	Shabbat in a hotel or holiday flat	שהייה במלון ובצימר בשבת	34	shabbat-travel	נרות שבת; קידוש; מעליות; כרטיס מגנטי; חיישנים; עירוב חצרות; Shabbat candles; elevator; lift; key card; sensors; automatic doors; hot water; eruv		
+shabbat-outings	Outings and sightseeing on Shabbat	טיולים ובילויים בשבת	36	shabbat-travel	טלטול; אתרי תיירות; מוזיאונים; carrying; tourist sites; museums; swimming		
+shabbat-friday-travel	Travel on Friday before Shabbat	טיולים, נסיעות וטיסות בערב שבת	31	shabbat-journeys	ערב שבת; יום שישי; Friday travel; Erev Shabbat; arriving before Shabbat		
+shabbat-public-transport	Public transport on Shabbat	נסיעה בתחבורה ציבורית בשבת	31	shabbat-journeys	תחבורה ציבורית; רכבת; אוטובוס; מונית; public transport; train; bus; taxi; tram; metro		
+shabbat-flight	Flying on Shabbat	טיסה	32	shabbat-journeys	טיסה בשבת; נחיתה בשבת; flight on Shabbat; landing on Shabbat	Kosher food on flights is under Flights and airports.	flights
+shabbat-cruise	Sailing and cruises on Shabbat	הפלגה בשבת	32	shabbat-journeys	הפלגה; ספינה; אנייה; cruise; ship; boat; ferry; sailing		
+shabbat-candles-kiddush	Shabbat candles and kiddush in a hotel	נרות שבת וקידוש	34	shabbat-hotel	נרות שבת; קידוש; הבדלה; Shabbat candles; electric candles; kiddush; havdalah		
+shabbat-elevator	Elevators and escalators on Shabbat	מעליות	34	shabbat-hotel	מעלית; מעלית שבת; מדרגות נעות; elevator; lift; Shabbat elevator; escalator		
+shabbat-hotel-room	Entering the hotel room on Shabbat	כניסה לחדר	34	shabbat-hotel	כרטיס אלקטרוני; כרטיס מגנטי; key card; room key; minibar; fridge light		
+shabbat-sensors	Sensors and automatic doors on Shabbat	חיישני תאורה ודלתות אוטומטיות	35	shabbat-hotel	חיישנים; דלת אוטומטית; sensor; motion sensor; automatic door; electric toilet		
+shabbat-hot-water	Hot water in a hotel on Shabbat	מים חמים	36	shabbat-hotel	מים חמים; מקלחת; hot water; shower; boiler		
+shabbat-hotel-eruv	Carrying inside a hotel (eruv chatzerot)	עירוב חצרות – טלטול בתוך המלון	36	shabbat-hotel	עירוב חצרות; eruv chatzerot; carrying in a hotel	Carrying outside is under Carrying on Shabbat.	shabbat-carrying
+shabbat-hotel-dining	Hotel dining rooms and restaurants on Shabbat	חדרי אוכל ומסעדות	36	shabbat-hotel	חדר אוכל; dining room; hotel restaurant; paying for meals		
+shabbat-hotel-checkout	Leaving the hotel on Shabbat	עזיבת המלון	36	shabbat-hotel	צ'ק אאוט; check-out; checkout; leaving the hotel; suitcase		
+shabbat-carrying	Carrying on Shabbat	טלטול והוצאה	37	shabbat-outings	עירוב; טלטול; הוצאה; eruv; carrying; Shabbat belt; stroller; passport	Carrying inside a hotel is under Carrying inside a hotel (eruv chatzerot).	shabbat-hotel-eruv
+shabbat-swimming	Swimming and water on Shabbat	מקורות מים ורחיצה	38	shabbat-outings	רחיצה; בריכה; שחייה; swimming; pool; river; sea; bathing		
+shabbat-tourist-sites	Tourist sites on Shabbat	אתרי תיירות	38	shabbat-outings	גן חיות; כרטיסי כניסה; zoo; tourist attraction; entrance ticket; binoculars		
+shabbat-museums	Museums and exhibitions on Shabbat	מוזיאונים ותערוכות	39	shabbat-outings	מוזיאון; תערוכה; museum; exhibition; captions		
+shabbat-weekday-matters	Shops, markets and timetables on Shabbat	דברי חולין	39	shabbat-outings	חנויות; שוק; לוחות זמנים; shopping; window shopping; market; timetable		
