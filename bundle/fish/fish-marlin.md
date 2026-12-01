@@ -10,7 +10,7 @@ sources:
 ---
 English summary (not the ruling): Marlin is on the guide's list of kosher fish; it was in doubt and was recently ruled kosher by Rabbi Elyashiv and on the CRC lists, but while Rabbi Levinger permits it the OU forbids it. The chapter's prose (p19) adds: blue marlin, whose scales go into its skin and do not peel off, was forbidden in the past and today is generally permitted, except by the Edah Charedit (footnote 48 there recalls the early-20th-century dispute among American authorities over the swordfish). A fish's name never guarantees that it is kosher, so check the fish itself for fins and scales; the guide's list covers fresh fish only.
 
-Also known as: מפרשן, Marlin, blue marlin, מרלין כחול, marlin bleu, marlín azul, Blauer Marlin, marlin blu, Edah Charedit, העדה החרדית, swordfish, דג החרב
+Also known as: מפרשן, Marlin, blue marlin, מרלין כחול, marlin bleu, marlín azul, Blauer Marlin, marlin blu
 
 ## Ruling
 

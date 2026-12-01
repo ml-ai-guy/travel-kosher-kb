@@ -36,6 +36,10 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 - [European Union](../territories/eu.md)
 - [Milk](../categories/milk.md)
 
+## Broader ruling
+
+- [Milk in Europe](milk-europe.md)
+
 ## Background
 
 - [Milk abroad: chalav yisrael and chalav stam](../guides/guide-dairy-milk.md)

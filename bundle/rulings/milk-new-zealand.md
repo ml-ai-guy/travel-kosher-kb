@@ -1,18 +1,18 @@
 ---
 type: Ruling
 title: Milk in New Zealand
-description: "Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives; this is the lenient view (chalav stam) that many authorities hold and others reject, and the author holds that a family travelling with children may certainly rely on it."
+description: "Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives; this is the lenient view (chalav stam) that many authorities hold and others reject, and the author holds that a family travelling with children may certainly rely on it; the hotel-breakfast section repeats that in New Zealand liquid milk and plain butter may be eaten at breakfast on the basis of these permissions."
 tags: [milk, new-zealand, dairy, chalav-stam]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
-  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 11", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
+  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, pages 11, 27", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: milk
 territory: new-zealand
 ---
-English summary (not the ruling): In Australia, New Zealand and Papua the guide allows all liquid and UHT milk products without additives, without supervision. The guide frames this list (p11): many authorities hold that it is a question of likelihood: where milk of non-kosher animals is not milked and used, or costs much more than kosher milk, there is no fear of mixing and the milk is permitted; another reason given is government supervision: if the state checks that the product contains cow's milk, that counts as supervising the milking; such milk is called 'chalav stam', not chalav yisrael but not wholly forbidden either. Other authorities hold that the decree applies in every case and government supervision does not help. In the author's opinion a family travelling with children may certainly rely on the lenient view.
+English summary (not the ruling): In Australia, New Zealand and Papua the guide allows all liquid and UHT milk products without additives, without supervision. The guide frames this list (p11): many authorities hold that it is a question of likelihood: where milk of non-kosher animals is not milked and used, or costs much more than kosher milk, there is no fear of mixing and the milk is permitted; another reason given is government supervision: if the state checks that the product contains cow's milk, that counts as supervising the milking; such milk is called 'chalav stam', not chalav yisrael but not wholly forbidden either. Other authorities hold that the decree applies in every case and government supervision does not help. In the author's opinion a family travelling with children may certainly rely on the lenient view. The guide's hotel-breakfast section (p27) says that in most countries (it names Europe, the United States, Canada, South America, Australia, New Zealand and Russia) liquid milk and plain butter may be eaten at breakfast 'on the basis of the permissions mentioned'. For New Zealand that rests on this milk-table row and its conditions, and is the same lenient view that some authorities reject; it adds no permission beyond the row.
 
-Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל, חלב עמיד, חלב ניגר, chalav stam, cholov stam, chalav akum, chalav yisrael, cholov yisroel, UHT milk, long-life milk, fresh milk, lait, leche, Milch, latte, leite, mleko, молоко, ניו זילנד, New Zealand, NZL
+Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל, חלב עמיד, חלב ניגר, chalav stam, cholov stam, chalav akum, chalav yisrael, cholov yisroel, UHT milk, long-life milk, fresh milk, lait, leche, Milch, latte, leite, mleko, молоко, ניו זילנד, New Zealand, NZL, hotel breakfast, ארוחת בוקר במלון, breakfast buffet
 
 ## Ruling
 
@@ -29,7 +29,9 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 
 12 חזון אי"ש שם, אגרות משה יו"ד א, מז–מט.
 
-13 שו"ת חתם סופר יו"ד ב, קז. להרחבה בנושא עיינו מאמרו של הרב זאב וייטמן שליט"א: 'חלב נוכרים בימינו', תחומין כב.[^guide-2024]
+13 שו"ת חתם סופר יו"ד ב, קז. להרחבה בנושא עיינו מאמרו של הרב זאב וייטמן שליט"א: 'חלב נוכרים בימינו', תחומין כב.
+
+חלב, חמאה ומוצרי חלב: ברוב המדינות (אירופה, ארצות הברית, קנדה, דרום אמריקה, אוסטרליה, ניו זילנד ורוסיה) מותר לצרוך חלב ניגר וחמאה נקייה על סמך ההיתרים שהוזכרו.[^guide-2024]
 
 ## Applies to
 
@@ -40,4 +42,4 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 
 - [Milk abroad: chalav yisrael and chalav stam](../guides/guide-dairy-milk.md)
 
-[^guide-2024]: כשרות בחו״ל, עמ׳ 11.
+[^guide-2024]: כשרות בחו״ל, עמ׳ 11, 27.

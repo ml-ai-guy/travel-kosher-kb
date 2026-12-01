@@ -10,7 +10,7 @@ sources:
 category: breakfast-cereal
 territory: global
 ---
-English summary (not the ruling): It is on the guide's list of basic products that, in the authors' opinion and on the data they have, can be bought without supervision in most countries of the world; the list itself is hedged: 'most of them', 'in most countries'. Kellogg's breakfast cereals: the plain (simplest) kind only.
+English summary (not the ruling): It is on the guide's list of basic products that, in the authors' opinion and on the data they have, can be bought without supervision in most countries of the world; the list itself is hedged: 'most of them', 'in most countries'. Kellogg's breakfast cereals: the plain (simplest) kind only. (The hotel-breakfast ruling adds: in most countries the simplest Kellogg's cereals are considered kosher, whole wheat ones too.)
 
 Also known as: דגני בוקר, dganei boker, breakfast cereal, Kellogg's, Kelloggs, cornflakes, Corn Flakes, céréales, cereales, Frühstücksflocken, cereali, מוצרים בסיסיים, mutzarim basisiyim, basic products, ללא השגחה, without supervision, no hechsher, produits de base, productos básicos, Grundnahrungsmittel, prodotti di base, supermarket
 

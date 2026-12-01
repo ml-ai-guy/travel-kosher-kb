@@ -36,6 +36,8 @@ Check the page image (`source/pages/pNN.png`, made by `just extract`) against ea
 
 - p19 fn 44, fn 46 vs p21 table: the species table lists sturgeon (חדקן, Acipenser) among kosher fish with the note "לא כל המינים כשרים", while fn 46 says "החדקן (Acipencer) שנחשב דג טמא" and fn 44 gives it as an example of a fish without the kosher sign. Is sturgeon (and its caviar) forbidden, or are some species kosher? `fish-sturgeon` currently tells travellers the guide is inconsistent and to follow the stricter footnotes until this is settled.
 
+- p26 diagram vs p11 milk table: "צ'אי הודי עם חלב בהודו בלבד" is permitted, but the India milk row allows only imported UHT milk ("חלב עמיד מיובא"). Is Indian chai made with local milk permitted in India (and if so, why does the milk restriction not apply), or only chai made with imported UHT milk? `chai-india` notes the tension.
+
 ## Every table row and every line mixing Hebrew with Latin text, by page
 
 ### Page 2

@@ -1,7 +1,7 @@
 ---
 type: Ruling
 title: "Indian chai in India"
-description: "Indian chai with milk is permitted in India only."
+description: "Indian chai with milk is permitted in India only; this is in tension with the India milk ruling (imported UHT milk only), which the guide does not reconcile."
 tags: [chai, india, tea, eating-out]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
@@ -10,7 +10,7 @@ sources:
 category: chai
 territory: india
 ---
-English summary (not the ruling): The guide's tea diagram lists Indian chai with milk as permitted in India only; it says nothing about chai elsewhere.
+English summary (not the ruling): The guide's tea diagram lists Indian chai with milk as permitted in India only; it says nothing about chai elsewhere. Note a tension: the milk ruling for India allows only imported UHT milk without supervision, while chai is usually made with local milk; the guide does not reconcile the two (a question for the rabbi is recorded).
 
 Also known as: צ'אי הודי, chai hodi, Indian chai, chai, masala chai, chai latte, thé indien, té chai, Chai-Tee, tè chai, תה עם חלב, tea with milk, הודו, India, Inde, Indien
 

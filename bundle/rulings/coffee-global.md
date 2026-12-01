@@ -10,7 +10,7 @@ sources:
 category: coffee
 territory: global
 ---
-English summary (not the ruling): Summary: there is no problem drinking most kinds of coffee (cappuccino, americano, instant, Turkish and the like). The guide's diagram lists as permitted: cappuccino, espresso, macchiato, americano. The permission does not cover iced coffee or whipped coffees, which have their own ruling. For the cups, mugs and hotel coffee kits see the hotel coffee-kit ruling.
+English summary (not the ruling): Summary: there is no problem drinking most kinds of coffee (cappuccino, americano, instant, Turkish and the like). The guide's diagram lists as permitted: cappuccino, espresso, macchiato, americano. The permission does not cover iced coffee or whipped coffees, which have their own ruling. The hotel-breakfast ruling adds: coffee may be drunk also from coffee machines, and coffee capsules of the regular flavour, with no added flavours. For the cups, mugs and hotel coffee kits see the hotel coffee-kit ruling.
 
 Also known as: קפה, kafe, coffee, café, Kaffee, caffè, קפוצ'ינו, cappuccino, אספרסו, espresso, מקיאטו, macchiato, אמריקנו, americano, נמס, instant coffee, café soluble, café instantáneo, Instantkaffee, תורכי, Turkish coffee, café turc, café turco, türkischer Kaffee, בית קפה, coffee shop, cafetería, Kaffeehaus
 
