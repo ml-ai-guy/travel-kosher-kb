@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Cheese, worldwide"
+title: "Cheese, abroad"
 description: "Cheese made by a non-Jew is rabbinically forbidden, even by the views that permit government-supervised milk and even when made from kosher milk (soft cheeses aside), so a cheese is kosher only when made from kosher milk of a kosher animal, a Jew put in the curdling agent (or at least watched), and its other ingredients are kosher; both the prohibition and the ingredients must be checked."
 tags: [cheese, global, dairy, gevinat-akum]
 status: draft

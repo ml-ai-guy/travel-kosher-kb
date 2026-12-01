@@ -27,7 +27,7 @@ Also known as: Wolf herring, Arenque lobo
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

@@ -29,7 +29,7 @@ Also known as: סקומברון, Spanish mackerel, caballa, macarela xarda
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

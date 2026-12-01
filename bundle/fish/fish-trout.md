@@ -29,7 +29,7 @@ Also known as: טרוטה (פורל), Trout, Trucha
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

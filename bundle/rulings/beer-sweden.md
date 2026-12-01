@@ -10,7 +10,7 @@ sources:
 category: beer
 territory: sweden
 ---
-English summary (not the ruling): Only in northern countries such as Sweden, Finland and Russia is most of the grain sown after Pesach, so there is a concern of chadash (grain harvested before the end of the first day of Pesach). This sentence adds a caution; it does not replace the broader beer ruling for Europe, whose plain beer the guide lists as kosher without supervision. The worldwide beer ruling gives the dispute over chadash and the arguments for leniency with beer.
+English summary (not the ruling): Only in northern countries such as Sweden, Finland and Russia is most of the grain sown after Pesach, so there is a concern of chadash (grain harvested before the end of the first day of Pesach). This sentence adds a caution; it does not replace the broader beer ruling for Europe, whose plain beer the guide lists as kosher without supervision. The general beer ruling for travel abroad gives the dispute over chadash and the arguments for leniency with beer.
 
 Also known as: בירה, beer, bière, cerveza, Bier, öl, olut, חדש, chadash, new grain, שבדיה, Sweden
 

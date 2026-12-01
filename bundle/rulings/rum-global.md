@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Rum, worldwide"
+title: "Rum, abroad"
 description: "Rum is on the guide's list of drinks kosher without supervision and most well-known brands (Bacardi, Captain Morgan) are considered kosher, but Negrita is not kosher, flavoured rum and rum-based drinks such as Breezer need kosher approval, and rum for Pesach needs special kosher supervision."
 tags: [rum, global, alcohol, kosher-without-supervision]
 status: draft
@@ -28,7 +28,7 @@ Also known as: רום, Rum, rhum, ron, Bacardi, Captain Morgan, Breezer, Negrita
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

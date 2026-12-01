@@ -27,7 +27,7 @@ Also known as: קטסטומוס, Sucker, buffalo fish
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

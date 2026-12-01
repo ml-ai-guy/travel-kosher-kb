@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Breakfast cereal, worldwide"
+title: "Breakfast cereal, abroad"
 description: "Kellogg's breakfast cereals: the plain kind only. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [breakfast-cereal, global, basic-products, kosher-without-supervision]
 status: draft

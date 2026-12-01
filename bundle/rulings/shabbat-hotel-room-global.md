@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Entering the hotel room on Shabbat, worldwide"
+title: "Entering the hotel room on Shabbat, abroad"
 description: "An electronic key card may not be used on Shabbat: get a manual key in advance or block or tape the latch; failing that, in need ask (preferably hint to) a non-Jew; with no other way at all, there is room to rely on the lenient views and insert the card in an unusual manner. Where opening the door turns on lights or air-conditioning, avoid such rooms or disconnect them in advance; one may hint to a non-Jew to open and follow him in; if no incandescent bulb lights, open it in an unusual manner in a pressing situation; if one does, there is room for leniency only when there is no other choice, such as a night in the corridor. Leaving is permitted. Disable the fridge light; no minibar drinks if logged automatically."
 tags: [shabbat-hotel-room, global, shabbat-hotel, shabbat-travel, shabbat, hotel, key-card, room, minibar]
 status: draft
@@ -45,7 +45,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

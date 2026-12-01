@@ -10,7 +10,7 @@ sources:
 category: beer
 territory: russia
 ---
-English summary (not the ruling): The guide lists plain beer, without additives, as kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey. The guide adds (p15): only in northern countries such as Sweden, Finland and Russia is most of the grain sown after Pesach, so there is a concern of chadash (new grain); the worldwide beer ruling gives the dispute and the reasons for leniency with beer.
+English summary (not the ruling): The guide lists plain beer, without additives, as kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey. The guide adds (p15): only in northern countries such as Sweden, Finland and Russia is most of the grain sown after Pesach, so there is a concern of chadash (new grain); the general beer ruling for travel abroad gives the dispute and the reasons for leniency with beer.
 
 Also known as: בירה, Beer, בירות, bière, cerveza, Bier, lager, ale, רוסיה, Russia, Russian Federation, chadash, new grain, plain beer
 

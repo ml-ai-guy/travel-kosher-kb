@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Sink, worldwide"
+title: "Sink, abroad"
 description: "A sink is kashered by pouring boiling water over it, even an earthenware sink; Ashkenazim do it three times."
 tags: [sink, global, kitchen-kashering, kashering]
 status: draft
@@ -32,7 +32,7 @@ Also known as: כיור, Sink, évier, fregadero, Spüle, irui
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

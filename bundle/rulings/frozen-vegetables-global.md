@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Frozen vegetables, worldwide"
+title: "Frozen vegetables, abroad"
 description: "Frozen vegetables of all kinds, but not frozen chips (fries). On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [frozen-vegetables, global, basic-products, kosher-without-supervision]
 status: draft

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Raw tahini, worldwide"
+title: "Raw tahini, abroad"
 description: "Raw tahini with no addition at all. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [tahini, global, basic-products, kosher-without-supervision]
 status: draft

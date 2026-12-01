@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Toaster, worldwide"
+title: "Toaster, abroad"
 description: A toaster cannot be kashered.
 tags: [toaster, global, kitchen-kashering, kashering]
 status: draft
@@ -28,7 +28,7 @@ Also known as: טוסטר, Toaster, grille-pain, tostadora
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

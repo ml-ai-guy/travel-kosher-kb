@@ -37,7 +37,7 @@ Also known as: חדקן, Sturgeon, caviar, קוויאר, caviale, Kaviar, caviar
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

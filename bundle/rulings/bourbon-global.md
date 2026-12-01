@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Bourbon, worldwide"
+title: "Bourbon, abroad"
 description: Bourbon is on the guide's list of drinks kosher without supervision.
 tags: [bourbon, global, whisky, alcohol, kosher-without-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: בורבון, Bourbon, bourbon whiskey, Jack Daniel's
 
 ## Broader ruling
 
-- [Whisky, worldwide](whisky-global.md)
+- [Whisky, abroad](whisky-global.md)
 
 ## Background
 

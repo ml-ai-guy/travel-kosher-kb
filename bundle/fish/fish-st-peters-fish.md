@@ -29,7 +29,7 @@ Also known as: טברנון דג כלב, St. Peter's fish, St. peters fish, Tila
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

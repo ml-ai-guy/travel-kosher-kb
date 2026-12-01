@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Flights and airports, worldwide"
+title: "Flights and airports, abroad"
 description: "Not every Ben Gurion airport shop or Israeli duty-free product is kosher; on El Al, Arkia and Israir the food is kosher (on El Al pre-order an alternative, vegetarian meal in the Nine Days); on foreign airlines and code-share flights order a kosher meal when booking, confirm it at least 48 hours ahead and at ticketing and again after an upgrade, receive it closed and sealed, heated before other meals and double-wrapped in foil with a sticker; charter and low-cost flights have no kosher food; never drink wine, vodka, liqueur or brandy without a hechsher (whisky and beer are permitted); the only juices without concern are 100% orange, apple juice or nectar, Coca-Cola and Sprite (not Fanta); prefer coffee to tea and no unsupervised coffee whitener; 'mezonot' rolls eaten with the meal almost certainly need hand washing and birkat hamazon."
 tags: [flights, global, airline-meal, kosher-meal]
 status: draft

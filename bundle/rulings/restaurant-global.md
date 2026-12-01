@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Vegetarian restaurant, worldwide"
+title: "Vegetarian restaurant, abroad"
 description: "A vegetarian restaurant only as a last resort (stuck with no kosher food or great embarrassment): raw natural vegetables with natural seasoning (spices, olive oil, natural lemon juice, not vinegar or dressings); avoid insect-prone vegetables, though frozen broccoli, cauliflower and berries may be permitted; already-cooked infested-prone vegetables and legumes may be permitted after the fact; cooked dishes only if the pots never cooked anything forbidden and the dish has no forbidden ingredients."
 tags: [restaurant, global, eating-out, vegetarian]
 status: draft

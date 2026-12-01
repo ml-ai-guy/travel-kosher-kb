@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Vodka, worldwide"
+title: "Vodka, abroad"
 description: "Vodka is on the guide's list of drinks that need kosher supervision: most premium brands are known to be kosher, but flavoured vodka needs kosher certification (Finlandia Blackcurrant, Cranberry and Lime are not kosher), cheap vodka may be fortified with wine alcohol, and all vodka needs special kosher-for-Pesach certification (vodka may be chametz)."
 tags: [vodka, global, alcohol, needs-supervision]
 status: draft
@@ -34,7 +34,7 @@ Also known as: וודקה, Vodka, vodca, Wodka, flavoured vodka, Finlandia, Abso
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

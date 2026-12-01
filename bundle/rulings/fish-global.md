@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Fish, worldwide"
+title: "Fish, abroad"
 description: "Kosher fish need fins and scales (even very small scales on part of the fish suffice); doubtful species; buy fish with names known worldwide, whole with removable scales or filleted under known supervision; have the knife and board cleaned; a skinless fillet only when the fish is known by that name (like salmon); check for worms; a non-Jew's kitchen may cook kosher fish only sealed in foil with olive oil and vegetables (no onion), a Jew lighting the fire, eaten from disposables; the species list is no guarantee."
 tags: [fish, global]
 status: draft

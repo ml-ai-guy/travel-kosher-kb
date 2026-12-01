@@ -32,7 +32,7 @@ Also known as: בירה, Beer, בירות, bière, cerveza, Bier, lager, ale, א
 
 ## Broader ruling
 
-- [Beer, worldwide](beer-global.md)
+- [Beer, abroad](beer-global.md)
 
 ## Background
 

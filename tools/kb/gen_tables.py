@@ -305,7 +305,7 @@ def render_ruling(p: Planned, bundle: Path, summaries: Summaries, digest: str) -
     cat_title, cat_he, cat_names, _ = _node(bundle, "categories", p.category)
     ter_title, ter_he, ter_names, _ = _node(bundle, "territories", p.territory)
     glob = p.territory == "global"
-    title = f"{cat_title}, worldwide" if glob else f"{cat_title} {_in(ter_title)}"
+    title = f"{cat_title}, abroad" if glob else f"{cat_title} {_in(ter_title)}"
     description, summary, aka, _ = _texts(p, summaries)
     tags = _dedupe([p.category, p.territory, *_category_ancestors(bundle, p.category),
                     *TABLE_TAGS.get(p.table, [])])

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Shabbat candles and kiddush in a hotel, worldwide"
+title: "Shabbat candles and kiddush in a hotel, abroad"
 description: "Where a flame cannot be lit, many authorities hold one fulfils the obligation of Shabbat candles with the electric light in the room; they disagree whether a blessing may be said on it, and the lenient have support. Bring kosher wine for kiddush where there is none; if stuck without wine, make kiddush on Friday night on the bread, and in the morning (and havdalah) on an important drink."
 tags: [shabbat-candles-kiddush, global, shabbat-hotel, shabbat-travel, shabbat, hotel, candles, kiddush, wine]
 status: draft
@@ -10,7 +10,7 @@ sources:
 category: shabbat-candles-kiddush
 territory: global
 ---
-English summary (not the ruling): In many hotels it is impossible to light a flame in the room or near where the meal is eaten. Footnote 36: this problem exists in Israel too, and the custom of lighting at the entrance to the dining room, in a place not visible from the meal, is most problematic; abroad, for kashrut reasons, one often eats in the room or outside the hotel, so that option is not relevant at all. According to many authorities one may fulfil the obligation with the electric light burning in the room, and they disagree whether one may say the blessing over it (some distinguish between an incandescent bulb, over which one may bless, and other bulbs; others wrote to bless only over a torch with its own battery); the one who is lenient has authorities to rely on. Footnote 37: there are electric candles sold specially for this (among others by the Zomet Institute), and buying them beautifies the mitzvah, but according to some authorities no blessing is said even over these, and according to others one may bless even over ordinary lighting. When coming to a place with no kosher wine or grape juice (because of the concern of yayin nesech), bring wine for kiddush. If one is 'stuck' without wine, make kiddush on Friday night over the bread, and in the morning (and likewise havdalah) over an important drink (chamar medina). Footnote 38: an alcoholic drink is preferable, but in need coffee or tea will do, and in a pressing situation other soft drinks too. On wine abroad see [wine, worldwide](wine-global.md).
+English summary (not the ruling): In many hotels it is impossible to light a flame in the room or near where the meal is eaten. Footnote 36: this problem exists in Israel too, and the custom of lighting at the entrance to the dining room, in a place not visible from the meal, is most problematic; abroad, for kashrut reasons, one often eats in the room or outside the hotel, so that option is not relevant at all. According to many authorities one may fulfil the obligation with the electric light burning in the room, and they disagree whether one may say the blessing over it (some distinguish between an incandescent bulb, over which one may bless, and other bulbs; others wrote to bless only over a torch with its own battery); the one who is lenient has authorities to rely on. Footnote 37: there are electric candles sold specially for this (among others by the Zomet Institute), and buying them beautifies the mitzvah, but according to some authorities no blessing is said even over these, and according to others one may bless even over ordinary lighting. When coming to a place with no kosher wine or grape juice (because of the concern of yayin nesech), bring wine for kiddush. If one is 'stuck' without wine, make kiddush on Friday night over the bread, and in the morning (and likewise havdalah) over an important drink (chamar medina). Footnote 38: an alcoholic drink is preferable, but in need coffee or tea will do, and in a pressing situation other soft drinks too. On wine abroad see [wine, abroad](wine-global.md).
 
 Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abroad, Shabbat while travelling, chabbat, sábado, Sabbat, נרות שבת, Shabbat candles, candle lighting, הדלקת נרות, נרות חשמל, electric candles, electric Shabbat candles, נורת להט, incandescent bulb, פנס, torch, flashlight, מכון צומת, Zomet, קידוש, kiddush, יין לקידוש, kiddush wine, מיץ ענבים, grape juice, קידוש על הפת, kiddush on bread, הבדלה, havdalah, חמר מדינה, chamar medina, bougies de chabbat, velas de Shabat, Schabbatkerzen
 
@@ -33,7 +33,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

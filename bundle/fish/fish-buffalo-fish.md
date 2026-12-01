@@ -23,7 +23,7 @@ Also known as: Buffalo fish and suckers, Buffalo fish, Suckers
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

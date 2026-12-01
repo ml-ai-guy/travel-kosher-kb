@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Gas hob, worldwide"
+title: "Gas hob, abroad"
 description: "A gas hob strictly needs no kashering, since people cook meat and dairy on it at home too; one may wrap it in aluminium foil."
 tags: [gas-hob, global, kitchen-kashering, kashering]
 status: draft
@@ -32,7 +32,7 @@ Also known as: כיריים של גז, Gas hob, gas stove, gas cooktop, plaque a
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

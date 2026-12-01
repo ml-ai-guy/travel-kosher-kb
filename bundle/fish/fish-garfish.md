@@ -27,7 +27,7 @@ Also known as: שיפודן, Garfish, Aguja, belone belone
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

@@ -27,7 +27,7 @@ Also known as: דניס (דג ציפורה), Snapper, Huachinango
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Iced tea, worldwide"
+title: "Iced tea, abroad"
 description: "Soft drinks called iced tea need kosher certification because of their many ingredients; the guide's diagram lists iced tea of all kinds as forbidden without it."
 tags: [iced-tea, global, tea, soft-drinks]
 status: draft
@@ -31,7 +31,7 @@ Also known as: אייס תה, ays te, iced tea, ice tea, thé glacé, té helado
 
 ## Broader ruling
 
-- [Tea, worldwide](tea-global.md)
+- [Tea, abroad](tea-global.md)
 
 ## Background
 

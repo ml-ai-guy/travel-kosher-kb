@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Sensors and automatic doors on Shabbat, worldwide"
+title: "Sensors and automatic doors on Shabbat, abroad"
 description: "Sensors and cameras set off by passers-by are not forbidden when one neither wants nor benefits from them (avoid needlessly setting off one that lights an incandescent bulb). A sensor one benefits from (automatic door, lights or air-conditioning in a dark place or one's room) may not be set off: use a side door or enter with a non-Jew; only in great need, when it lights no incandescent bulb (an electric toilet with no alternative, a door late at night with no non-Jew), may one be lenient, in an unusual manner if possible."
 tags: [shabbat-sensors, global, shabbat-hotel, shabbat-travel, shabbat, hotel, sensors, automatic-doors]
 status: draft
@@ -33,7 +33,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

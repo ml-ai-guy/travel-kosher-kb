@@ -27,7 +27,7 @@ Also known as: סלמון, Salmon, Atlantic Salmon, Pacific Salmon, Red Salmon
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

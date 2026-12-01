@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Arak, worldwide"
+title: "Arak, abroad"
 description: Arak is on the guide's list of drinks that need kosher supervision.
 tags: [arak, global, alcohol, needs-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: ערק, Arak, araq, arack
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

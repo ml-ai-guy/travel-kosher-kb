@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Alcoholic drinks, worldwide"
+title: "Alcoholic drinks, abroad"
 description: "As a rule, the alcoholic drinks that may be drunk without supervision are mainly 'clean drinks': made from one raw material plus water, with alcohol that does not come from grapes or wine."
 tags: [alcohol, global]
 status: draft

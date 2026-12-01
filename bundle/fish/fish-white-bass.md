@@ -25,7 +25,7 @@ Also known as: לברק הסלע, White bass
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

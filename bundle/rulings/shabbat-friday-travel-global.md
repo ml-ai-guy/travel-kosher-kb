@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Travel on Friday before Shabbat, worldwide"
+title: "Travel on Friday before Shabbat, abroad"
 description: "When travelling or touring on Friday, leave safety margins and arrive at the home or hotel well before Shabbat, allowing for unfamiliar places, traffic, missed connections and delayed flights (choose flights with enough margin even if dearer); someone who sees he cannot reach his destination before Shabbat may ask a non-Jew to drive him there until nightfall (by the local time) and no later, even beyond the techum."
 tags: [shabbat-friday-travel, global, shabbat-journeys, shabbat-travel, shabbat, friday, erev-shabbat, flights]
 status: draft
@@ -37,7 +37,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Travel on Friday and Shabbat, worldwide](shabbat-journeys-global.md)
+- [Travel on Friday and Shabbat, abroad](shabbat-journeys-global.md)
 
 ## Background
 

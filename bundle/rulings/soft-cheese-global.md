@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Soft cheese, worldwide"
+title: "Soft cheese, abroad"
 description: "Some authorities permit soft cheeses in time of need, but only after checking that the cheese has no other forbidden ingredients, since almost every soft cheese needs stabilisers that are not always kosher, so Philadelphia being under OU supervision in most places does not mean it is kosher everywhere."
 tags: [soft-cheese, global, cheese, dairy]
 status: draft
@@ -31,7 +31,7 @@ Also known as: גבינות רכות, gvinot rakot, soft cheese, fromage frais, 
 
 ## Broader ruling
 
-- [Cheese, worldwide](cheese-global.md)
+- [Cheese, abroad](cheese-global.md)
 
 ## Background
 

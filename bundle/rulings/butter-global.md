@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Butter, worldwide"
+title: "Butter, abroad"
 description: "Pasteurised and soured butter may be eaten without supervision, many who keep chalav yisrael (and, per the guide's diagram, even those who forbid chalav stam) being lenient with it, but only if it has no additive other than salt; butter with additives such as herbs is forbidden; the Shulchan Aruch makes it depend on local custom, permitting it when certainly nothing forbidden is mixed in, and butter made from cheese whey is a halachic problem."
 tags: [butter, global, dairy]
 status: draft

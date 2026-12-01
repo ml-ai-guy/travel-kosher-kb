@@ -386,14 +386,14 @@ def test_gen_tables_then_link_rulings_links_every_fish_to_fish_global(tmp_path):
 
     data, bundle = _tmp_data(tmp_path)
     (bundle / "rulings" / "fish-global.md").write_text(
-        "---\ntype: Ruling\ntitle: \"Fish, worldwide\"\ndescription: x\n---\nS.\n\n## Applies to\n\n"
+        "---\ntype: Ruling\ntitle: \"Fish, abroad\"\ndescription: x\n---\nS.\n\n## Applies to\n\n"
         "- [Global](../territories/global.md)\n- [Fish](../categories/fish.md)\n", encoding="utf-8")
     gen_tables.write_tables(data, ROOT / "source", bundle)
     link_rulings.link_all(bundle)
     for f in (bundle / "fish").glob("fish-*.md"):
         e = load_entry(f)
         assert [p.name for p in e.links["Broader ruling"]] == ["fish-global.md"], f.name
-        assert e.sections["Broader ruling"].splitlines()[0] == "- [Fish, worldwide](../rulings/fish-global.md)"
+        assert e.sections["Broader ruling"].splitlines()[0] == "- [Fish, abroad](../rulings/fish-global.md)"
 
 
 def test_territory_titles_after_in():

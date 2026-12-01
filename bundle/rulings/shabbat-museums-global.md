@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Museums and exhibitions on Shabbat, worldwide"
+title: "Museums and exhibitions on Shabbat, abroad"
 description: "The sages forbade reading captions beside pictures, but by most views one may look at the pictures themselves; when the captions are read for pleasure and not professionally some are lenient, and those who are lenient about reading newspapers and magazines may read these captions too, preferably skimming them."
 tags: [shabbat-museums, global, shabbat-outings, shabbat-travel, shabbat, museums, exhibitions]
 status: draft
@@ -31,7 +31,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Outings on Shabbat, worldwide](shabbat-outings-global.md)
+- [Outings on Shabbat, abroad](shabbat-outings-global.md)
 
 ## Background
 

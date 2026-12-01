@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Canned mushrooms, worldwide"
+title: "Canned mushrooms, abroad"
 description: "Canned mushrooms only in water and salt, not in vinegar. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [canned-mushrooms, global, basic-products, kosher-without-supervision]
 status: draft

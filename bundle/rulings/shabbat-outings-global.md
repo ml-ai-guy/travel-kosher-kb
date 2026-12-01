@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Outings on Shabbat, worldwide"
+title: "Outings on Shabbat, abroad"
 description: "Plan the trip to be near a minyan with a Torah scroll and set time for Torah study. Strolling is permitted all day, even with a health benefit, if done for pleasure and not noticeably as exercise; walking to a destination should minimise effort. Do not leave the techum (2,000 cubits from the town's edge, or from each house where houses are scattered); one may walk to its edge intending to go on after Shabbat. Avoid carrying a large hiking pack, even within an eruv."
 tags: [shabbat-outings, global, shabbat-travel, shabbat, hiking, techum, minyan]
 status: draft
@@ -55,7 +55,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

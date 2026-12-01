@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Electric or ceramic hob, worldwide"
+title: "Electric or ceramic hob, abroad"
 description: "An electric or ceramic hob is treated like a gas hob (strictly no kashering); some pour boiling water over it or run it at maximum heat."
 tags: [electric-hob, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: כיריים חשמליות או קרמיות, Electric or cerami
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

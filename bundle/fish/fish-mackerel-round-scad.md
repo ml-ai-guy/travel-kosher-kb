@@ -27,7 +27,7 @@ Also known as: סמרנון, Mackerel scad (round scad), mackerel scad, round sc
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

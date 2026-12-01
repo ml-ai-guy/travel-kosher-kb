@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Plastic utensils, worldwide"
+title: "Plastic utensils, abroad"
 description: "Plastic utensils may be kashered by boiling, provided they have no cracks."
 tags: [plastic-utensils, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: כלי פלסטיק, Plastic utensils, plastic, plastique, plást
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

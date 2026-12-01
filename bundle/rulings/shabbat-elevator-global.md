@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Elevators and escalators on Shabbat, worldwide"
+title: "Elevators and escalators on Shabbat, abroad"
 description: "A regular elevator is forbidden when a Jew operates it; one may ride with a non-Jew operating it for himself (without instructing him) but not when he operates it for the Jew, except that in great need (a tall building, difficulty climbing) there is room to permit hinting to him. Escalators running continuously or on a preset schedule are permitted, not ones started by stepping on them. A Shabbat elevator may be used if it runs automatically, doors included, and entering or leaving turns on no light."
 tags: [shabbat-elevator, global, shabbat-hotel, shabbat-travel, shabbat, hotel, elevator, escalator]
 status: draft
@@ -41,7 +41,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

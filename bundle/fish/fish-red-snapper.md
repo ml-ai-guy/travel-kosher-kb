@@ -27,7 +27,7 @@ Also known as: דניס, Red snapper, Huachinango
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

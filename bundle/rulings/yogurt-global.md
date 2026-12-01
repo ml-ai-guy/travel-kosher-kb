@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Yogurt, worldwide"
+title: "Yogurt, abroad"
 description: "Yogurts are permitted depending on their ingredients; the hotel-breakfast section adds that in most countries plain yogurt with no flavours or fruit may also be eaten."
 tags: [yogurt, global, dairy]
 status: draft

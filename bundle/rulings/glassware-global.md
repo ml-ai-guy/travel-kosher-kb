@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Glassware, worldwide"
+title: "Glassware, abroad"
 description: "Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling."
 tags: [glassware, global, kitchen-kashering, kashering]
 status: draft
@@ -41,7 +41,7 @@ Also known as: כלי זכוכית, Glassware, זכוכית, פיירקס, Pyrex
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

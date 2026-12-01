@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hotel breakfast, worldwide"
+title: "Hotel breakfast, abroad"
 description: "At a hotel breakfast (milk and butter are in the milk and butter rulings): no bread or pastry without certain knowledge of its kashrut; in most countries plain yogurt without flavours or fruit; coffee from machines and plain capsules, and black, red or green tea, but no herbal or fruit tea without supervision; in most countries the simplest Kellogg's cereals; orange or yellow jams without gelatine, not red jams."
 tags: [hotel-breakfast, global, eating-out]
 status: draft

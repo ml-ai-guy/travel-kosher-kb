@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Microwave, worldwide"
+title: "Microwave, abroad"
 description: A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
 tags: [microwave, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: מיקרוגל, Microwave, micro-ondes, microondas, Mikrowelle
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

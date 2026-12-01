@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Utensils with handles, worldwide"
+title: "Utensils with handles, abroad"
 description: Utensils with handles may be kashered when the handle is firmly attached with no crevice where food collects.
 tags: [utensils-with-handles, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: כלים עם ידיות, Utensils with handles, ידיות, hand
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

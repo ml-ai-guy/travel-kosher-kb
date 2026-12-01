@@ -30,7 +30,7 @@ Also known as: אנשובי, Anchovy, boquerón, bocarte, anchoa europea o aladr
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

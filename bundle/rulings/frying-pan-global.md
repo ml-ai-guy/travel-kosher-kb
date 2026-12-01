@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Frying pan, worldwide"
+title: "Frying pan, abroad"
 description: "A frying pan needs libun (boiling suffices in pressing need); the custom is not to kasher one; libun is usually impractical, so bring one from home or use new or disposable pans."
 tags: [frying-pan, global, kitchen-kashering, kashering]
 status: draft
@@ -34,7 +34,7 @@ Also known as: מחבת, Frying pan, poêle, sartén, Pfanne, skewer, שיפוד
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

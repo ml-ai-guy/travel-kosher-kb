@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Pasta, worldwide"
+title: "Pasta, abroad"
 description: "Fresh and dry pasta, but not filled pasta. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [pasta, global, basic-products, kosher-without-supervision]
 status: draft

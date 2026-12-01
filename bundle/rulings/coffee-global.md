@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Coffee, worldwide"
+title: "Coffee, abroad"
 description: "Most kinds of coffee may be drunk (cappuccino, americano, instant, Turkish and the like); the guide's diagram permits cappuccino, espresso, macchiato and americano; iced coffee and whipped coffees are not included."
 tags: [coffee, global, eating-out, cafe]
 status: draft

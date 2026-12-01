@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Leaving the hotel on Shabbat, worldwide"
+title: "Leaving the hotel on Shabbat, abroad"
 description: "Checking out of a hotel without desecrating Shabbat is almost impossible, so arrange with the hotel in advance not to need it; if one must leave the room itself during Shabbat, put the muktzeh items before Shabbat into one suitcase together with items that may be carried, and then one may take the suitcase out and put it in its designated place."
 tags: [shabbat-hotel-checkout, global, shabbat-hotel, shabbat-travel, shabbat, hotel, checkout, muktzeh]
 status: draft
@@ -29,7 +29,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

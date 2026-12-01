@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Metal cutlery, worldwide"
+title: "Metal cutlery, abroad"
 description: "Metal cutlery is kashered by boiling (hagalah); the chapter's rule for eating cutlery and bowls, used hot but not on the fire, is hagalah in a second vessel, and the water must be boiling."
 tags: [cutlery, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: סכו"ם ממתכת, Metal cutlery, סכו"ם, flatware, couvert
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

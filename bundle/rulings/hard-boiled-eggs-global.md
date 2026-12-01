@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hard-boiled eggs, worldwide"
+title: "Hard-boiled eggs, abroad"
 description: "Hard-boiled eggs at a hotel: there seems to be room for leniency on bishul nochri, since an egg is no longer fit for a king's table (the strict may ask to light the fire), steam-cooked eggs have a further leniency, but the pot must be used for boiling eggs only."
 tags: [hard-boiled-eggs, global, hotel-breakfast, eating-out, bishul-nochri]
 status: draft
@@ -27,6 +27,6 @@ Also known as: ביצים קשות, beitzim kashot, hard-boiled eggs, boiled egg
 
 ## Broader ruling
 
-- [Hotel breakfast, worldwide](hotel-breakfast-global.md)
+- [Hotel breakfast, abroad](hotel-breakfast-global.md)
 
 [^guide-2024]: כשרות בחו״ל, עמ׳ 27.

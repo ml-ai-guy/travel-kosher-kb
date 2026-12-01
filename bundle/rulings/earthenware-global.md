@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Earthenware, china and porcelain, worldwide"
+title: "Earthenware, china and porcelain, abroad"
 description: "Earthenware, china and porcelain used hot cannot be kashered by boiling, glazed ware included; in practice earthenware cannot be kashered."
 tags: [earthenware, global, kitchen-kashering, kashering]
 status: draft
@@ -37,7 +37,7 @@ Also known as: כלי חרס, Earthenware, china and porcelain, חרסינה ו�
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

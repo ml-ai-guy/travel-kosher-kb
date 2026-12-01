@@ -29,7 +29,7 @@ Also known as: בלאק קוד, Black cod, Bacalao Negro
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

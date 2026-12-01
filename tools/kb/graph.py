@@ -107,7 +107,7 @@ def broader_rulings(stem, category, territory, split_map, cat_graph, terr_graph)
 # Hidden files (".DS_Store" and the like) are not part of the bundle and are not checked.
 FILENAME = re.compile(r"[a-z0-9-]+\.md")
 
-# A FishSpecies entry's broader ruling is the ruling for fish worldwide.
+# A FishSpecies entry's broader ruling is the ruling for fish abroad.
 FISH = ("fish", "global")
 
 

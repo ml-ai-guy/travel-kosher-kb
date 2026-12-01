@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Carrying on Shabbat, worldwide"
+title: "Carrying on Shabbat, abroad"
 description: "Most places abroad have no eruv (ask the local community). Without one, do not carry from a private domain into a public one or karmelit, or four cubits outside: empty pockets, no gum or sweets in the mouth; open areas count unless enclosed (including by a steep slope). Only clothing may be worn out (watches and sunglasses disputed, lenient today); a key only as a key-belt buckle. Do not carry children; a walking child may be carried or pushed in an empty pram in great need; never a baby who cannot walk. Even with an eruv, no tickets for after Shabbat; passports and ID may be carried within an eruv."
 tags: [shabbat-carrying, global, shabbat-outings, shabbat-travel, shabbat, eruv, carrying, children, passport]
 status: draft
@@ -65,7 +65,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Outings on Shabbat, worldwide](shabbat-outings-global.md)
+- [Outings on Shabbat, abroad](shabbat-outings-global.md)
 
 ## Background
 

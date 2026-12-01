@@ -27,7 +27,7 @@ Also known as: דג משה רבנו (הליבוט), Dab and halibut, Dab, Halibu
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

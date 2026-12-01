@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hotel room coffee kit, worldwide"
+title: "Hotel room coffee kit, abroad"
 description: "The kettle in a hotel room's coffee kit, which is for water only, and the plain tea and coffee may be used; the china cups and teaspoons may be used when needed, since ordinary utensils are presumed not used within the day and probably held only coffee and tea."
 tags: [hotel-coffee-kit, global, eating-out, coffee, tea]
 status: draft

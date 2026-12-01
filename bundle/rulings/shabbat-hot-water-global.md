@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hot water in a hotel on Shabbat, worldwide"
+title: "Hot water in a hotel on Shabbat, abroad"
 description: "Hotel water-heating runs throughout Shabbat, so it is proper to avoid using the hot water; as long as it is not known how that hotel's particular system works, the hot water should not be used."
 tags: [shabbat-hot-water, global, shabbat-hotel, shabbat-travel, shabbat, hotel, hot-water, shower]
 status: draft
@@ -27,7 +27,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

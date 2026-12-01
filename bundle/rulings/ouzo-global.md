@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Ouzo and sirtaki, worldwide"
+title: "Ouzo and sirtaki, abroad"
 description: Ouzo and sirtaki are on the guide's list of drinks that need kosher supervision.
 tags: [ouzo, global, alcohol, needs-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: אוזו וסירטקי, Ouzo and sirtaki, אוזו, סירטקי
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

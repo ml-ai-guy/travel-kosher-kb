@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Iced coffee, worldwide"
+title: "Iced coffee, abroad"
 description: "Iced coffee of all kinds (frappuccino) and whipped coffees are forbidden without supervision: stabilisers of possibly problematic kashrut are added to the base extract."
 tags: [iced-coffee, global, coffee, eating-out]
 status: draft
@@ -33,7 +33,7 @@ Also known as: אייס קפה, ays kafe, iced coffee, café glacé, café helad
 
 ## Broader ruling
 
-- [Coffee, worldwide](coffee-global.md)
+- [Coffee, abroad](coffee-global.md)
 
 ## Background
 

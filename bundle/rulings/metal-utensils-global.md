@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Metal utensils, worldwide"
+title: "Metal utensils, abroad"
 description: Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
 tags: [metal-utensils, global, kitchen-kashering, kashering]
 status: draft
@@ -28,7 +28,7 @@ Also known as: כלי מתכת, Metal utensils, סירים, pots, métal, metal,
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

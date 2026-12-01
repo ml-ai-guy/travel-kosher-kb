@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Public transport on Shabbat, worldwide"
+title: "Public transport on Shabbat, abroad"
 description: "Public transport on Shabbat, even run by non-Jews for non-Jews, involves several prohibitions: be strict about trains leaving the city (techum), especially beyond 12 mil, except in special pressing need on a sage's ruling; even within the techum the authorities forbid it; only in great need (rare on an ordinary trip), where no local Jewish community forbids it and with no other prohibition (such as carrying the ticket), may one rely once on the permitting views; the same for buses and taxis."
 tags: [shabbat-public-transport, global, shabbat-journeys, shabbat-travel, shabbat, public-transport, train, bus, taxi]
 status: draft
@@ -41,7 +41,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Travel on Friday and Shabbat, worldwide](shabbat-journeys-global.md)
+- [Travel on Friday and Shabbat, abroad](shabbat-journeys-global.md)
 
 ## Background
 

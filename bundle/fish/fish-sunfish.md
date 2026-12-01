@@ -27,7 +27,7 @@ Also known as: דג שמש, Sunfish, Mola Mola
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

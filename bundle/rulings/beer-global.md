@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Beer, worldwide"
+title: "Beer, abroad"
 description: "Beer made in a country with a developed brewing tradition, without added flavourings or other ingredients, is permitted, subject to chadash (on which most authorities are strict abroad too, though some arguments allow leniency, especially for beer); beer has no bishul nochri problem, but some countries make cheap beer with artificial ingredients such as isinglass or foam stabilisers."
 tags: [beer, global, alcohol, chadash]
 status: draft
@@ -35,7 +35,7 @@ Also known as: בירה, bira, beer, bière, cerveza, Bier, lager, ale, pilsner,
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Electric kettle, worldwide"
+title: "Electric kettle, abroad"
 description: "An electric kettle strictly needs no kashering, being used only for water; some kasher it by boiling water in it."
 tags: [electric-kettle, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: קומקום חשמלי, Electric kettle, קומקום, kettle, b
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

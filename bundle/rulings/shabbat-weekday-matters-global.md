@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Shops, markets and timetables on Shabbat, worldwide"
+title: "Shops, markets and timetables on Shabbat, abroad"
 description: "One may not go on Shabbat where it is evident one goes to prepare something forbidden on Shabbat for after it: no entering shops to look for goods or prices, no going to stations to study timetables (seeing them in passing, or sheltering in a bus station from cold or heat, is permitted). Avoid strolling in markets and trading places; one may walk the street noting where a shop or station is (without waiting there for Shabbat to end) and look in shop windows even when considering buying after Shabbat."
 tags: [shabbat-weekday-matters, global, shabbat-outings, shabbat-travel, shabbat, shopping, markets, timetables]
 status: draft
@@ -45,7 +45,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Outings on Shabbat, worldwide](shabbat-outings-global.md)
+- [Outings on Shabbat, abroad](shabbat-outings-global.md)
 
 ## Background
 

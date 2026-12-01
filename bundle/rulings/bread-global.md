@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Bread, worldwide"
+title: "Bread, abroad"
 description: "Bread baked by a non-Jew at home is forbidden while commercially baked bread (pat palter, including bread a host bakes specially for a guest) may be permitted, for the Rema even when Jewish bread is available and for most authorities only when it is not (or when a special kind such as gluten-free is needed), with no pat palter the Shulchan Aruch requires searching within a kilometre and the Rema permits home bread, best with a Jew lighting the oven, which must be kosher, and every permission holds only after checking with an expert or local rabbi that the ingredients are kosher and whether the bread is dairy, emulsifiers or humectants E470a–E495 or ethylic alcohol on the label indicating it is forbidden unless supervised."
 tags: [bread, global, pat-akum, pat-palter]
 status: draft

@@ -27,7 +27,7 @@ Also known as: רד דראם, Red drum, Corbina, Corvina
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

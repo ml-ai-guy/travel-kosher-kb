@@ -29,7 +29,7 @@ Also known as: צנינית, Green, blue and golden mackerel, green mackerel, bl
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

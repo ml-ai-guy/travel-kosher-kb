@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Baking tray, worldwide"
+title: "Baking tray, abroad"
 description: "A baking tray cannot be kashered, but may be used after covering it on all sides with aluminium foil."
 tags: [baking-tray, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: תבנית אפייה, Baking tray, baking pan, plaque de cuisson
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

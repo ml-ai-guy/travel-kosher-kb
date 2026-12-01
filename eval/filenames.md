@@ -224,10 +224,10 @@ Total files: 604
 
 ## rulings
 
-- `alcohol-global.md` — Alcoholic drinks, worldwide
-- `aperitif-global.md` — Aperitifs, worldwide
-- `arak-global.md` — Arak, worldwide
-- `baking-tray-global.md` — Baking tray, worldwide
+- `alcohol-global.md` — Alcoholic drinks, abroad
+- `aperitif-global.md` — Aperitifs, abroad
+- `arak-global.md` — Arak, abroad
+- `baking-tray-global.md` — Baking tray, abroad
 - `beer-africa.md` — Beer in Africa
 - `beer-arab-countries.md` — Beer in Arab countries
 - `beer-australia.md` — Beer in Australia
@@ -236,7 +236,7 @@ Total files: 604
 - `beer-europe.md` — Beer in Europe
 - `beer-far-east.md` — Beer in the Far East
 - `beer-finland.md` — Beer in Finland
-- `beer-global.md` — Beer, worldwide
+- `beer-global.md` — Beer, abroad
 - `beer-india.md` — Beer in India
 - `beer-japan.md` — Beer in Japan
 - `beer-latin-america.md` — Beer in Latin America
@@ -247,9 +247,9 @@ Total files: 604
 - `beer-sweden.md` — Beer in Sweden
 - `beer-turkey.md` — Beer in Turkey
 - `beer-united-states.md` — Beer in the United States
-- `bishul-nochri-global.md` — Bishul nochri, worldwide
-- `bourbon-global.md` — Bourbon, worldwide
-- `brandy-global.md` — Brandy and cognac, worldwide
+- `bishul-nochri-global.md` — Bishul nochri, abroad
+- `bourbon-global.md` — Bourbon, abroad
+- `brandy-global.md` — Brandy and cognac, abroad
 - `bread-austria.md` — Bread in Austria
 - `bread-central-and-south-america.md` — Bread in Central and South America
 - `bread-croatia.md` — Bread in Croatia
@@ -258,7 +258,7 @@ Total files: 604
 - `bread-france.md` — Bread in France
 - `bread-georgia.md` — Bread in Georgia
 - `bread-germany.md` — Bread in Germany
-- `bread-global.md` — Bread, worldwide
+- `bread-global.md` — Bread, abroad
 - `bread-greece.md` — Bread in Greece
 - `bread-india.md` — Bread in India
 - `bread-italy.md` — Bread in Italy
@@ -272,47 +272,47 @@ Total files: 604
 - `bread-switzerland.md` — Bread in Switzerland
 - `bread-turkey.md` — Bread in Turkey
 - `bread-united-kingdom.md` — Bread in the United Kingdom
-- `breakfast-cereal-global.md` — Breakfast cereal, worldwide
+- `breakfast-cereal-global.md` — Breakfast cereal, abroad
 - `butter-australia.md` — Butter in Australia
 - `butter-canada.md` — Butter in Canada
 - `butter-europe.md` — Butter in Europe
-- `butter-global.md` — Butter, worldwide
+- `butter-global.md` — Butter, abroad
 - `butter-new-zealand.md` — Butter in New Zealand
 - `butter-russia.md` — Butter in Russia
 - `butter-south-america.md` — Butter in South America
 - `butter-united-states.md` — Butter in the United States
-- `canned-mushrooms-global.md` — Canned mushrooms, worldwide
+- `canned-mushrooms-global.md` — Canned mushrooms, abroad
 - `chai-india.md` — Indian chai in India
-- `cheese-global.md` — Cheese, worldwide
-- `chocolate-spread-global.md` — Chocolate spread, worldwide
-- `coffee-global.md` — Coffee, worldwide
-- `cutlery-global.md` — Metal cutlery, worldwide
-- `dishwasher-global.md` — Dishwasher, worldwide
-- `earthenware-global.md` — Earthenware, china and porcelain, worldwide
-- `electric-hob-global.md` — Electric or ceramic hob, worldwide
-- `electric-kettle-global.md` — Electric kettle, worldwide
-- `fish-global.md` — Fish, worldwide
-- `flavoured-beer-global.md` — Flavoured beer, worldwide
-- `flights-global.md` — Flights and airports, worldwide
-- `frozen-vegetables-global.md` — Frozen vegetables, worldwide
-- `fruit-juice-global.md` — Fruit juice, worldwide
-- `fruit-tea-global.md` — Fruit and herbal tea, worldwide
-- `frying-pan-global.md` — Frying pan, worldwide
-- `gas-hob-global.md` — Gas hob, worldwide
-- `gin-global.md` — Gin, worldwide
-- `glassware-global.md` — Glassware, worldwide
-- `hard-boiled-eggs-global.md` — Hard-boiled eggs, worldwide
-- `hard-cheese-global.md` — Hard cheese, worldwide
-- `hotel-breakfast-global.md` — Hotel breakfast, worldwide
-- `hotel-coffee-kit-global.md` — Hotel room coffee kit, worldwide
-- `iced-coffee-global.md` — Iced coffee, worldwide
-- `iced-tea-global.md` — Iced tea, worldwide
+- `cheese-global.md` — Cheese, abroad
+- `chocolate-spread-global.md` — Chocolate spread, abroad
+- `coffee-global.md` — Coffee, abroad
+- `cutlery-global.md` — Metal cutlery, abroad
+- `dishwasher-global.md` — Dishwasher, abroad
+- `earthenware-global.md` — Earthenware, china and porcelain, abroad
+- `electric-hob-global.md` — Electric or ceramic hob, abroad
+- `electric-kettle-global.md` — Electric kettle, abroad
+- `fish-global.md` — Fish, abroad
+- `flavoured-beer-global.md` — Flavoured beer, abroad
+- `flights-global.md` — Flights and airports, abroad
+- `frozen-vegetables-global.md` — Frozen vegetables, abroad
+- `fruit-juice-global.md` — Fruit juice, abroad
+- `fruit-tea-global.md` — Fruit and herbal tea, abroad
+- `frying-pan-global.md` — Frying pan, abroad
+- `gas-hob-global.md` — Gas hob, abroad
+- `gin-global.md` — Gin, abroad
+- `glassware-global.md` — Glassware, abroad
+- `hard-boiled-eggs-global.md` — Hard-boiled eggs, abroad
+- `hard-cheese-global.md` — Hard cheese, abroad
+- `hotel-breakfast-global.md` — Hotel breakfast, abroad
+- `hotel-coffee-kit-global.md` — Hotel room coffee kit, abroad
+- `iced-coffee-global.md` — Iced coffee, abroad
+- `iced-tea-global.md` — Iced tea, abroad
 - `index.md` — Rulings
-- `jam-global.md` — Jam, worldwide
-- `kitchen-kashering-global.md` — Kashering a holiday kitchen, worldwide
-- `liqueur-global.md` — Liqueur, worldwide
-- `metal-utensils-global.md` — Metal utensils, worldwide
-- `microwave-global.md` — Microwave, worldwide
+- `jam-global.md` — Jam, abroad
+- `kitchen-kashering-global.md` — Kashering a holiday kitchen, abroad
+- `liqueur-global.md` — Liqueur, abroad
+- `metal-utensils-global.md` — Metal utensils, abroad
+- `microwave-global.md` — Microwave, abroad
 - `milk-africa.md` — Milk in Africa
 - `milk-arab-countries.md` — Milk in the Arab countries
 - `milk-australia.md` — Milk in Australia
@@ -333,46 +333,46 @@ Total files: 604
 - `milk-south-africa.md` — Milk in South Africa
 - `milk-south-america.md` — Milk in South America
 - `milk-united-states.md` — Milk in the United States
-- `ouzo-global.md` — Ouzo and sirtaki, worldwide
-- `oven-global.md` — Oven, worldwide
-- `pasta-global.md` — Pasta, worldwide
-- `plastic-utensils-global.md` — Plastic utensils, worldwide
-- `restaurant-global.md` — Vegetarian restaurant, worldwide
-- `rum-global.md` — Rum, worldwide
-- `shabbat-candles-kiddush-global.md` — Shabbat candles and kiddush in a hotel, worldwide
-- `shabbat-carrying-global.md` — Carrying on Shabbat, worldwide
-- `shabbat-cruise-global.md` — Ships and cruises on Shabbat, worldwide
-- `shabbat-elevator-global.md` — Elevators and escalators on Shabbat, worldwide
-- `shabbat-flight-global.md` — Flying on Shabbat, worldwide
-- `shabbat-friday-travel-global.md` — Travel on Friday before Shabbat, worldwide
-- `shabbat-hot-water-global.md` — Hot water in a hotel on Shabbat, worldwide
-- `shabbat-hotel-checkout-global.md` — Leaving the hotel on Shabbat, worldwide
-- `shabbat-hotel-dining-global.md` — Hotel dining rooms and restaurants on Shabbat, worldwide
-- `shabbat-hotel-eruv-global.md` — Carrying inside a hotel on Shabbat (eruv chatzerot), worldwide
-- `shabbat-hotel-room-global.md` — Entering the hotel room on Shabbat, worldwide
-- `shabbat-journeys-global.md` — Travel on Friday and Shabbat, worldwide
-- `shabbat-museums-global.md` — Museums and exhibitions on Shabbat, worldwide
-- `shabbat-outings-global.md` — Outings on Shabbat, worldwide
-- `shabbat-public-transport-global.md` — Public transport on Shabbat, worldwide
-- `shabbat-sensors-global.md` — Sensors and automatic doors on Shabbat, worldwide
-- `shabbat-swimming-global.md` — Swimming and water on Shabbat, worldwide
-- `shabbat-tourist-sites-global.md` — Tourist sites on Shabbat, worldwide
-- `shabbat-travel-global.md` — Shabbat while travelling, worldwide
-- `shabbat-weekday-matters-global.md` — Shops, markets and timetables on Shabbat, worldwide
-- `sink-global.md` — Sink, worldwide
-- `smoked-salmon-global.md` — Smoked salmon, worldwide
-- `soft-cheese-global.md` — Soft cheese, worldwide
-- `soy-milk-global.md` — Soy milk, worldwide
-- `tahini-global.md` — Raw tahini, worldwide
-- `tea-global.md` — Tea, worldwide
-- `tequila-global.md` — Tequila, worldwide
-- `toaster-global.md` — Toaster, worldwide
+- `ouzo-global.md` — Ouzo and sirtaki, abroad
+- `oven-global.md` — Oven, abroad
+- `pasta-global.md` — Pasta, abroad
+- `plastic-utensils-global.md` — Plastic utensils, abroad
+- `restaurant-global.md` — Vegetarian restaurant, abroad
+- `rum-global.md` — Rum, abroad
+- `shabbat-candles-kiddush-global.md` — Shabbat candles and kiddush in a hotel, abroad
+- `shabbat-carrying-global.md` — Carrying on Shabbat, abroad
+- `shabbat-cruise-global.md` — Ships and cruises on Shabbat, abroad
+- `shabbat-elevator-global.md` — Elevators and escalators on Shabbat, abroad
+- `shabbat-flight-global.md` — Flying on Shabbat, abroad
+- `shabbat-friday-travel-global.md` — Travel on Friday before Shabbat, abroad
+- `shabbat-hot-water-global.md` — Hot water in a hotel on Shabbat, abroad
+- `shabbat-hotel-checkout-global.md` — Leaving the hotel on Shabbat, abroad
+- `shabbat-hotel-dining-global.md` — Hotel dining rooms and restaurants on Shabbat, abroad
+- `shabbat-hotel-eruv-global.md` — Carrying inside a hotel on Shabbat (eruv chatzerot), abroad
+- `shabbat-hotel-room-global.md` — Entering the hotel room on Shabbat, abroad
+- `shabbat-journeys-global.md` — Travel on Friday and Shabbat, abroad
+- `shabbat-museums-global.md` — Museums and exhibitions on Shabbat, abroad
+- `shabbat-outings-global.md` — Outings on Shabbat, abroad
+- `shabbat-public-transport-global.md` — Public transport on Shabbat, abroad
+- `shabbat-sensors-global.md` — Sensors and automatic doors on Shabbat, abroad
+- `shabbat-swimming-global.md` — Swimming and water on Shabbat, abroad
+- `shabbat-tourist-sites-global.md` — Tourist sites on Shabbat, abroad
+- `shabbat-travel-global.md` — Shabbat while travelling, abroad
+- `shabbat-weekday-matters-global.md` — Shops, markets and timetables on Shabbat, abroad
+- `sink-global.md` — Sink, abroad
+- `smoked-salmon-global.md` — Smoked salmon, abroad
+- `soft-cheese-global.md` — Soft cheese, abroad
+- `soy-milk-global.md` — Soy milk, abroad
+- `tahini-global.md` — Raw tahini, abroad
+- `tea-global.md` — Tea, abroad
+- `tequila-global.md` — Tequila, abroad
+- `toaster-global.md` — Toaster, abroad
 - `tortilla-latin-america.md` — Tortilla in Latin America
-- `utensils-with-handles-global.md` — Utensils with handles, worldwide
-- `vodka-global.md` — Vodka, worldwide
-- `whisky-global.md` — Whisky, worldwide
-- `wine-global.md` — Wine, worldwide
-- `yogurt-global.md` — Yogurt, worldwide
+- `utensils-with-handles-global.md` — Utensils with handles, abroad
+- `vodka-global.md` — Vodka, abroad
+- `whisky-global.md` — Whisky, abroad
+- `wine-global.md` — Wine, abroad
+- `yogurt-global.md` — Yogurt, abroad
 
 ## symbols
 

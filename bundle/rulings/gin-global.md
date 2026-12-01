@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Gin, worldwide"
+title: "Gin, abroad"
 description: Gin is on the guide's list of drinks kosher without supervision.
 tags: [gin, global, alcohol, kosher-without-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: ג'ין, Gin, genièvre, ginebra
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

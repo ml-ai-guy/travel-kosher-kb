@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Fruit and herbal tea, worldwide"
+title: "Fruit and herbal tea, abroad"
 description: "Flavoured tea and fruit tea may not be drunk without kosher supervision: many 'teas' are made of mint, fruit and herbs, flavour extracts are added (Earl Grey has bergamot oil), and the author saw brandy sprayed on leaves before bagging."
 tags: [fruit-tea, global, tea, eating-out]
 status: draft
@@ -35,7 +35,7 @@ Also known as: תה פירות, te perot, fruit tea, thé aux fruits, té de fru
 
 ## Broader ruling
 
-- [Tea, worldwide](tea-global.md)
+- [Tea, abroad](tea-global.md)
 
 ## Background
 

@@ -27,7 +27,7 @@ Also known as: טונה, Tuna, Atún
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

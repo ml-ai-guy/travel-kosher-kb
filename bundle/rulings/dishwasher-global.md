@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Dishwasher, worldwide"
+title: "Dishwasher, abroad"
 description: "A dishwasher is kashered by running its fullest, hottest programme with plenty of detergent, filters cleaned first."
 tags: [dishwasher, global, kitchen-kashering, kashering]
 status: draft
@@ -30,7 +30,7 @@ Also known as: מדיח כלים, Dishwasher, lave-vaisselle, lavavajillas, Gesc
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

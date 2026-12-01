@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Fruit juice, worldwide"
+title: "Fruit juice, abroad"
 description: "Fresh juices only, after checking there is no added grape juice. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [fruit-juice, global, basic-products, kosher-without-supervision]
 status: draft

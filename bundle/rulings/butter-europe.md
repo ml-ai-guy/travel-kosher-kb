@@ -10,7 +10,7 @@ sources:
 category: butter
 territory: europe
 ---
-English summary (not the ruling): In European countries there is a product called 'butter spread': only 80% of it is pure butter and the rest is oil (sunflower or canola). It is not butter and needs a hechsher; only pure butter is permitted. For pure butter see the broader butter ruling. The guide's hotel-breakfast section (p27) says that in most countries (it names Europe, the United States, Canada, South America, Australia, New Zealand and Russia) liquid milk and plain butter may be eaten at breakfast 'on the basis of the permissions mentioned': for butter, the worldwide butter ruling (no additive other than salt; butter from cheese whey is a problem); the milk permissions it also rests on are the lenient chalav-stam view that some authorities reject. It adds no permission of its own.
+English summary (not the ruling): In European countries there is a product called 'butter spread': only 80% of it is pure butter and the rest is oil (sunflower or canola). It is not butter and needs a hechsher; only pure butter is permitted. For pure butter see the broader butter ruling. The guide's hotel-breakfast section (p27) says that in most countries (it names Europe, the United States, Canada, South America, Australia, New Zealand and Russia) liquid milk and plain butter may be eaten at breakfast 'on the basis of the permissions mentioned': for butter, the general butter ruling for travel abroad (no additive other than salt; butter from cheese whey is a problem); the milk permissions it also rests on are the lenient chalav-stam view that some authorities reject. It adds no permission of its own.
 
 Also known as: ממרח חמאה, butter spread, spreadable butter, beurre tartinable, mantequilla untable, Streichbutter, Streichfett, חמאה, butter, beurre, mantequilla, Butter, Europe, אירופה, ארוחת בוקר במלון, hotel breakfast
 
@@ -27,7 +27,7 @@ Also known as: ממרח חמאה, butter spread, spreadable butter, beurre tarti
 
 ## Broader ruling
 
-- [Butter, worldwide](butter-global.md)
+- [Butter, abroad](butter-global.md)
 
 ## Background
 

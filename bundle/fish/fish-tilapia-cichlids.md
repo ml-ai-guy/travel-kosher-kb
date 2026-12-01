@@ -27,7 +27,7 @@ Also known as: אמנון, Tilapia and cichlids, Tilapia/ Cichlids, Tilapia
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

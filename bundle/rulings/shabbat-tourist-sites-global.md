@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Tourist sites on Shabbat, worldwide"
+title: "Tourist sites on Shabbat, abroad"
 description: "Before going anywhere on Shabbat, check whether entry involves forbidden electric devices or payment. Tourist sites such as zoos are permitted, but avoid places that may cause grief (remains of camps and ghettos, graves, cemeteries) and, by custom, graves of the righteous. One may tour a moored ship and look through binoculars. Entry wristbands may be worn and, where there is an eruv, entrance tickets carried and shown, if bought before Shabbat."
 tags: [shabbat-tourist-sites, global, shabbat-outings, shabbat-travel, shabbat, tourist-sites, zoo, tickets]
 status: draft
@@ -45,7 +45,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Outings on Shabbat, worldwide](shabbat-outings-global.md)
+- [Outings on Shabbat, abroad](shabbat-outings-global.md)
 
 ## Background
 

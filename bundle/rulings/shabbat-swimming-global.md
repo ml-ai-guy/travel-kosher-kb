@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Swimming and water on Shabbat, worldwide"
+title: "Swimming and water on Shabbat, abroad"
 description: "Do not walk where one must wade through water (except for a mitzvah). Bathing in a river or in a pool in a public domain or a karmelit, or in a pool without a rim even in a private domain, is forbidden; in a pool with a rim in a private domain, with unheated water, swimming is permitted in principle in a synthetic (or clean fabric) swimsuit, but Ashkenazim should refrain (except in great heat and distress) and Sephardim too should be strict; children may be lenient in a low home pool without immersing the whole body."
 tags: [shabbat-swimming, global, shabbat-outings, shabbat-travel, shabbat, swimming, pool, water]
 status: draft
@@ -43,7 +43,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Outings on Shabbat, worldwide](shabbat-outings-global.md)
+- [Outings on Shabbat, abroad](shabbat-outings-global.md)
 
 ## Background
 

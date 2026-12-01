@@ -29,7 +29,7 @@ Also known as: קרפיון, Sea carp, carp, Sea crap, Crapa
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

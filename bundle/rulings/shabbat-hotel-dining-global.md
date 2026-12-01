@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hotel dining rooms and restaurants on Shabbat, worldwide"
+title: "Hotel dining rooms and restaurants on Shabbat, abroad"
 description: "When payment is made before or after Shabbat, one may in principle eat in the dining room or restaurant on Shabbat, even if a non-Jew records it to bill the guests; but one may not benefit from labour done specially for the Jew, such as an individual dish (or an added quantity needing extra labour) involving Shabbat desecration, even without asking for it."
 tags: [shabbat-hotel-dining, global, shabbat-hotel, shabbat-travel, shabbat, hotel, dining, restaurant]
 status: draft
@@ -29,7 +29,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

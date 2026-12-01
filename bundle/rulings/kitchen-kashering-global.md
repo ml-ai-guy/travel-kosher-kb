@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Kashering a holiday kitchen, worldwide"
+title: "Kashering a holiday kitchen, abroad"
 description: "How utensils are kashered, by how they are used ('as it absorbs, so it expels'): cold use needs only washing (but food kept over 24 hours or a knife used for sharp food needs kashering); hot use off the fire needs hagalah in a second vessel of boiling water; utensils reached by pouring need pouring; direct fire without liquid needs libun, impractical, so bring new or disposable utensils; the utensil must be clean; how to do hagalah in a holiday flat."
 tags: [kitchen-kashering, global, kashering]
 status: draft

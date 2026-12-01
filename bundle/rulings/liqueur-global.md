@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Liqueur, worldwide"
+title: "Liqueur, abroad"
 description: "Liqueur is on the guide's list of drinks that need kosher supervision and may be dairy (Irish cream, egg liqueur): liqueurs from high-sugar fruits usually have no kashrut problem, but to avoid a prohibition the liqueur's kashrut must be verified with certainty."
 tags: [liqueur, global, alcohol, needs-supervision]
 status: draft
@@ -30,7 +30,7 @@ Also known as: ליקר, Liqueur, ליקרים, ליקר ביצים, איירי�
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

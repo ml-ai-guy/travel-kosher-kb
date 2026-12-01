@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Chocolate spread, worldwide"
+title: "Chocolate spread, abroad"
 description: "Nutella spread, listed with no condition. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [chocolate-spread, global, basic-products, kosher-without-supervision]
 status: draft

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Aperitifs, worldwide"
+title: "Aperitifs, abroad"
 description: Aperitifs are on the guide's list of drinks that need kosher supervision.
 tags: [aperitif, global, alcohol, needs-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: אפריטיפים, Aperitifs, אפריטיף, aperitif, apériti
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

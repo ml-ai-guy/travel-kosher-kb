@@ -33,7 +33,7 @@ Also known as: דג מעופף דאון, Flying gurnard, flying fish, דגים �
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

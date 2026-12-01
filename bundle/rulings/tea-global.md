@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Tea, worldwide"
+title: "Tea, abroad"
 description: "Tea made only from tea leaves should be kosher: pure tea has no kashrut problem (the big companies such as Lipton, Twinings and Tazo have kosher products on the kashrut lists, and loose herbs may be bought in markets); the diagram permits black, red, green, yellow, white, Uzbek and Russian tea."
 tags: [tea, global, eating-out]
 status: draft

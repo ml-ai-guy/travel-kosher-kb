@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Travel on Friday and Shabbat, worldwide"
+title: "Travel on Friday and Shabbat, abroad"
 description: "Travel runs against the nature of Shabbat: from 'let no man go out of his place on the seventh day' the sages forbade going beyond the Shabbat boundary (techum Shabbat) of 2,000 cubits (a little under a kilometre), and since travel often involves other forbidden labours and harms the character of Shabbat, many restrictions were placed on it."
 tags: [shabbat-journeys, global, shabbat-travel, shabbat, techum, travel]
 status: draft
@@ -29,7 +29,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

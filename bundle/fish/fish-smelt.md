@@ -29,7 +29,7 @@ Also known as: סמלט, Smelt, Eperlanos, Capallenas
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

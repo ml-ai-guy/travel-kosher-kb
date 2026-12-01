@@ -27,7 +27,7 @@ Also known as: אכנס, Milkfish, Chanos chanos
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

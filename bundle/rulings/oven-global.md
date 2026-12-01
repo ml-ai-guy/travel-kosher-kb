@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Oven, worldwide"
+title: "Oven, abroad"
 description: "An oven is kashered at maximum heat for half an hour once clean; a pyrolytic oven runs its pyrolytic programme."
 tags: [oven, global, kitchen-kashering, kashering]
 status: draft
@@ -32,7 +32,7 @@ Also known as: תנור אפייה, Oven, תנור פירוליטי, pyrolytic o
 
 ## Broader ruling
 
-- [Kashering a holiday kitchen, worldwide](kitchen-kashering-global.md)
+- [Kashering a holiday kitchen, abroad](kitchen-kashering-global.md)
 
 ## Background
 

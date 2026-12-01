@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Wine, worldwide"
+title: "Wine, abroad"
 description: "Any drink made from the vine or containing alcohol from the vine or grape juice is rabbinically forbidden as stam yeinam (which is not forbidden for benefit), and wine mixed into another drink is annulled only at one part in six (in food, one in sixty), which is the problem with many liqueurs, aperitifs and energy drinks fortified with wine or wine alcohol."
 tags: [wine, global, alcohol, stam-yeinam]
 status: draft
@@ -31,7 +31,7 @@ Also known as: יין, yayin, wine, vin, vino, Wein, מיץ ענבים, grape ju
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

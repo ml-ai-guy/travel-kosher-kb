@@ -30,7 +30,7 @@ Also known as: לחם, Bread, פת עכו"ם, פת נוכרי, פת פלטר, פ
 
 ## Broader ruling
 
-- [Bread, worldwide](bread-global.md)
+- [Bread, abroad](bread-global.md)
 
 ## Background
 

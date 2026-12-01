@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Soy milk, worldwide"
+title: "Soy milk, abroad"
 description: "Soy milk with no addition at all. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [soy-milk, global, basic-products, kosher-without-supervision]
 status: draft

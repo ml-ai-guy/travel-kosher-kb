@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Hard cheese, worldwide"
+title: "Hard cheese, abroad"
 description: "Every hard or semi-hard cheese made with any curdling agent, animal or vegetable (including processed cheese, halloumi, mozzarella and salted cheeses), is rabbinically forbidden unless made under certified kosher supervision, even when all its ingredients are known to be kosher and even for authorities who permit milk of non-Jews."
 tags: [hard-cheese, global, cheese, dairy, gevinat-akum]
 status: draft
@@ -39,7 +39,7 @@ Also known as: גבינות קשות, gvinot kashot, hard cheese, fromage à pâ
 
 ## Broader ruling
 
-- [Cheese, worldwide](cheese-global.md)
+- [Cheese, abroad](cheese-global.md)
 
 ## Background
 

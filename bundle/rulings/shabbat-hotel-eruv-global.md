@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Carrying inside a hotel on Shabbat (eruv chatzerot), worldwide"
+title: "Carrying inside a hotel on Shabbat (eruv chatzerot), abroad"
 description: "Where Jews stay in several houses or rooms, an eruv chatzerot is needed to carry in the shared space between them (even when enclosed by walls), and if there are also rooms of non-Jews, their rights in the whole hotel are rented from the owner; since hotel guests today only use their rooms and do not rent them, many are lenient and carry without an eruv chatzerot."
 tags: [shabbat-hotel-eruv, global, shabbat-hotel, shabbat-travel, shabbat, hotel, eruv, carrying]
 status: draft
@@ -33,7 +33,7 @@ Also known as: Shabbat, Shabbos, Sabbath, שבת, שבת בחו"ל, Shabbat abro
 
 ## Broader ruling
 
-- [Shabbat while travelling, worldwide](shabbat-travel-global.md)
+- [Shabbat while travelling, abroad](shabbat-travel-global.md)
 
 ## Background
 

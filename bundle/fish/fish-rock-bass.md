@@ -29,7 +29,7 @@ Also known as: חמנוני, Rock bass, Robalo
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

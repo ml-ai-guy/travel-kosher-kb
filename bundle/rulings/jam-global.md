@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Jam, worldwide"
+title: "Jam, abroad"
 description: "Jams, but not red ones, after checking they contain no grape juice. On the guide's list of basic products that can mostly be bought without supervision in most countries."
 tags: [jam, global, basic-products, kosher-without-supervision]
 status: draft

@@ -1,6 +1,6 @@
 ---
 type: Ruling
-title: "Brandy and cognac, worldwide"
+title: "Brandy and cognac, abroad"
 description: Brandy and cognac are on the guide's list of drinks that need kosher supervision.
 tags: [brandy, global, alcohol, needs-supervision]
 status: draft
@@ -26,7 +26,7 @@ Also known as: ברנדי וקוניאק, Brandy and cognac, ברנדי, קונ�
 
 ## Broader ruling
 
-- [Alcoholic drinks, worldwide](alcohol-global.md)
+- [Alcoholic drinks, abroad](alcohol-global.md)
 
 ## Background
 

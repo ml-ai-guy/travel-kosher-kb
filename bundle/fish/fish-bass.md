@@ -27,7 +27,7 @@ Also known as: לברק, Bass and sea bass, Bass, Sea Bass, Lubina
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 

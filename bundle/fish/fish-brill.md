@@ -27,7 +27,7 @@ Also known as: בריל, Brill, Remol, Rumbo, corujo
 
 ## Broader ruling
 
-- [Fish, worldwide](../rulings/fish-global.md)
+- [Fish, abroad](../rulings/fish-global.md)
 
 ## Background
 
