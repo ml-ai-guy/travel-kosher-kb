@@ -198,3 +198,17 @@ def test_milk_aliases_in_destination_languages(bundle_by_stem):
         assert word in bundle_by_stem["butter"].body
     for word in ("formaggio", "queijo"):
         assert word in bundle_by_stem["cheese"].body
+
+
+def test_flavoured_beer_sits_under_alcohol_and_points_to_beer(bundle_by_stem):
+    fb, beer = bundle_by_stem["flavoured-beer"], bundle_by_stem["beer"]
+    assert [p.stem for p in fb.links["Broader category"]] == ["alcohol"]
+    assert [p.stem for p in fb.links["See also"]] == ["beer"]
+    assert [p.stem for p in beer.links["See also"]] == ["flavoured-beer"]
+    assert "For beer with additives or flavourings see Flavoured beer." in beer.sections[""]
+    assert "Plain beer is covered under Beer." in fb.sections[""]
+
+
+def test_no_flavoured_beer_ties():
+    assert not [t for t in check_graph(ROOT / "bundle")[1] if t[0] in ("beer", "flavoured-beer")
+                and any(s.startswith("flavoured-beer") for s in t[2])]

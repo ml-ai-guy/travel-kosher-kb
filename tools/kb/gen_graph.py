@@ -44,7 +44,8 @@ class Node:
     aliases: list[str] = field(default_factory=list)
     alpha2: str = ""
     members: list[str] = field(default_factory=list)  # groups and continents: direct member stems
-    note: str = ""  # groups: an extra summary sentence from groups.tsv
+    note: str = ""  # groups and categories: an extra summary sentence from the table
+    see_also: list[str] = field(default_factory=list)  # categories: related categories, not parents
 
 
 @dataclass
@@ -192,11 +193,14 @@ def build(data) -> BuiltGraph:
 
     for r in _rows(data / "categories.tsv"):
         add(Node(r["stem"], r["en"], r["he"], "category", r["page"], _list(r["parent"], " "),
-                 _list(r["aliases"])), cats)
+                 _list(r["aliases"]), note=r.get("note", ""), see_also=_list(r.get("see_also", ""), " ")), cats)
     for n in cats.values():
         for p in n.parents:
             if p not in cats:
                 raise ValueError(f"category {n.stem}: unknown parent {p}")
+        for p in n.see_also:
+            if p not in cats:
+                raise ValueError(f"category {n.stem}: unknown see-also {p}")
             cats[p].members.append(n.stem)
 
     for s in list(terr) + list(cats):
@@ -265,7 +269,7 @@ def _describe(g: BuiltGraph, n: Node) -> tuple[str, str]:
     under = f" under {g.categories[n.parents[0]].title.lower()}" if n.parents else ""
     return (f"The product or topic category {n.title.lower()}{under}, which rulings are filed by.",
             f"{n.title} is a category{under} that rulings are filed by; the guide discusses it on page "
-            f"{n.page}.")
+            f"{n.page}." + (f" {n.note}" if n.note else ""))
 
 
 def _sources(n: Node, digest: str) -> list[dict]:
@@ -305,6 +309,9 @@ def render(g: BuiltGraph, n: Node, digest: str) -> str:
         lines += ["", f"## {heading}", ""]
         for p in sorted(n.parents, key=lambda s: nodes[s].title.casefold()):
             lines.append(f"- [{nodes[p].title}]({p}.md)")
+    if n.see_also:
+        lines += ["", "## See also", ""]
+        lines += [f"- [{g.categories[s].title}]({s}.md)" for s in n.see_also]
     return "\n".join(lines) + "\n"
 
 

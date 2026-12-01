@@ -25,7 +25,7 @@
 * [Electric kettle](electric-kettle.md) - The product or topic category electric kettle under kashering a holiday kitchen, which rulings are filed by.
 * [Electric or ceramic hob](electric-hob.md) - The product or topic category electric or ceramic hob under kashering a holiday kitchen, which rulings are filed by.
 * [Fish](fish.md) - The product or topic category fish, which rulings are filed by.
-* [Flavoured beer](flavoured-beer.md) - The product or topic category flavoured beer under beer, which rulings are filed by.
+* [Flavoured beer](flavoured-beer.md) - The product or topic category flavoured beer under alcoholic drinks, which rulings are filed by.
 * [Flights and airports](flights.md) - The product or topic category flights and airports, which rulings are filed by.
 * [Frozen vegetables](frozen-vegetables.md) - The product or topic category frozen vegetables under basic products, which rulings are filed by.
 * [Fruit and herbal tea](fruit-tea.md) - The product or topic category fruit and herbal tea under tea, which rulings are filed by.

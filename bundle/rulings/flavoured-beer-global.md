@@ -2,7 +2,7 @@
 type: Ruling
 title: "Flavoured beer, worldwide"
 description: Beer with additives or flavourings is on the guide's list of drinks that need kosher supervision.
-tags: [flavoured-beer, global, beer, alcohol, needs-supervision]
+tags: [flavoured-beer, global, alcohol, needs-supervision]
 status: draft
 generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
