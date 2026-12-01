@@ -41,7 +41,7 @@ alcohol-kosher	6	row	rum			18
 alcohol-kosher	7	row	gin			18	
 alcohol-supervision	1	row	liqueur			18	
 alcohol-supervision	2	row	vodka			18	
-alcohol-supervision	3	row	beer			18	
+alcohol-supervision	3	row	flavoured-beer			18	
 alcohol-supervision	4	row	ouzo			18	
 alcohol-supervision	5	row	arak			18	
 alcohol-supervision	6	row	brandy			18	
@@ -51,7 +51,7 @@ fish-21	2	fish			fish-sturgeon	21
 fish-21	3	fish			fish-albula	21	
 fish-21	4	fish			fish-anabas	21	
 fish-21	5	fish			fish-black-cod	21	
-fish-21	6	fish			fish-sea-crap	21	
+fish-21	6	fish			fish-sea-carp	21	
 fish-21	7	fish			fish-herring-smelt	21	
 fish-21	8	fish			fish-indian-driftfish	21	
 fish-21	9	fish			fish-ruff	21	
@@ -86,12 +86,12 @@ fish-22	21	fish			fish-flying-gurnard	22
 fish-22	22	fish			fish-anchovy	22	
 fish-22	23	fish-more			fish-anchovy	22	
 fish-23	1	fish			fish-pike	23	
-fish-23	2	fish			fish-code-fish	23	
+fish-23	2	fish			fish-cod	23	
 fish-23	3	fish			fish-merlan	23	
 fish-23	4	fish			fish-goldeye	23	
 fish-23	5	fish			fish-dab	23	
 fish-23	6	fish			fish-sailfish	23	
-fish-23	7	fish			fish-victoria-pereche	23	
+fish-23	7	fish			fish-victoria-perch	23	
 fish-23	8	fish			fish-whiting	23	
 fish-23	9	fish			fish-bass	23	
 fish-23	10	fish			fish-white-bass	23	

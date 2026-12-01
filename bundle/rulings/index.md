@@ -1,81 +1,81 @@
 # Rulings
 
-* [Aperitifs, worldwide](aperitif-global.md) - Aperitifs on the guide's list of alcoholic drinks that need kosher supervision.
-* [Arak, worldwide](arak-global.md) - Arak on the guide's list of alcoholic drinks that need kosher supervision.
-* [Baking tray, worldwide](baking-tray-global.md) - What the guide's kashering tables say about kashering this item: baking tray.
-* [Beer in Africa](beer-africa.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Africa.
-* [Beer in Arab countries](beer-arab-countries.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Arab countries.
-* [Beer in Australia](beer-australia.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Australia.
-* [Beer in Canada](beer-canada.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Canada.
-* [Beer in China](beer-china.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in China.
-* [Beer in Europe](beer-europe.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Europe.
-* [Beer in India](beer-india.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in India.
-* [Beer in Japan](beer-japan.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Japan.
-* [Beer in Latin America](beer-latin-america.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Latin America.
-* [Beer in New Zealand](beer-new-zealand.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in New Zealand.
-* [Beer in Papua New Guinea](beer-papua-new-guinea.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Papua New Guinea.
-* [Beer in Russia](beer-russia.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Russia.
-* [Beer in South Africa](beer-south-africa.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in South Africa.
-* [Beer in the Far East](beer-far-east.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in the Far East.
-* [Beer in the United States](beer-united-states.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in the United States.
-* [Beer in Turkey](beer-turkey.md) - Beer on the guide's list of alcoholic drinks that are kosher without supervision, in Turkey.
-* [Beer, worldwide](beer-global.md) - Beer on the guide's list of alcoholic drinks that need kosher supervision.
-* [Bourbon, worldwide](bourbon-global.md) - Bourbon on the guide's list of alcoholic drinks that are kosher without supervision.
-* [Brandy and cognac, worldwide](brandy-global.md) - Brandy and cognac on the guide's list of alcoholic drinks that need kosher supervision.
-* [Bread in Austria](bread-austria.md) - Which bread the guide's bread table lists as kosher in Austria.
-* [Bread in Central and South America](bread-central-and-south-america.md) - Which bread the guide's bread table lists as kosher in Central and South America.
-* [Bread in Croatia](bread-croatia.md) - Which bread the guide's bread table lists as kosher in Croatia.
-* [Bread in Czechia](bread-czechia.md) - Which bread the guide's bread table lists as kosher in Czechia.
-* [Bread in Egypt](bread-egypt.md) - Which bread the guide's bread table lists as kosher in Egypt.
-* [Bread in France](bread-france.md) - Which bread the guide's bread table lists as kosher in France.
-* [Bread in Georgia](bread-georgia.md) - Which bread the guide's bread table lists as kosher in Georgia.
-* [Bread in Germany](bread-germany.md) - Which bread the guide's bread table lists as kosher in Germany.
-* [Bread in Greece](bread-greece.md) - Which bread the guide's bread table lists as kosher in Greece.
-* [Bread in India](bread-india.md) - Which bread the guide's bread table lists as kosher in India.
-* [Bread in Italy](bread-italy.md) - Which bread the guide's bread table lists as kosher in Italy.
-* [Bread in Jordan](bread-jordan.md) - Which bread the guide's bread table lists as kosher in Jordan.
-* [Bread in Mexico](bread-mexico.md) - Which bread the guide's bread table lists as kosher in Mexico.
-* [Bread in Norway](bread-norway.md) - Which bread the guide's bread table lists as kosher in Norway.
-* [Bread in Poland](bread-poland.md) - Which bread the guide's bread table lists as kosher in Poland.
-* [Bread in Portugal](bread-portugal.md) - Which bread the guide's bread table lists as kosher in Portugal.
-* [Bread in Russia](bread-russia.md) - Which bread the guide's bread table lists as kosher in Russia.
-* [Bread in Spain](bread-spain.md) - Which bread the guide's bread table lists as kosher in Spain.
-* [Bread in Switzerland](bread-switzerland.md) - Which bread the guide's bread table lists as kosher in Switzerland.
-* [Bread in the United Kingdom](bread-united-kingdom.md) - Which bread the guide's bread table lists as kosher in the United Kingdom.
-* [Bread in Turkey](bread-turkey.md) - Which bread the guide's bread table lists as kosher in Turkey.
-* [Dishwasher, worldwide](dishwasher-global.md) - What the guide's kashering tables say about kashering this item: dishwasher.
-* [Earthenware, china and porcelain, worldwide](earthenware-global.md) - What the guide's kashering tables say about kashering this item: earthenware, china and porcelain.
-* [Electric kettle, worldwide](electric-kettle-global.md) - What the guide's kashering tables say about kashering this item: electric kettle.
-* [Electric or ceramic hob, worldwide](electric-hob-global.md) - What the guide's kashering tables say about kashering this item: electric or ceramic hob.
-* [Frying pan, worldwide](frying-pan-global.md) - What the guide's kashering tables say about kashering this item: frying pan.
-* [Gas hob, worldwide](gas-hob-global.md) - What the guide's kashering tables say about kashering this item: gas hob.
-* [Gin, worldwide](gin-global.md) - Gin on the guide's list of alcoholic drinks that are kosher without supervision.
-* [Glassware, worldwide](glassware-global.md) - What the guide's kashering tables say about kashering this item: glassware.
-* [Liqueur, worldwide](liqueur-global.md) - Liqueur on the guide's list of alcoholic drinks that need kosher supervision.
-* [Metal cutlery, worldwide](cutlery-global.md) - What the guide's kashering tables say about kashering this item: metal cutlery.
-* [Metal utensils, worldwide](metal-utensils-global.md) - What the guide's kashering tables say about kashering this item: metal utensils.
-* [Microwave, worldwide](microwave-global.md) - What the guide's kashering tables say about kashering this item: microwave.
-* [Milk in Australia](milk-australia.md) - Which milk the guide's milk table allows without supervision in Australia.
-* [Milk in Canada](milk-canada.md) - Which milk the guide's milk table allows without supervision in Canada.
-* [Milk in Central and South America](milk-central-and-south-america.md) - Which milk the guide's milk table allows without supervision in Central and South America.
-* [Milk in Eastern Europe](milk-eastern-europe.md) - Which milk the guide's milk table allows without supervision in Eastern Europe.
-* [Milk in India](milk-india.md) - Which milk the guide's milk table allows without supervision in India.
-* [Milk in Mexico](milk-mexico.md) - Which milk the guide's milk table allows without supervision in Mexico.
-* [Milk in New Zealand](milk-new-zealand.md) - Which milk the guide's milk table allows without supervision in New Zealand.
-* [Milk in Papua New Guinea](milk-papua-new-guinea.md) - Which milk the guide's milk table allows without supervision in Papua New Guinea.
-* [Milk in South Africa](milk-south-africa.md) - Which milk the guide's milk table allows without supervision in South Africa.
-* [Milk in the European former Soviet states](milk-former-ussr-europe.md) - Which milk the guide's milk table allows without supervision in the European former Soviet states.
-* [Milk in the European Union](milk-eu.md) - Which milk the guide's milk table allows without supervision in the European Union.
-* [Milk in the Far East](milk-far-east.md) - Which milk the guide's milk table allows without supervision in the Far East.
-* [Milk in the Russia and the CIS](milk-russia-and-cis.md) - Which milk the guide's milk table allows without supervision in the Russia and the CIS.
-* [Milk in the United States](milk-united-states.md) - Which milk the guide's milk table allows without supervision in the United States.
-* [Ouzo and sirtaki, worldwide](ouzo-global.md) - Ouzo and sirtaki on the guide's list of alcoholic drinks that need kosher supervision.
-* [Oven, worldwide](oven-global.md) - What the guide's kashering tables say about kashering this item: oven.
-* [Plastic utensils, worldwide](plastic-utensils-global.md) - What the guide's kashering tables say about kashering this item: plastic utensils.
-* [Rum, worldwide](rum-global.md) - Rum on the guide's list of alcoholic drinks that are kosher without supervision.
-* [Sink, worldwide](sink-global.md) - What the guide's kashering tables say about kashering this item: sink.
-* [Tequila, worldwide](tequila-global.md) - Tequila on the guide's list of alcoholic drinks that are kosher without supervision.
-* [Toaster, worldwide](toaster-global.md) - What the guide's kashering tables say about kashering this item: toaster.
-* [Utensils with handles, worldwide](utensils-with-handles-global.md) - What the guide's kashering tables say about kashering this item: utensils with handles.
-* [Vodka, worldwide](vodka-global.md) - Vodka on the guide's list of alcoholic drinks that need kosher supervision.
-* [Whisky, worldwide](whisky-global.md) - Whisky on the guide's list of alcoholic drinks that are kosher without supervision.
+* [Aperitifs, worldwide](aperitif-global.md) - Aperitifs are on the guide's list of drinks that need kosher supervision.
+* [Arak, worldwide](arak-global.md) - Arak is on the guide's list of drinks that need kosher supervision.
+* [Baking tray, worldwide](baking-tray-global.md) - A baking tray cannot be kashered, but may be used after covering it on all sides with aluminium foil.
+* [Beer in Africa](beer-africa.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Arab countries](beer-arab-countries.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Australia](beer-australia.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Canada](beer-canada.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in China](beer-china.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Europe](beer-europe.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in India](beer-india.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Japan](beer-japan.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in Latin America](beer-latin-america.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in New Zealand](beer-new-zealand.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Papua New Guinea](beer-papua-new-guinea.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Russia](beer-russia.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in South Africa](beer-south-africa.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in the Far East](beer-far-east.md) - Imported beer is kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries; the guide lists only imported beer there.
+* [Beer in the United States](beer-united-states.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Beer in Turkey](beer-turkey.md) - Plain beer without additives is kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.
+* [Bourbon, worldwide](bourbon-global.md) - Bourbon is on the guide's list of drinks kosher without supervision.
+* [Brandy and cognac, worldwide](brandy-global.md) - Brandy and cognac are on the guide's list of drinks that need kosher supervision.
+* [Bread in Austria](bread-austria.md) - Bread in Germany and Austria: Bauern Brot and the rolls called Wasser Brotchen.
+* [Bread in Central and South America](bread-central-and-south-america.md) - Bread in Central and South America: Bimbo bread, wholemeal only.
+* [Bread in Croatia](bread-croatia.md) - Bread in Croatia: Spar bread, found in the supermarket chains.
+* [Bread in Czechia](bread-czechia.md) - Bread in Czechia: Meste macher (all kinds, KG), Dr Schär (gluten-free only) and only the listed Wasa crispbreads.
+* [Bread in Egypt](bread-egypt.md) - Bread in Egypt: pitta bread.
+* [Bread in France](bread-france.md) - Bread in France: Baguette non moule and Baguette tradicional.
+* [Bread in Georgia](bread-georgia.md) - Bread in Georgia: shotis puri (lavash), which can be made pat yisrael, and the plain white loaf if not reheated or baked by the hosts.
+* [Bread in Germany](bread-germany.md) - Bread in Germany and Austria: Bauern Brot and the rolls called Wasser Brotchen.
+* [Bread in Greece](bread-greece.md) - Bread in Greece: psomi, the large, brown, hard-crusted loaf sold in bakeries.
+* [Bread in India](bread-india.md) - Bread in India: chapati and naan, which may be dairy.
+* [Bread in Italy](bread-italy.md) - Bread in Italy: bakery bread called panini, if it has no struto (fat) and the tins are not greased with margarine.
+* [Bread in Jordan](bread-jordan.md) - Bread in Jordan: pitta bread.
+* [Bread in Mexico](bread-mexico.md) - Bread in Mexico: Bimbo bread, wholemeal only.
+* [Bread in Norway](bread-norway.md) - Bread in Norway: five listed bakeries' bread, checked for dairy; several named loaves are not kosher.
+* [Bread in Poland](bread-poland.md) - Bread in Poland: no kosher bread in ordinary shops; kosher poco loco tortillas (blessing hamotzi) are sold.
+* [Bread in Portugal](bread-portugal.md) - Bread in Portugal: no kosher bread in ordinary shops, because the bread contains animal fat.
+* [Bread in Russia](bread-russia.md) - Bread in Russia: any Georgian bread is presumed kosher, on the community rabbis' instruction.
+* [Bread in Spain](bread-spain.md) - Bread in Spain: no kosher bread in ordinary shops, because the bread contains animal fat.
+* [Bread in Switzerland](bread-switzerland.md) - Bread in Switzerland: Ruchbrot and halbweisbrot, found in the Migros and Coop chains.
+* [Bread in the United Kingdom](bread-united-kingdom.md) - Bread in the United Kingdom (the guide says England): Kingsmill and Hovis under SKA or KLBD supervision; check the label, as not every loaf is kosher.
+* [Bread in Turkey](bread-turkey.md) - Bread in Turkey: plain bakery bread called sade ekmek, bought in small bakeries, not supermarket chains.
+* [Dishwasher, worldwide](dishwasher-global.md) - A dishwasher is kashered by running its fullest, hottest programme with plenty of detergent, filters cleaned first.
+* [Earthenware, china and porcelain, worldwide](earthenware-global.md) - Earthenware, china and porcelain used hot cannot be kashered by boiling, glazed ware included; in practice earthenware cannot be kashered.
+* [Electric kettle, worldwide](electric-kettle-global.md) - An electric kettle strictly needs no kashering, being used only for water; some kasher it by boiling water in it.
+* [Electric or ceramic hob, worldwide](electric-hob-global.md) - An electric or ceramic hob is treated like a gas hob (strictly no kashering); some pour boiling water over it or run it at maximum heat.
+* [Flavoured beer, worldwide](flavoured-beer-global.md) - Beer with additives or flavourings is on the guide's list of drinks that need kosher supervision.
+* [Frying pan, worldwide](frying-pan-global.md) - A frying pan needs libun (boiling suffices in pressing need); the custom is not to kasher one, so bring one from home.
+* [Gas hob, worldwide](gas-hob-global.md) - A gas hob strictly needs no kashering, since people cook meat and dairy on it at home too; one may wrap it in aluminium foil.
+* [Gin, worldwide](gin-global.md) - Gin is on the guide's list of drinks kosher without supervision.
+* [Glassware, worldwide](glassware-global.md) - Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling.
+* [Liqueur, worldwide](liqueur-global.md) - Liqueur is on the guide's list of drinks that need kosher supervision.
+* [Metal cutlery, worldwide](cutlery-global.md) - Metal cutlery is kashered by boiling (hagalah).
+* [Metal utensils, worldwide](metal-utensils-global.md) - Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
+* [Microwave, worldwide](microwave-global.md) - A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
+* [Milk in Australia](milk-australia.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
+* [Milk in Canada](milk-canada.md) - Milk without supervision in the United States and Canada: all liquid and UHT milk products without additives.
+* [Milk in Central and South America](milk-central-and-south-america.md) - Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives.
+* [Milk in Eastern Europe](milk-eastern-europe.md) - Milk without supervision in Eastern Europe, except the former Soviet states: all liquid milk products without additives.
+* [Milk in India](milk-india.md) - Milk without supervision in India: only imported UHT milk, from Australia, New Zealand, Europe or the United States and Canada.
+* [Milk in Mexico](milk-mexico.md) - Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives.
+* [Milk in New Zealand](milk-new-zealand.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
+* [Milk in Papua New Guinea](milk-papua-new-guinea.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
+* [Milk in South Africa](milk-south-africa.md) - Milk without supervision in South Africa: all liquid and UHT milk products without additives.
+* [Milk in the European former Soviet states](milk-former-ussr-europe.md) - Milk without supervision in the European former Soviet states: only UHT milk imported from Europe.
+* [Milk in the European Union](milk-eu.md) - Milk without supervision in the European Union: all liquid and UHT milk products without additives.
+* [Milk in the Far East](milk-far-east.md) - Milk without supervision in the Far East: only liquid and UHT milk products without additives imported from Europe, Australia or New Zealand.
+* [Milk in the Russia and the CIS](milk-russia-and-cis.md) - Milk without supervision in Russia and the CIS: only fresh and UHT milk.
+* [Milk in the United States](milk-united-states.md) - Milk without supervision in the United States and Canada: all liquid and UHT milk products without additives.
+* [Ouzo and sirtaki, worldwide](ouzo-global.md) - Ouzo and sirtaki are on the guide's list of drinks that need kosher supervision.
+* [Oven, worldwide](oven-global.md) - An oven is kashered at maximum heat for half an hour once clean; a pyrolytic oven runs its pyrolytic programme.
+* [Plastic utensils, worldwide](plastic-utensils-global.md) - Plastic utensils may be kashered by boiling, provided they have no cracks.
+* [Rum, worldwide](rum-global.md) - Rum is on the guide's list of drinks kosher without supervision.
+* [Sink, worldwide](sink-global.md) - A sink is kashered by pouring boiling water over it, even an earthenware sink; Ashkenazim do it three times.
+* [Tequila, worldwide](tequila-global.md) - Tequila made and bottled in Mexico only is on the guide's list of drinks kosher without supervision.
+* [Toaster, worldwide](toaster-global.md) - A toaster cannot be kashered.
+* [Utensils with handles, worldwide](utensils-with-handles-global.md) - Utensils with handles may be kashered when the handle is firmly attached with no crevice where food collects.
+* [Vodka, worldwide](vodka-global.md) - Vodka is on the guide's list of drinks that need kosher supervision.
+* [Whisky, worldwide](whisky-global.md) - Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision.

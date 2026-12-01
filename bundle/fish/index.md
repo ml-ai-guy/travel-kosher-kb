@@ -1,65 +1,65 @@
 # Fish species
 
-* [Albula](fish-albula.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Anabas](fish-anabas.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Anchovy](fish-anchovy.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Atlantic Salmon, Pacific Salmon, Red Salmon](fish-atlantic-salmon.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Bass, Sea Bass](fish-bass.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Black bass](fish-black-bass.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Black Cod](fish-black-cod.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Brill](fish-brill.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Buffalo fish, Suckers](fish-buffalo-fish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Code fish](fish-code-fish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Dab, Halibut](fish-dab.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Fingerfin](fish-fingerfin.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Flagfin](fish-flagfin.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Flying gurnard, flyingfish](fish-flying-gurnard.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Garfish](fish-garfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Goldeye, mooneye](fish-goldeye.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Green mackerel Blue mackerel Golden mackerel](fish-green-mackerel.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Grouper](fish-grouper.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Herring smelt](fish-herring-smelt.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Indian driftfish](fish-indian-driftfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Leerfish](fish-leerfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Mackerel round Scad](fish-mackerel-round-scad.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Marlin](fish-marlin.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Merlan](fish-merlan.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Milkfish](fish-milkfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Moonfish](fish-moonfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Needlefish](fish-needlefish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Ocean whitefish](fish-ocean-whitefish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Pike](fish-pike.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Pompano](fish-pompano.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Queenfish](fish-queenfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Red Drum](fish-red-drum.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Red snapper](fish-red-snapper.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Redfin, European Perch](fish-redfin.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Redfish](fish-redfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Rock bass](fish-rock-bass.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Ruff](fish-ruff.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Sailfish](fish-sailfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Sea crap](fish-sea-crap.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Shad](fish-shad.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Silver carp](fish-silver-carp.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Smallmouth bass](fish-smallmouth-bass.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Smelt](fish-smelt.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Snapper](fish-snapper.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Spanish Mackerel](fish-spanish-mackerel.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Spider fish](fish-spider-fish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [St. peters fish](fish-st-peters-fish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Sturgeon](fish-sturgeon.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Sucker](fish-sucker.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Sunfish](fish-sunfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Surgeonfish](fish-surgeonfish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Tilapia](fish-tilapia.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Tilapia/ Cichlids](fish-tilapia-cichlids.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Tilefish](fish-tilefish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Trout](fish-trout.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Tuna](fish-tuna.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Victoria pereche](fish-victoria-pereche.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [White bass](fish-white-bass.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Whitebait](fish-whitebait.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Whitefish](fish-whitefish.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Whiting](fish-whiting.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Wolf herring](fish-wolf-herring.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
-* [Yellowtail](fish-yellowtail.md) - A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.
+* [Albula](fish-albula.md) - Albula: a fish on the guide's kosher-fish list.
+* [Anabas](fish-anabas.md) - Anabas: a fish on the guide's kosher-fish list.
+* [Anchovy](fish-anchovy.md) - Anchovy: a fish on the guide's kosher-fish list.
+* [Bass and sea bass](fish-bass.md) - Bass and sea bass: a fish on the guide's kosher-fish list.
+* [Black bass](fish-black-bass.md) - Black bass: a fish on the guide's kosher-fish list.
+* [Black cod](fish-black-cod.md) - Black cod: a fish on the guide's kosher-fish list; its scales are on the middle of the body, between the two upper fins.
+* [Brill](fish-brill.md) - Brill: a fish on the guide's kosher-fish list.
+* [Buffalo fish and suckers](fish-buffalo-fish.md) - Buffalo fish and suckers: a fish on the guide's kosher-fish list.
+* [Cod](fish-cod.md) - Cod: a fish on the guide's kosher-fish list; the guide prints the English name as "Code fish".
+* [Dab and halibut](fish-dab.md) - Dab and halibut: a fish on the guide's kosher-fish list.
+* [Fingerfin](fish-fingerfin.md) - Fingerfin: a fish on the guide's kosher-fish list; it has several subspecies, all kosher.
+* [Flagfin](fish-flagfin.md) - Flagfin: a fish on the guide's kosher-fish list; also called Aulopus; its scales are in the middle of the body on the side, under the dorsal fin.
+* [Flying gurnard](fish-flying-gurnard.md) - Flying gurnard: a fish on the guide's kosher-fish list; it has scales but its status is disputed.
+* [Garfish](fish-garfish.md) - Garfish: a fish on the guide's kosher-fish list.
+* [Goldeye and mooneye](fish-goldeye.md) - Goldeye and mooneye: a fish on the guide's kosher-fish list.
+* [Green, blue and golden mackerel](fish-green-mackerel.md) - Green, blue and golden mackerel: a fish on the guide's kosher-fish list; some are strict and forbid them, but they have scales of about a millimetre and rabbis in the United States permitted them.
+* [Grouper](fish-grouper.md) - Grouper: a fish on the guide's kosher-fish list.
+* [Herring smelt](fish-herring-smelt.md) - Herring smelt: a fish on the guide's kosher-fish list; also called Great silver smelt.
+* [Indian driftfish](fish-indian-driftfish.md) - Indian driftfish: a fish on the guide's kosher-fish list.
+* [Leerfish](fish-leerfish.md) - Leerfish: a fish on the guide's kosher-fish list.
+* [Mackerel scad (round scad)](fish-mackerel-round-scad.md) - Mackerel scad (round scad): a fish on the guide's kosher-fish list.
+* [Marlin](fish-marlin.md) - Marlin: a fish on the guide's kosher-fish list; it was in doubt and was recently ruled kosher by Rabbi Elyashiv and on the CRC lists, but while Rabbi Levinger permits it the OU forbids it.
+* [Merlan](fish-merlan.md) - Merlan: a fish on the guide's kosher-fish list.
+* [Milkfish](fish-milkfish.md) - Milkfish: a fish on the guide's kosher-fish list.
+* [Moonfish](fish-moonfish.md) - Moonfish: a fish on the guide's kosher-fish list.
+* [Needlefish](fish-needlefish.md) - Needlefish: a fish on the guide's kosher-fish list; also called Keel Jawed; a thin fish with a long head, its scales very thin and small.
+* [Ocean whitefish](fish-ocean-whitefish.md) - Ocean whitefish: a fish on the guide's kosher-fish list.
+* [Pike](fish-pike.md) - Pike: a fish on the guide's kosher-fish list.
+* [Pompano](fish-pompano.md) - Pompano: a fish on the guide's kosher-fish list.
+* [Queenfish](fish-queenfish.md) - Queenfish: a fish on the guide's kosher-fish list.
+* [Red drum](fish-red-drum.md) - Red drum: a fish on the guide's kosher-fish list.
+* [Red snapper](fish-red-snapper.md) - Red snapper: a fish on the guide's kosher-fish list.
+* [Redfin (European perch)](fish-redfin.md) - Redfin (European perch): a fish on the guide's kosher-fish list.
+* [Redfish](fish-redfish.md) - Redfish: a fish on the guide's kosher-fish list.
+* [Rock bass](fish-rock-bass.md) - Rock bass: a fish on the guide's kosher-fish list; also called Red eye; its scales are in the middle of the sides of the body.
+* [Ruff](fish-ruff.md) - Ruff: a fish on the guide's kosher-fish list; also called Australian salmon, though it is not a kind of salmon.
+* [Sailfish](fish-sailfish.md) - Sailfish: a fish on the guide's kosher-fish list; shaped like a swordfish but with thin scales.
+* [Salmon](fish-atlantic-salmon.md) - Salmon: a fish on the guide's kosher-fish list.
+* [Sea carp](fish-sea-carp.md) - Sea carp: a fish on the guide's kosher-fish list; the guide prints the English name as "Sea crap"; it is also called Marbelfish.
+* [Shad](fish-shad.md) - Shad: a fish on the guide's kosher-fish list; also called King of herring or Twaite shad.
+* [Silver carp](fish-silver-carp.md) - Silver carp: a fish on the guide's kosher-fish list.
+* [Smallmouth bass](fish-smallmouth-bass.md) - Smallmouth bass: a fish on the guide's kosher-fish list.
+* [Smelt](fish-smelt.md) - Smelt: a fish on the guide's kosher-fish list; also called Silverside; its scales are at the front of the body, behind the front side fin.
+* [Snapper](fish-snapper.md) - Snapper: a fish on the guide's kosher-fish list.
+* [Spanish mackerel](fish-spanish-mackerel.md) - Spanish mackerel: a fish on the guide's kosher-fish list; its scales are very small.
+* [Spider fish](fish-spider-fish.md) - Spider fish: a fish on the guide's kosher-fish list; a kind of sardine; its scales are in the middle of the body under the dorsal fin.
+* [St. Peter's fish](fish-st-peters-fish.md) - St. Peter's fish: a fish on the guide's kosher-fish list; also called Tristam.
+* [Sturgeon](fish-sturgeon.md) - Sturgeon: a fish on the guide's kosher-fish list; not every species is kosher.
+* [Sucker](fish-sucker.md) - Sucker: a fish on the guide's kosher-fish list; also called Buffalo fish; its scales are in the middle of the sides of the body.
+* [Sunfish](fish-sunfish.md) - Sunfish: a fish on the guide's kosher-fish list.
+* [Surgeonfish](fish-surgeonfish.md) - Surgeonfish: a fish on the guide's kosher-fish list; the young have no scales.
+* [Tilapia](fish-tilapia.md) - Tilapia: a fish on the guide's kosher-fish list.
+* [Tilapia and cichlids](fish-tilapia-cichlids.md) - Tilapia and cichlids: a fish on the guide's kosher-fish list.
+* [Tilefish](fish-tilefish.md) - Tilefish: a fish on the guide's kosher-fish list; its tail is not forked.
+* [Trout](fish-trout.md) - Trout: a fish on the guide's kosher-fish list; there are several kinds.
+* [Tuna](fish-tuna.md) - Tuna: a fish on the guide's kosher-fish list.
+* [Victoria perch](fish-victoria-perch.md) - Victoria perch: a fish on the guide's kosher-fish list; the guide prints the English name as "Victoria pereche"; also known as Nile perch.
+* [White bass](fish-white-bass.md) - White bass: a fish on the guide's kosher-fish list.
+* [Whitebait](fish-whitebait.md) - Whitebait: a fish on the guide's kosher-fish list; also called Silverside; it is considered relatively often infested with worms.
+* [Whitefish](fish-whitefish.md) - Whitefish: a fish on the guide's kosher-fish list.
+* [Whiting](fish-whiting.md) - Whiting: a fish on the guide's kosher-fish list.
+* [Wolf herring](fish-wolf-herring.md) - Wolf herring: a fish on the guide's kosher-fish list; it has no upper fin and its scales are in the middle of the sides of the body.
+* [Yellowtail](fish-yellowtail.md) - Yellowtail: a fish on the guide's kosher-fish list.

@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Glassware, worldwide"
-description: "What the guide's kashering tables say about kashering this item: glassware."
+description: "Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling."
 tags: [glassware, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 29", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: glassware

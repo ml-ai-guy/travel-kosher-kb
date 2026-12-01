@@ -1,14 +1,14 @@
 ---
 type: FishSpecies
 title: Rock bass
-description: "A fish species the guide lists as kosher, with its Hebrew, English and Spanish names."
+description: "Rock bass: a fish on the guide's kosher-fish list; also called Red eye; its scales are in the middle of the sides of the body."
 tags: [fish, kosher-fish]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 22", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 ---
-English summary (not the ruling): Rock bass is listed in the guide as a kosher fish.
+English summary (not the ruling): Rock bass is on the guide's list of kosher fish; also called Red eye; its scales are in the middle of the sides of the body. A fish's name never guarantees that it is kosher, so check the fish itself for fins and scales; the guide's list covers fresh fish only.
 
 Also known as: חמנוני, Rock bass, Robalo
 

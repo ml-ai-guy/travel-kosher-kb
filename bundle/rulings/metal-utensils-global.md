@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Metal utensils, worldwide"
-description: "What the guide's kashering tables say about kashering this item: metal utensils."
+description: Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
 tags: [metal-utensils, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 29", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: metal-utensils

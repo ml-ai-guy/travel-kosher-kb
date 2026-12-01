@@ -23,7 +23,7 @@ import yaml
 
 from kb.entries import load_entry
 from kb.extract import read_pages
-from kb.gen_graph import GENERATED, _dedupe, _flow, _guide_source, _q, _rows
+from kb.gen_graph import _dedupe, _flow, _guide_source, _q, _rows
 
 # name -> (page, header line, kind). A `pipe` table runs from its header over every following line holding
 # a cell separator; a `list` table runs from its header line to the next list header or the page number.
@@ -52,20 +52,17 @@ TABLE_TAGS = {
     "kashering-practice": ["kashering"],
     "kashering-practice-30": ["kashering"],
 }
-DESCRIPTIONS = {
-    "bread": "Which bread the guide's bread table lists as kosher {where}.",
-    "milk": "Which milk the guide's milk table allows without supervision {where}.",
-    "alcohol-kosher": "{cat} on the guide's list of alcoholic drinks that are kosher without supervision{where2}.",
-    "alcohol-supervision": "{cat} on the guide's list of alcoholic drinks that need kosher supervision{where2}.",
-    "kashering-types": "What the guide's kashering tables say about kashering this item: {cat_l}.",
-    "kashering-practice": "What the guide's kashering tables say about kashering this item: {cat_l}.",
-    "kashering-practice-30": "What the guide's kashering tables say about kashering this item: {cat_l}.",
-}
 # Territory titles read after "in the".
 _THE = ("United ", "European ", "Far East", "Netherlands", "Philippines", "Czech ", "Dominican ",
         "Central African", "Democratic ", "Republic ", "Bahamas", "Gambia", "Maldives", "Marshall ",
         "Solomon ", "Comoros", "Palestinian ", "Falkland ", "Cayman ", "Russia and")
 FOOT = "[^guide-2024]"
+# The generator's own mark: it writes, overwrites and removes only files carrying it.
+GEN_BY = "agent:travel-kosher-converter/1 (gen-tables)"
+GEN_GENERATED = f'{{by: "{GEN_BY}", at: "2026-12-01"}}'
+# The p21 caveat that ends every fish summary.
+FISH_CAVEAT = ("A fish's name never guarantees that it is kosher, so check the fish itself for fins and scales; "
+               "the guide's list covers fresh fish only.")
 
 
 def split_cells(line: str) -> list[str]:
@@ -239,7 +236,7 @@ def _front(title, description, tags, page, digest, extra) -> list[str]:
         f"description: {_q(description)}",
         f"tags: [{', '.join(tags)}]",
         "status: draft",
-        f"generated: {GENERATED}",
+        f"generated: {GEN_GENERATED}",
         "sources:",
         f"  - {_flow(_guide_source(str(page), digest))}",
         *(f"{k}: {v}" for k, v in extra.items()),
@@ -247,29 +244,31 @@ def _front(title, description, tags, page, digest, extra) -> list[str]:
     ]
 
 
+def _texts(p: Planned, summaries: dict) -> tuple[str, str, list[str], str]:
+    """(description, summary, extra aliases, title) for an entry from its rows in table-summaries.tsv."""
+    rows = [summaries.get((part.table, part.row), {}) for part in p.parts]
+    description = next((r["description"] for r in rows if r.get("description")), "")
+    summary = " ".join(r["summary"] for r in rows if r.get("summary"))
+    title = next((r["title"] for r in rows if r.get("title")), "")
+    aka = [x.strip() for r in rows for x in r.get("aka", "").split(";") if x.strip()]
+    if not description or not summary:
+        raise ValueError(f"{p.stem}: no description or summary in table-summaries.tsv")
+    return description, summary, aka, title
+
+
 def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str:
     cat_title, cat_he, cat_names, _ = _node(bundle, "categories", p.category)
     ter_title, ter_he, ter_names, _ = _node(bundle, "territories", p.territory)
     glob = p.territory == "global"
     title = f"{cat_title}, worldwide" if glob else f"{cat_title} {_in(ter_title)}"
-    description = DESCRIPTIONS[p.table].format(
-        where="everywhere" if glob else _in(ter_title), where2="" if glob else f", {_in(ter_title)}",
-        cat=cat_title, cat_l=cat_title.lower())
+    description, summary, aka, _ = _texts(p, summaries)
     tags = _dedupe([p.category, p.territory, *_category_ancestors(bundle, p.category),
                     *TABLE_TAGS.get(p.table, [])])
-    summary, aka = [], []
-    for part in p.parts:
-        s, a = summaries.get((part.table, part.row), ("", ""))
-        if s:
-            summary.append(s)
-        aka += [x.strip() for x in a.split(";") if x.strip()]
-    if not summary:
-        raise ValueError(f"{p.stem}: no English summary in table-summaries.tsv")
     also = _dedupe([cat_he, cat_title, *cat_names, *([] if glob else [ter_he, ter_title, *ter_names[:3]]), *aka])
     lines = _front(title, description, tags, p.page, digest,
                    {"type": "Ruling", "category": p.category, "territory": p.territory})
     lines += [
-        f"English summary (not the ruling): {' '.join(summary)}",
+        f"English summary (not the ruling): {summary}",
         "",
         f"Also known as: {', '.join(also)}",
         "",
@@ -295,16 +294,16 @@ def fish_title(p: Planned) -> str:
     return ", ".join(_names(p.parts[0].cells[1]))
 
 
-def render_fish(p: Planned, digest: str) -> str:
+def render_fish(p: Planned, summaries: dict, digest: str) -> str:
     cells = p.parts[0].cells
     he, en, es = cells[0], cells[1], cells[2]
-    title = fish_title(p)
+    description, summary, aka, title = _texts(p, summaries)
+    title = title or fish_title(p)
     extra_es = [n for part in p.parts[1:] for c in part.cells for n in _names(c)]
-    also = _dedupe([*_names(he), *_names(en), *_names(es), *extra_es])
-    lines = _front(title, "A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.",
-                   ["fish", "kosher-fish"], p.page, digest, {"type": "FishSpecies"})
+    also = _dedupe([*_names(he), title, *aka, *_names(en), *_names(es), *extra_es])
+    lines = _front(title, description, ["fish", "kosher-fish"], p.page, digest, {"type": "FishSpecies"})
     lines += [
-        f"English summary (not the ruling): {title} is listed in the guide as a kosher fish.",
+        f"English summary (not the ruling): {summary} {FISH_CAVEAT}",
         "",
         f"Also known as: {', '.join(also)}",
         "",
@@ -327,6 +326,15 @@ def _title_of(text: str) -> tuple[str, str]:
     return yaml.safe_load(m.group(1)), yaml.safe_load(d.group(1))
 
 
+def generated_by(path: Path) -> str | None:
+    """The `generated.by` of an entry file, or None when it has none or cannot be read."""
+    try:
+        g = load_entry(path).meta.get("generated")
+    except ValueError:
+        return None
+    return g.get("by") if isinstance(g, dict) else None
+
+
 def write_index(folder: Path, heading: str) -> None:
     items = []
     for f in sorted(folder.glob("*.md")):
@@ -344,8 +352,7 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     pages = read_pages(source / "guide.txt")
     tables = read_tables(source / "guide.txt")
     plan = plan_rulings(_rows(data / "table-map.tsv"), tables, pages)
-    summaries = {(r["table"], int(r["row"])): (r["summary"], r["aka"])
-                 for r in _rows(data / "table-summaries.tsv")}
+    summaries = {(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}
     for (table, row) in summaries:
         if table not in tables or not 1 <= row <= len(tables[table]["rows"]):
             raise ValueError(f"table-summaries: no {table} row {row}")
@@ -354,17 +361,24 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     titles = {}
     for p in plan.values():
         if p.kind == "FishSpecies":
-            text, folder = render_fish(p, digest), "fish"
+            text, folder = render_fish(p, summaries, digest), "fish"
         else:
             for folder_, stem in (("categories", p.category), ("territories", p.territory)):
                 if not (bundle / folder_ / f"{stem}.md").exists():
                     raise ValueError(f"{p.stem}: no {folder_} entry {stem}")
             text, folder = render_ruling(p, bundle, summaries, digest), "rulings"
         title = _title_of(text)[0]
+        target = bundle / folder / f"{p.stem}.md"
+        if target.exists() and generated_by(target) != GEN_BY:
+            raise ValueError(f"{target}: exists and was not written by gen-tables; refusing to overwrite")
         if (folder, title) in titles:
             raise ValueError(f"{p.stem}: title {title!r} also used by {titles[(folder, title)]}")
         titles[(folder, title)] = p.stem
-        (bundle / folder / f"{p.stem}.md").write_text(text, encoding="utf-8")
+        target.write_text(text, encoding="utf-8")
+    for folder in ("rulings", "fish"):
+        for f in (bundle / folder).glob("*.md"):
+            if f.name != "index.md" and f.stem not in plan and generated_by(f) == GEN_BY:
+                f.unlink()
     write_index(bundle / "rulings", "Rulings")
     write_index(bundle / "fish", "Fish species")
     return plan

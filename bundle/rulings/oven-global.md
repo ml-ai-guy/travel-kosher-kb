@@ -1,10 +1,10 @@
 ---
 type: Ruling
 title: "Oven, worldwide"
-description: "What the guide's kashering tables say about kashering this item: oven."
+description: "An oven is kashered at maximum heat for half an hour once clean; a pyrolytic oven runs its pyrolytic programme."
 tags: [oven, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 30", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: oven

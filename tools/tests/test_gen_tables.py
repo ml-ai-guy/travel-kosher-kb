@@ -85,7 +85,7 @@ def test_baltic_milk_tie_is_reported():
 def test_ruling_layout(bundle_by_stem):
     e = bundle_by_stem["milk-eu"]
     assert e.meta["title"] == "Milk in the European Union"
-    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1", "at": "2026-12-01"}
+    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1 (gen-tables)", "at": "2026-12-01"}
     assert e.meta["sources"][0]["resource"].startswith("urn:sha256:797da326")
     assert e.sections[""].startswith("English summary (not the ruling): ")
     assert "Also known as: " in e.sections[""]
@@ -96,19 +96,83 @@ def test_ruling_layout(bundle_by_stem):
         "Ruling", "Applies to"]
 
 
+def _generated(folder):
+    from kb.gen_tables import GEN_BY, generated_by
+
+    return sorted(p.name for p in folder.glob("*.md") if p.name != "index.md" and generated_by(p) == GEN_BY)
+
+
 def test_generated_files_are_current(tmp_path):
-    """Running the generator and link-rulings again changes nothing in the committed bundle."""
+    """Running the generator and link-rulings again changes no generated file in the committed bundle."""
     from kb import gen_tables, link_rulings
 
     shutil.copytree(ROOT / "bundle", tmp_path / "bundle")
-    for folder in ("rulings", "fish"):
-        for p in (tmp_path / "bundle" / folder).glob("*.md"):
-            p.unlink()
-    gen_tables.write_tables(ROOT / "tools" / "data", ROOT / "source", tmp_path / "bundle")
+    plan = gen_tables.write_tables(ROOT / "tools" / "data", ROOT / "source", tmp_path / "bundle")
     link_rulings.link_all(tmp_path / "bundle")
     for folder in ("rulings", "fish"):
-        cmp = filecmp.dircmp(ROOT / "bundle" / folder, tmp_path / "bundle" / folder)
-        assert (cmp.left_only, cmp.right_only, cmp.diff_files) == ([], [], [])
+        names = _generated(ROOT / "bundle" / folder)
+        assert names == _generated(tmp_path / "bundle" / folder)
+        assert {n[:-3] for n in names} == {s for s, p in plan.items() if (p.kind == "FishSpecies") == (folder == "fish")}
+        _, mismatch, errors = filecmp.cmpfiles(ROOT / "bundle" / folder, tmp_path / "bundle" / folder, names, shallow=False)
+        assert (mismatch, errors) == ([], [])
+
+
+def test_refuses_to_overwrite_hand_written_file_and_removes_stale(tmp_path):
+    from kb import gen_tables
+
+    shutil.copytree(ROOT / "bundle", tmp_path / "bundle")
+    rulings = tmp_path / "bundle" / "rulings"
+    stale = rulings / "bread-atlantis.md"
+    stale.write_text((rulings / "bread-italy.md").read_text(encoding="utf-8"), encoding="utf-8")
+    hand = rulings / "rum-global.md"
+    text = hand.read_text(encoding="utf-8")
+    hand.write_text(text.replace(gen_tables.GEN_BY, "agent:travel-kosher-converter/1"), encoding="utf-8")
+    with pytest.raises(ValueError, match="rum-global"):
+        gen_tables.write_tables(ROOT / "tools" / "data", ROOT / "source", tmp_path / "bundle")
+    hand.write_text(text, encoding="utf-8")
+    gen_tables.write_tables(ROOT / "tools" / "data", ROOT / "source", tmp_path / "bundle")
+    assert not stale.exists()
+
+
+def test_summaries_are_not_shared_between_different_rows():
+    """No description or summary is a template reused across rows with different Hebrew."""
+    from kb.gen_graph import _rows
+    from kb.gen_tables import read_tables
+
+    tables = read_tables(ROOT / "source" / "guide.txt")
+    seen = {}
+    for r in _rows(ROOT / "tools" / "data" / "table-summaries.tsv"):
+        hebrew = " | ".join(tables[r["table"]]["rows"][int(r["row"]) - 1])
+        for col in ("description", "summary"):
+            if r[col]:
+                seen.setdefault(r[col], set()).add(hebrew)
+    shared = {t: h for t, h in seen.items() if len(h) > 1}
+    assert shared == {}
+
+
+def test_imported_beer_descriptions_say_imported(bundle_by_stem):
+    for t in ("india", "china", "far-east", "japan", "africa", "arab-countries"):
+        e = bundle_by_stem[f"beer-{t}"]
+        assert "imported" in e.meta["description"].lower() and "imported" in e.sections[""].lower()
+    for t in ("europe", "united-states", "turkey"):
+        assert "plain beer without additives" in bundle_by_stem[f"beer-{t}"].meta["description"].lower()
+    assert "made and bottled in mexico only" in bundle_by_stem["tequila-global"].meta["description"].lower()
+
+
+def test_flavoured_beer_is_its_own_ruling(bundle_by_stem):
+    assert "beer-global" not in bundle_by_stem
+    assert "בירות עם תוספות וטעמים" in bundle_by_stem["flavoured-beer-global"].sections["Ruling"]
+
+
+def test_fish_summaries_carry_notes_and_caveat(bundle):
+    from kb.gen_tables import FISH_CAVEAT
+
+    fish = {e.path.stem: e for e in bundle if e.meta["type"] == "FishSpecies"}
+    assert all(e.sections[""].splitlines()[0].endswith(FISH_CAVEAT) for e in fish.values())
+    assert "not every species" in fish["fish-sturgeon"].meta["description"]
+    assert "OU forbids" in fish["fish-marlin"].sections[""]
+    assert "Sea crap" in fish["fish-sea-carp"].body and "Sea carp" in fish["fish-sea-carp"].body
+    assert fish["fish-green-mackerel"].meta["title"] == "Green, blue and golden mackerel"
 
 
 def _row(**kw):

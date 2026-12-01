@@ -10,6 +10,7 @@ bread	Bread	לחם	8		פת עכו"ם; פת נוכרי; פת פלטר; פת בע�
 tortilla	Tortilla	טורטייה	24		טורטיות; טורטייריות; tortillas; tortillería; maize; corn tortilla; tortilla de maíz
 alcohol	Alcoholic drinks	משקאות אלכוהוליים	15		אלכוהול; סתם יינם; stam yeinam; alcohol; spirits; liquor; boissons alcoolisées; bebidas alcohólicas; alkoholische Getränke
 beer	Beer	בירה	15	alcohol	בירות; bière; cerveza; Bier; lager; ale
+flavoured-beer	Flavoured beer	בירה עם תוספות וטעמים	18	beer	בירות עם תוספות וטעמים; flavoured beer; flavored beer; radler; shandy; fruit beer; Biermischgetränk; bière aromatisée; cerveza con sabor
 vodka	Vodka	וודקה	16	alcohol	vodka; vodca; Wodka; flavoured vodka; Finlandia; Absolut
 whisky	Whisky	ויסקי	16	alcohol	whiskey; scotch; single malt; sherry cask; special cask; double matured; güisqui; Whisky
 bourbon	Bourbon	בורבון	18	whisky	bourbon whiskey; Jack Daniel's

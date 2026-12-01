@@ -1,16 +1,16 @@
 ---
 type: Ruling
 title: "Sink, worldwide"
-description: "What the guide's kashering tables say about kashering this item: sink."
+description: "A sink is kashered by pouring boiling water over it, even an earthenware sink; Ashkenazim do it three times."
 tags: [sink, global, kitchen-kashering, kashering]
 status: draft
-generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+generated: {by: "agent:travel-kosher-converter/1 (gen-tables)", at: "2026-12-01"}
 sources:
   - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 29", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
 category: sink
 territory: global
 ---
-English summary (not the ruling): A sink is kashered by pouring boiling water over it (irui), and the custom is to be lenient even with an earthenware sink.
+English summary (not the ruling): A sink is kashered by pouring boiling water over it (irui), and the custom is to be lenient even with an earthenware sink; Ashkenazim take care to do it three times.
 
 Also known as: כיור, Sink, évier, fregadero, Spüle, irui
 
