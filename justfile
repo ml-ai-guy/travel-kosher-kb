@@ -64,7 +64,11 @@ check-reference:
 check-verbatim:
     cd tools && uv run python -m kb.verbatim ..
 
+# Check territory/category graphs and rulings; writes eval/ties.md.
+check-graph:
+    cd tools && uv run python -m kb.graph ..
+
 okf-check:
     just okf check bundle --base origin/main
 
-check: test check-reference check-verbatim okf-check
+check: test check-reference check-verbatim check-graph okf-check

@@ -70,3 +70,53 @@ def tmp_bundle(tmp_path, make_entry):
     make_entry("כל מוצרי חלב מותרים.")
     (tmp_path / "rulings" / "index.md").write_text("# index\n", encoding="utf-8")
     return tmp_path
+
+
+TERRITORIES = {
+    "global": [],
+    "europe": ["global"],
+    "eu": ["europe"],
+    "east-europe": ["europe"],
+    "former-ussr-europe": ["east-europe"],
+    "estonia": ["eu", "former-ussr-europe"],
+    "portugal": ["eu"],
+    "africa": ["global"],
+    "south-africa": ["africa"],
+}
+CATEGORIES = {"dairy": [], "milk": ["dairy"]}
+
+
+def _write_node(root, folder, stem, type_, heading, parents):
+    path = root / folder / f"{stem}.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    links = "\n".join(f"- [{p}](../{folder}/{p}.md)" for p in parents) or "None."
+    path.write_text(
+        f"---\ntype: {type_}\ntitle: {stem}\n---\nSummary.\n\n## {heading}\n\n{links}\n",
+        encoding="utf-8",
+    )
+
+
+def write_ruling(root, stem, category, territory, applies=None):
+    path = root / "rulings" / f"{stem}.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    applies = applies or [f"../categories/{category}.md", f"../territories/{territory}.md"]
+    links = "\n".join(f"- [x]({a})" for a in applies)
+    path.write_text(
+        f"---\ntype: Ruling\ntitle: {stem}\n---\nSummary.\n\n## Applies to\n\n{links}\n",
+        encoding="utf-8",
+    )
+
+
+@pytest.fixture
+def fixture_bundle(tmp_path):
+    for stem, parents in TERRITORIES.items():
+        _write_node(tmp_path, "territories", stem, "Territory", "Broader territory", parents)
+    for stem, parents in CATEGORIES.items():
+        _write_node(tmp_path, "categories", stem, "Category", "Broader category", parents)
+    return tmp_path
+
+
+@pytest.fixture
+def fixture_bundle_with_cycle(fixture_bundle):
+    _write_node(fixture_bundle, "territories", "global", "Territory", "Broader territory", ["africa"])
+    return fixture_bundle
