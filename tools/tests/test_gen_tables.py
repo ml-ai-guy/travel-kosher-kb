@@ -329,3 +329,67 @@ def test_extra_summary_for_unknown_stem_raises(tmp_path):
     data, bundle = _tmp_data(tmp_path, extra_summaries=[("beer-atlantis", "x", "y", "")])
     with pytest.raises(ValueError, match="beer-atlantis"):
         gen_tables.write_tables(data, ROOT / "source", bundle)
+
+
+# ---------------------------------------------------------------- R20 for FishSpecies entries
+
+_STURGEON_LINE = "44 בחדקן למשל המצב אינו כך."
+
+
+def test_fish_extra_lines_follow_cells_and_cite_both_pages(tmp_path):
+    from kb import gen_tables
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, [("fish-sturgeon", "19", _STURGEON_LINE)])
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    e = load_entry(bundle / "fish" / "fish-sturgeon.md")
+    lines = [l for l in e.sections["Ruling"].splitlines() if l.strip()]
+    assert lines[-1] == _STURGEON_LINE + "[^guide-2024]"
+    assert "לא כל המינים כשרים" in e.sections["Ruling"]
+    assert e.meta["sources"][0]["title"] == "כשרות בחו״ל, 2024 edition, pages 19, 21"
+    assert e.body.rstrip().endswith("[^guide-2024]: כשרות בחו״ל, עמ׳ 19, 21.")
+
+
+def test_fish_extra_summary_replaces_description_and_adds_summary(tmp_path):
+    from kb import gen_tables
+    from kb.gen_tables import FISH_CAVEAT
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, extra_summaries=[
+        ("fish-sturgeon", "Sturgeon: the guide is inconsistent.", "The footnotes call it non-kosher.", "caviar")])
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    e = load_entry(bundle / "fish" / "fish-sturgeon.md")
+    assert e.meta["description"] == "Sturgeon: the guide is inconsistent."
+    first = e.sections[""].splitlines()[0]
+    assert "not every species is kosher" in first
+    assert "The footnotes call it non-kosher." in first and first.endswith(FISH_CAVEAT)
+    assert "caviar" in e.sections[""]
+    assert "non-kosher" not in load_entry(bundle / "fish" / "fish-tuna.md").body
+
+
+def test_fish_background_column_writes_links(tmp_path):
+    from kb import gen_tables
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path, background={("fish-21", "2"): "getting-started"})
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    e = load_entry(bundle / "fish" / "fish-sturgeon.md")
+    assert e.links["Background"][0].name == "getting-started.md"
+    assert "Background" not in load_entry(bundle / "fish" / "fish-tuna.md").sections
+
+
+def test_gen_tables_then_link_rulings_links_every_fish_to_fish_global(tmp_path):
+    """`just gen-tables` runs link-rulings: once fish-global exists every FishSpecies entry links it."""
+    from kb import gen_tables, link_rulings
+    from kb.entries import load_entry
+
+    data, bundle = _tmp_data(tmp_path)
+    (bundle / "rulings" / "fish-global.md").write_text(
+        "---\ntype: Ruling\ntitle: \"Fish, worldwide\"\ndescription: x\n---\nS.\n\n## Applies to\n\n"
+        "- [Global](../territories/global.md)\n- [Fish](../categories/fish.md)\n", encoding="utf-8")
+    gen_tables.write_tables(data, ROOT / "source", bundle)
+    link_rulings.link_all(bundle)
+    for f in (bundle / "fish").glob("fish-*.md"):
+        e = load_entry(f)
+        assert [p.name for p in e.links["Broader ruling"]] == ["fish-global.md"], f.name
+        assert e.sections["Broader ruling"].splitlines()[0] == "- [Fish, worldwide](../rulings/fish-global.md)"

@@ -14,7 +14,7 @@ English summaries come from `tools/data/table-summaries.tsv`; nothing under `## 
 
 Where the guide's prose rules on a category and territory that a table row already made, the prose sentences
 are listed in `tools/data/table-extra-lines.tsv` (stem, page, text) and appended under `## Ruling` after the
-table cells, so one ruling holds both; the entry then cites every page it quotes. The `background` column of
+table cells, so one ruling (or FishSpecies entry) holds both; the entry then cites every page it quotes. The `background` column of
 `table-map.tsv` names guide sections (stems under `bundle/guides/`) linked under `## Background`.
 When a row is shared by several rulings but their prose lines differ, `tools/data/table-extra-summaries.tsv`
 (stem, description, summary, aka) gives one ruling its own description (replacing the row's), a summary
@@ -323,16 +323,22 @@ def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str
         f"- [{cat_title}](../categories/{p.category}.md)",
         "",
     ]
-    if p.background:
-        lines += ["## Background", ""]
-        for stem in p.background:
-            path = bundle / "guides" / f"{stem}.md"
-            if not path.exists():
-                raise ValueError(f"{p.stem}: background guide section {stem} does not exist")
-            lines.append(f"- [{load_entry(path).meta['title']}](../guides/{stem}.md)")
-        lines.append("")
+    lines += _background(p, bundle)
     lines.append(f"{FOOT}: כשרות בחו״ל, עמ׳ {_pages_text(p.pages)}.")
     return "\n".join(lines) + "\n"
+
+
+def _background(p: Planned, bundle: Path) -> list[str]:
+    """The `## Background` section linking the entry's guide sections; none when it has none."""
+    if not p.background:
+        return []
+    lines = ["## Background", ""]
+    for stem in p.background:
+        path = bundle / "guides" / f"{stem}.md"
+        if not path.exists():
+            raise ValueError(f"{p.stem}: background guide section {stem} does not exist")
+        lines.append(f"- [{load_entry(path).meta['title']}](../guides/{stem}.md)")
+    return lines + [""]
 
 
 def _names(cell: str) -> list[str]:
@@ -343,14 +349,14 @@ def fish_title(p: Planned) -> str:
     return ", ".join(_names(p.parts[0].cells[1]))
 
 
-def render_fish(p: Planned, summaries: dict, digest: str) -> str:
+def render_fish(p: Planned, summaries: dict, digest: str, bundle: Path) -> str:
     cells = p.parts[0].cells
     he, en, es = cells[0], cells[1], cells[2]
     description, summary, aka, title = _texts(p, summaries)
     title = title or fish_title(p)
     extra_es = [n for part in p.parts[1:] for c in part.cells for n in _names(c)]
     also = _dedupe([*_names(he), title, *aka, *_names(en), *_names(es), *extra_es])
-    lines = _front(title, description, ["fish", "kosher-fish"], p.page, digest, {"type": "FishSpecies"})
+    lines = _front(title, description, ["fish", "kosher-fish"], p.pages, digest, {"type": "FishSpecies"})
     lines += [
         f"English summary (not the ruling): {summary} {FISH_CAVEAT}",
         "",
@@ -364,7 +370,8 @@ def render_fish(p: Planned, summaries: dict, digest: str) -> str:
         "",
         "- [Fish](../categories/fish.md)",
         "",
-        f"{FOOT}: כשרות בחו״ל, עמ׳ {p.page}.",
+        *_background(p, bundle),
+        f"{FOOT}: כשרות בחו״ל, עמ׳ {_pages_text(p.pages)}.",
     ]
     return "\n".join(lines) + "\n"
 
@@ -402,15 +409,15 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     tables = read_tables(source / "guide.txt")
     plan = plan_rulings(_rows(data / "table-map.tsv"), tables, pages)
     for r in _rows(data / "table-extra-lines.tsv"):
-        if r["stem"] not in plan or plan[r["stem"]].kind != "Ruling":
-            raise ValueError(f"table-extra-lines: {r['stem']} is not a ruling made from a table")
+        if r["stem"] not in plan:
+            raise ValueError(f"table-extra-lines: {r['stem']} is not a ruling or fish entry made from a table")
         if not r["page"].isdigit() or int(r["page"]) not in pages:
             raise ValueError(f"table-extra-lines: {r['stem']}: bad page {r['page']}")
         plan[r["stem"]].extra.append((int(r["page"]), r["text"]))
     summaries = {(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}
     for r in _rows(data / "table-extra-summaries.tsv"):
-        if r["stem"] not in plan or plan[r["stem"]].kind != "Ruling":
-            raise ValueError(f"table-extra-summaries: {r['stem']} is not a ruling made from a table")
+        if r["stem"] not in plan:
+            raise ValueError(f"table-extra-summaries: {r['stem']} is not a ruling or fish entry made from a table")
         summaries[(r["stem"], 0)] = r
     for (table, row) in summaries:
         if row == 0:
@@ -422,7 +429,7 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     titles = {}
     for p in plan.values():
         if p.kind == "FishSpecies":
-            text, folder = render_fish(p, summaries, digest), "fish"
+            text, folder = render_fish(p, summaries, digest, bundle), "fish"
         else:
             for folder_, stem in (("categories", p.category), ("territories", p.territory)):
                 if not (bundle / folder_ / f"{stem}.md").exists():
