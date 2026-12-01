@@ -222,10 +222,13 @@ def build(data) -> BuiltGraph:
 
 
 _PLAIN = re.compile(r"[A-Za-z][A-Za-z0-9 .'()-]*")
+# Plain words YAML (1.1, as PyYAML reads it) turns into a boolean or null; they must be quoted.
+_YAML_WORDS = {"y", "n", "yes", "no", "on", "off", "true", "false", "null"}
 
 
 def _q(s: str) -> str:
-    return s if _PLAIN.fullmatch(s) and not s.endswith(" ") else json.dumps(s, ensure_ascii=False)
+    plain = _PLAIN.fullmatch(s) and not s.endswith(" ") and s.lower() not in _YAML_WORDS
+    return s if plain else json.dumps(s, ensure_ascii=False)
 
 
 def _flow(source: dict) -> str:

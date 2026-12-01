@@ -8,7 +8,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from kb.entries import load_entry
+from kb.entries import is_hidden, load_entry
 
 _H1 = re.compile(r"^# (.+?)\s*$", re.M)
 
@@ -27,6 +27,8 @@ def render(bundle) -> str:
     folders: dict[str, list[tuple[str, str]]] = {}
     types: Counter = Counter()
     for p in sorted(bundle.rglob("*.md")):
+        if is_hidden(p, bundle):
+            continue
         kind, title = _describe(p)
         rel = p.parent.relative_to(bundle).as_posix()
         folders.setdefault("(root)" if rel == "." else rel, []).append((p.name, title))

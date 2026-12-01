@@ -6,7 +6,7 @@ import sys
 from collections import deque
 from pathlib import Path
 
-from kb.entries import entry_files, load_entry
+from kb.entries import entry_files, is_hidden, load_entry
 
 
 class CycleError(ValueError):
@@ -129,7 +129,7 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
     root = Path(root)
     errors: list[str] = []
     for p in sorted(root.rglob("*")):
-        if p.is_file() and not p.name.startswith(".") and not FILENAME.fullmatch(p.name):
+        if p.is_file() and not is_hidden(p, root) and not FILENAME.fullmatch(p.name):
             errors.append(f"{p.relative_to(root)}: file name must match {FILENAME.pattern}")
     entries = []
     for p in entry_files(root):

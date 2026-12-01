@@ -61,21 +61,26 @@ _FISH_PAGES = (21, 22)
 
 def _split_gap(page, table) -> float:
     """x of the widest text-free gap inside the table's rightmost column (all rows)."""
-    x0, x1 = table.rows[1].cells[-1][0], table.rows[1].cells[-1][2]
+    # A row whose last cell is missing (None) is skipped; the reference column comes from a complete row.
+    lasts = [row.cells[-1] for row in table.rows if row.cells[-1] is not None]
+    ref = next((r.cells[-1] for r in table.rows[1:] if r.cells[-1] is not None), None)
+    if ref is None:
+        raise ValueError("no complete row to find the Hebrew and English name columns from")
+    x0, x1 = ref[0], ref[2]
     covered = [False] * (int(x1) + 2)
-    for row in table.rows:
-        for w in page.get_text("words", clip=pymupdf.Rect(row.cells[-1])):
-            for x in range(int(w[0]), int(w[2]) + 1):
+    for cell in lasts:
+        for w in page.get_text("words", clip=pymupdf.Rect(cell)):
+            for x in range(int(w[0]), min(int(w[2]) + 1, len(covered))):
                 covered[x] = True
     runs, start = [], None
-    first = next(x for x in range(int(x0), int(x1)) if covered[x])  # skip the left margin
+    first = next((x for x in range(int(x0), int(x1)) if covered[x]), int(x1))  # skip the left margin
     for x in range(first, int(x1)):
         if not covered[x] and start is None:
             start = x
         if covered[x] and start is not None:
             runs.append((x - start, start, x))
             start = None
-    width, a, b = max(runs)
+    width, a, b = max(runs, default=(0, 0, 0))
     if width < 8:
         raise ValueError("no clear gap between the Hebrew and English name columns")
     return (a + b) / 2

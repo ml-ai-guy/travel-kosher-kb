@@ -140,7 +140,7 @@ class Planned:
 
     @property
     def pages(self) -> list[int]:
-        return sorted({self.page, *(n for n, _ in self.extra)})
+        return sorted({*(part.page for part in self.parts), *(n for n, _ in self.extra)})
 
 
 def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planned]:
@@ -164,6 +164,8 @@ def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planne
             raise ValueError(f"table-map: {table} row {n}: page {r['page']}, table is on page {t['page']}")
         if kind == "skip":
             continue
+        if r.get("footnotes") and pages is None:
+            raise ValueError(f"table-map: {table} row {n} cites footnotes but no guide pages were given")
         notes = footnotes(pages, t["page"], r["footnotes"].split()) if r.get("footnotes") else []
         part = Part(table, n, t["rows"][n - 1], t["header"], t["page"], notes)
         if kind in ("fish", "fish-more"):
@@ -210,7 +212,10 @@ def _ruling_lines(p: Planned) -> list[str]:
                 lines += [f"- {part.header[i]}", f"  - {cell}"]
             else:
                 lines.append(f"- {cell}")
-        blocks.append(lines)
+        if lines:
+            blocks.append(lines)
+    if not blocks:
+        raise ValueError(f"{p.stem}: every table cell is empty")
     out = []
     for b in blocks:
         out += b + [""]
@@ -237,11 +242,23 @@ def _pages_text(pages: list[int]) -> str:
     return ", ".join(str(r[0]) if len(r) == 1 else f"{r[0]}–{r[-1]}" for r in runs)
 
 
+def _aka_names(line: str, title: str) -> list[str]:
+    """Split a node's 'Also known as' line (Hebrew name, title, aliases; see gen_graph.render). The Hebrew
+    name and the title may hold commas ("כלי חרס, חרסינה ופורצלן", "Earthenware, china and porcelain"), so
+    they are cut out by position rather than split."""
+    at = line.find(", " + title)
+    end = at + 2 + len(title)
+    if at < 0 or (end < len(line) and not line.startswith(", ", end)):
+        return [x.strip() for x in line.split(",")]
+    rest = [x.strip() for x in line[end:].split(",") if x.strip()]
+    return [line[:at].strip(), title, *rest]
+
+
 def _node(root: Path, folder: str, stem: str) -> tuple[str, str, list[str], list[str]]:
     """(title, Hebrew name, aliases, broader stems) of a territory or category entry."""
     e = load_entry(root / folder / f"{stem}.md")
     aka = re.search(r"^Also known as: (.*)$", e.sections[""], re.M)
-    names = [x.strip() for x in aka.group(1).split(",")] if aka else []
+    names = _aka_names(aka.group(1), e.meta["title"]) if aka else []
     heading = "Broader category" if folder == "categories" else "Broader territory"
     return e.meta["title"], (names[0] if names else ""), names, [x.stem for x in e.links.get(heading, [])]
 
@@ -394,7 +411,7 @@ def write_index(folder: Path, heading: str) -> None:
     for f in entry_files(folder):
         meta = load_entry(f).meta
         title, description = meta["title"], meta["description"]
-        items.append((title.casefold(), f.stem, f"* [{title}]({f.name}) - {description}"))
+        items.append((title.casefold(), f.stem, f"* [{title}]({f.relative_to(folder).as_posix()}) - {description}"))
     lines = [f"# {heading}", "", *(x[2] for x in sorted(items))]
     (folder / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -422,6 +439,8 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
     for folder in FOLDERS.values():
         (bundle / folder).mkdir(parents=True, exist_ok=True)
     titles = {}
+    # Render and validate every entry before writing any, so an error leaves the bundle untouched.
+    pending: list[tuple[Path, str]] = []
     for p in plan.values():
         if p.kind == "FishSpecies":
             text = render_fish(p, summaries, digest, bundle)
@@ -438,6 +457,8 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
         if (folder, title) in titles:
             raise ValueError(f"{p.stem}: title {title!r} also used by {titles[(folder, title)]}")
         titles[(folder, title)] = p.stem
+        pending.append((target, text))
+    for target, text in pending:
         target.write_text(text, encoding="utf-8")
     for folder in FOLDERS.values():
         for f in entry_files(bundle / folder):

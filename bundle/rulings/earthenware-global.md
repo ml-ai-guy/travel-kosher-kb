@@ -12,7 +12,7 @@ territory: global
 ---
 English summary (not the ruling): Earthenware, china and porcelain used for hot food cannot be kashered by boiling (hagalah), and glazed earthenware counts as earthenware; for earthenware that held cold food for a few days, some are lenient with hagalah. In practice earthenware cannot be kashered.
 
-Also known as: כלי חרס, Earthenware, china and porcelain, חרסינה ופורצלן, Earthenware, china and porcelain, חרס, חרסינה, פורצלן, ceramic, porcelain, china, céramique, cerámica, Porzellan, hagalah
+Also known as: כלי חרס, חרסינה ופורצלן, Earthenware, china and porcelain, חרס, חרסינה, פורצלן, ceramic, porcelain, china, céramique, cerámica, Porzellan, hagalah
 
 ## Ruling
 

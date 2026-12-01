@@ -79,9 +79,15 @@ def load_entry(path) -> Entry:
     return parse_entry(Path(path).read_text(encoding="utf-8"), path)
 
 
+def is_hidden(path, root) -> bool:
+    """True when the file or any folder between root and it starts with '.' (".DS_Store", "._x.md", ".obsidian/")."""
+    return any(part.startswith(".") for part in Path(path).relative_to(root).parts)
+
+
 def entry_files(root) -> list[Path]:
-    """Every entry file under root, sorted: the Markdown files other than the folder indexes."""
-    return [p for p in sorted(Path(root).rglob("*.md")) if p.name != "index.md"]
+    """Every entry file under root, sorted: the Markdown files other than the folder indexes and hidden files."""
+    root = Path(root)
+    return [p for p in sorted(root.rglob("*.md")) if p.name != "index.md" and not is_hidden(p, root)]
 
 
 def load_bundle(root) -> list[Entry]:
