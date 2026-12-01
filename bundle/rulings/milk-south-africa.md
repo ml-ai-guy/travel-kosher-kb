@@ -24,4 +24,12 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 - [South Africa](../territories/south-africa.md)
 - [Milk](../categories/milk.md)
 
+## Broader ruling
+
+- [Milk in Africa](milk-africa.md)
+
+## Background
+
+- [Milk abroad: chalav yisrael and chalav stam](../guides/guide-dairy-milk.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 11.

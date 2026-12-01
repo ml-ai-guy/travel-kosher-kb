@@ -24,4 +24,8 @@ Also known as: חלב, Milk, חלב סתם, חלב נוכרי, חלב ישראל
 - [Central and South America](../territories/central-and-south-america.md)
 - [Milk](../categories/milk.md)
 
+## Background
+
+- [Milk abroad: chalav yisrael and chalav stam](../guides/guide-dairy-milk.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 11.

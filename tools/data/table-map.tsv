@@ -22,16 +22,16 @@ bread	20	row	bread	croatia		10		guide-bread-ingredients
 bread	21	row	bread	russia		10		guide-bread-ingredients
 bread	22	row	bread	switzerland		10		guide-bread-ingredients
 bread	23	row	bread	turkey		10		guide-bread-ingredients
-milk	1	row	milk	eu		11		
-milk	2	row	milk	eastern-europe		11		
-milk	3	row	milk	former-ussr-europe		11		
-milk	4	row	milk	russia-and-cis		11		
-milk	5	row	milk	united-states canada		11		
-milk	6	row	milk	mexico central-and-south-america		11		
-milk	7	row	milk	south-africa		11		
-milk	8	row	milk	india		11		
-milk	9	row	milk	far-east		11		
-milk	10	row	milk	australia new-zealand papua-new-guinea		11		
+milk	1	row	milk	eu		11		guide-dairy-milk
+milk	2	row	milk	eastern-europe		11		guide-dairy-milk
+milk	3	row	milk	former-ussr-europe		11		guide-dairy-milk
+milk	4	row	milk	russia-and-cis		11		guide-dairy-milk
+milk	5	row	milk	united-states canada		11		guide-dairy-milk
+milk	6	row	milk	mexico central-and-south-america		11		guide-dairy-milk
+milk	7	row	milk	south-africa		11		guide-dairy-milk
+milk	8	row	milk	india		11		guide-dairy-milk
+milk	9	row	milk	far-east		11		guide-dairy-milk
+milk	10	row	milk	australia new-zealand papua-new-guinea		11		guide-dairy-milk
 alcohol-kosher	1	row	whisky			18		
 alcohol-kosher	2	row	bourbon			18		
 alcohol-kosher	3	row	tequila			18		

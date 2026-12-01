@@ -1,9 +1,12 @@
 # Guides
 
 * [Bishul nochri: why the guide explains it](guide-intro-bishul-nochri.md) - Why the guide's introduction expands on bishul nochri (food cooked by a non-Jew): most Israelis rarely meet the problem, and its principles underlie later details.
+* [Butter: how it is made and why it may be permitted](guide-dairy-butter.md) - How butter is made without an added curdling agent, and the authorities' reasons for treating butter of non-Jews like milk rather than cheese, especially pasteurised butter.
+* [Cheese: the prohibition of cheese of non-Jews](guide-dairy-cheese.md) - Background to the cheese rulings: the two questions (cheese of non-Jews and ingredients), the history of animal rennet, how hard and soft cheeses are made, and the authorities' debate on soft cheeses.
 * [Getting organised before the trip](guide-intro-organising.md) - Practical advice on planning kashrut before travelling: the kind of trip and lodging, kosher meals on the way, utensils to kasher or bring, and contacting the local community for a kashrut list.
 * [Getting started](getting-started.md) - Replace this example with your first document.
 * [How to keep kosher abroad](guide-intro-keeping-kosher-abroad.md) - Introduction to the food-kashrut part of the guide by Rabbi Oren Duvdevani: why kashrut abroad is hard for Israelis, the questions it raises, and a diagram of the topics involved.
 * [Kashrut on flights and at airports](guide-flights-airports.md) - Introduction to the flights chapter: plan ahead for long flights and stopovers, remember that not every airport shop or duty-free product in Israel is kosher, and bring kosher snacks when flying with small children.
+* [Milk abroad: chalav yisrael and chalav stam](guide-dairy-milk.md) - Why the sages forbade milk milked by a non-Jew, the lenient view that milk may be relied on where non-kosher milk is not mixed in or the state supervises it (chalav stam), the strict view, and the author's view that a family with children may rely on the lenient one.
 * [Preface to the guide](guide-intro-preface.md) - The Tzohar rabbis' preface to the second, expanded edition: why the guide was written, how it is laid out, whose rulings it follows, and the advice to consult one's own rabbi.
 * [Why the ingredients of bread matter](guide-bread-ingredients.md) - Background to the bread chapter: industrial bread uses ingredients that may be non-kosher, such as animal fat, greased tins, added milk, emulsifiers (E420–E475), raising agents and enzyme-based improvers with ascorbic acid (E300).

@@ -44,6 +44,9 @@
 * [Bread in the United Kingdom](bread-united-kingdom.md) - Bread in the United Kingdom (the guide says England): Kingsmill and Hovis under SKA or KLBD supervision; check the label, as not every loaf is kosher.
 * [Bread in Turkey](bread-turkey.md) - Bread in Turkey: plain bakery bread called sade ekmek, bought in small bakeries, not supermarket chains.
 * [Bread, worldwide](bread-global.md) - Bread baked by a non-Jew at home is forbidden while commercially baked bread (pat palter, including bread a host bakes specially for a guest) may be permitted, for the Rema even when Jewish bread is available and for most authorities only when it is not (or when a special kind such as gluten-free is needed), with no pat palter the Shulchan Aruch requires searching about a kilometre and the Rema permits home bread, best with a Jew lighting the oven, which must be kosher, and every permission holds only after checking with an expert or local rabbi that the ingredients are kosher and whether the bread is dairy, emulsifiers or humectants E470a–E495 or ethylic alcohol on the label indicating it is forbidden unless supervised.
+* [Butter in Europe](butter-europe.md) - In Europe 'butter spread' (about 80% butter, the rest sunflower or canola oil) is not butter and needs a hechsher; only pure butter is permitted.
+* [Butter, worldwide](butter-global.md) - Pasteurised and soured butter may be eaten without supervision, even by those strict about chalav yisrael, only if it has no additive other than salt; butter with additives such as herbs is forbidden.
+* [Cheese, worldwide](cheese-global.md) - Cheese made by a non-Jew is rabbinically forbidden, so a cheese is kosher only when made from kosher milk of a kosher animal, a Jew put in the curdling agent (or at least watched), and its other ingredients are kosher; both the prohibition and the ingredients must be checked.
 * [Dishwasher, worldwide](dishwasher-global.md) - A dishwasher is kashered by running its fullest, hottest programme with plenty of detergent, filters cleaned first.
 * [Earthenware, china and porcelain, worldwide](earthenware-global.md) - Earthenware, china and porcelain used hot cannot be kashered by boiling, glazed ware included; in practice earthenware cannot be kashered.
 * [Electric kettle, worldwide](electric-kettle-global.md) - An electric kettle strictly needs no kashering, being used only for water; some kasher it by boiling water in it.
@@ -54,19 +57,23 @@
 * [Gas hob, worldwide](gas-hob-global.md) - A gas hob strictly needs no kashering, since people cook meat and dairy on it at home too; one may wrap it in aluminium foil.
 * [Gin, worldwide](gin-global.md) - Gin is on the guide's list of drinks kosher without supervision.
 * [Glassware, worldwide](glassware-global.md) - Glassware: per the Shulchan Aruch washing is enough; in practice one may rely on the lenient views and use it without kashering, and Pyrex can be kashered by boiling.
+* [Hard cheese, worldwide](hard-cheese-global.md) - Every hard or semi-hard cheese made with any curdling agent, animal or vegetable (including processed cheese, halloumi, mozzarella and salted cheeses), is rabbinically forbidden unless made under certified kosher supervision, even when all its ingredients are known to be kosher and even for authorities who permit milk of non-Jews.
 * [Liqueur, worldwide](liqueur-global.md) - Liqueur is on the guide's list of drinks that need kosher supervision.
 * [Metal cutlery, worldwide](cutlery-global.md) - Metal cutlery is kashered by boiling (hagalah).
 * [Metal utensils, worldwide](metal-utensils-global.md) - Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).
 * [Microwave, worldwide](microwave-global.md) - A microwave is kashered by steaming it with water in a disposable cup and pouring boiling water over the glass plate.
+* [Milk in Africa](milk-africa.md) - In African countries, except South Africa, the author holds that one may not drink milk that is not chalav yisrael.
 * [Milk in Australia](milk-australia.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
 * [Milk in Canada](milk-canada.md) - Milk without supervision in the United States and Canada: all liquid and UHT milk products without additives.
 * [Milk in Central and South America](milk-central-and-south-america.md) - Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives.
+* [Milk in China](milk-china.md) - In China the author holds that one may not drink milk that is not chalav yisrael.
 * [Milk in Eastern Europe](milk-eastern-europe.md) - Milk without supervision in Eastern Europe, except the former Soviet states: all liquid milk products without additives.
 * [Milk in India](milk-india.md) - Milk without supervision in India: only imported UHT milk, from Australia, New Zealand, Europe or the United States and Canada.
 * [Milk in Mexico](milk-mexico.md) - Milk without supervision in Mexico and Central and South America: all liquid and UHT milk products without additives.
 * [Milk in New Zealand](milk-new-zealand.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
 * [Milk in Papua New Guinea](milk-papua-new-guinea.md) - Milk without supervision in Australia, New Zealand and Papua: all liquid and UHT milk products without additives.
 * [Milk in South Africa](milk-south-africa.md) - Milk without supervision in South Africa: all liquid and UHT milk products without additives.
+* [Milk in the Arab countries](milk-arab-countries.md) - In the Arab countries, Turkey not among them, the author holds that one may not drink milk that is not chalav yisrael.
 * [Milk in the European former Soviet states](milk-former-ussr-europe.md) - Milk without supervision in the European former Soviet states: only UHT milk imported from Europe.
 * [Milk in the European Union](milk-eu.md) - Milk without supervision in the European Union: all liquid and UHT milk products without additives.
 * [Milk in the Far East](milk-far-east.md) - Milk without supervision in the Far East: only liquid and UHT milk products without additives imported from Europe, Australia or New Zealand.
@@ -77,8 +84,10 @@
 * [Plastic utensils, worldwide](plastic-utensils-global.md) - Plastic utensils may be kashered by boiling, provided they have no cracks.
 * [Rum, worldwide](rum-global.md) - Rum is on the guide's list of drinks kosher without supervision.
 * [Sink, worldwide](sink-global.md) - A sink is kashered by pouring boiling water over it, even an earthenware sink; Ashkenazim do it three times.
+* [Soft cheese, worldwide](soft-cheese-global.md) - Some authorities permit soft cheeses in time of need, but only after checking that the cheese has no other forbidden ingredients, since almost every soft cheese needs stabilisers that are not always kosher, so even Philadelphia, under OU supervision in most places, is not kosher everywhere.
 * [Tequila, worldwide](tequila-global.md) - Tequila made and bottled in Mexico only is on the guide's list of drinks kosher without supervision.
 * [Toaster, worldwide](toaster-global.md) - A toaster cannot be kashered.
 * [Utensils with handles, worldwide](utensils-with-handles-global.md) - Utensils with handles may be kashered when the handle is firmly attached with no crevice where food collects.
 * [Vodka, worldwide](vodka-global.md) - Vodka is on the guide's list of drinks that need kosher supervision.
 * [Whisky, worldwide](whisky-global.md) - Whisky made in England, Scotland, Ireland or Japan is on the guide's list of drinks kosher without supervision.
+* [Yogurt, worldwide](yogurt-global.md) - Yogurts are permitted depending on their ingredients.
