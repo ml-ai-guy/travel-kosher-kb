@@ -99,6 +99,16 @@ def governing(category, territory, rulings, cat_graph, terr_graph) -> tuple[list
     return _governing(category, territory, split_map, cat_graph, terr_graph)
 
 
+def broader_rulings(stem, category, territory, split_map, cat_graph, terr_graph) -> list[str]:
+    """The nearest rulings broader than `stem` (category in territory) on either graph."""
+    others = {s: ct for s, ct in split_map.items() if s != stem}
+    return _governing(category, territory, others, cat_graph, terr_graph)[0]
+
+
+# A FishSpecies entry's broader ruling is the ruling for fish worldwide.
+FISH = ("fish", "global")
+
+
 def _norm(path) -> str:
     return os.path.normpath(path)
 
@@ -173,6 +183,19 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
 
     ties: list[tuple[str, str, list[str]]] = []
     if not cyclic:
+        for e in entries:
+            stem, kind = e.path.stem, e.meta.get("type")
+            if kind == "Ruling" and stem in split_map:
+                c, t = split_map[stem]
+            elif kind == "FishSpecies" and FISH[0] in cats and FISH[1] in terrs:
+                c, t = FISH
+            else:
+                continue
+            want = broader_rulings(stem, c, t, split_map, cat_graph, terr_graph)
+            got = sorted(p.stem for p in e.links.get("Broader ruling", []))
+            if got != want:
+                errors.append(f"{name(e)}: 'Broader ruling' links {got} differ from the computed {want} "
+                              "(run just link-rulings)")
         has_child = {p for ps in terr_graph.parents.values() for p in ps}
         countries = sorted(terrs - has_child)
         for category in sorted(cats):

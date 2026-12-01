@@ -148,3 +148,17 @@ def test_sources_absent_or_not_a_list(make_entry):
     assert check_verbatim([e], {1: "x"}) == ([], [])
     e.meta["sources"] = "guide-2024"
     assert check_verbatim([e], {1: "x"}) == ([], [])
+
+
+def test_cell_after_leading_empty_cell_passes(make_entry):
+    ref = "| לחם לבן – כיכר לחם הדומה בצורתה ללחם הרגיל. | יש לוודא שהלחם לא חומם"
+    assert _errs(make_entry, "לחם לבן – כיכר לחם הדומה בצורתה ללחם הרגיל.", ref) == []
+
+
+def test_cell_before_trailing_empty_cell_passes(make_entry):
+    assert _errs(make_entry, "שם המדינה / האזור", "שם המדינה / האזור |") == []
+    assert _errs(make_entry, "פיתות", "ירדן | פיתות |") == []
+
+
+def test_part_of_cell_before_empty_cell_fails(make_entry):
+    assert _errs(make_entry, "המדינה / האזור", "שם המדינה / האזור |") != []

@@ -4,6 +4,7 @@ import pytest
 
 from conftest import write_ruling
 from kb.entries import load_bundle
+from kb.link_rulings import link_all
 from kb.graph import CycleError, Graph, check_graph, governing, main, split_ruling
 
 
@@ -86,6 +87,7 @@ def test_cycle_raises(fixture_bundle_with_cycle):
 def test_clean_bundle_has_no_errors_or_ties(fixture_bundle):
     write_ruling(fixture_bundle, "milk-eu", "milk", "eu")
     write_ruling(fixture_bundle, "milk-global", "milk", "global")
+    link_all(fixture_bundle)
     assert check_graph(fixture_bundle) == ([], [])
 
 

@@ -1,0 +1,33 @@
+---
+type: Ruling
+title: "Oven, worldwide"
+description: "What the guide's kashering tables say about kashering this item: oven."
+tags: [oven, global, kitchen-kashering, kashering]
+status: draft
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+sources:
+  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 30", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
+category: oven
+territory: global
+---
+English summary (not the ruling): An oven is kashered by heating it at maximum temperature for half an hour, after making sure it is clean; a pyrolytic oven should run its pyrolytic programme.
+
+Also known as: תנור אפייה, Oven, תנור פירוליטי, pyrolytic oven, four, horno, Backofen
+
+## Ruling
+
+- הכלי / הציוד
+  - תנור אפייה
+- איך מכשירים
+  - חימום התנור לחום מקסימלי למשך מחצית השעה78
+- הערות
+  - יש להקפיד שהתנור נקי ללא שאריות מאכל. בתנור פירוליטי יש להפעיל את התוכנית הפירוליטית
+
+78 עיינו רמ"א לשו"ע יו"ד קח, א; ערוך השולחן יו"ד צב, נה; שו"ע או"ח תנא, יד.[^guide-2024]
+
+## Applies to
+
+- [Global](../territories/global.md)
+- [Oven](../categories/oven.md)
+
+[^guide-2024]: כשרות בחו״ל, עמ׳ 30.

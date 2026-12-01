@@ -72,6 +72,15 @@ gen-graph:
 group-membership:
     cd tools && uv run python -m kb.gen_graph .. --membership
 
+# Regenerate the table rulings (bundle/rulings) and fish entries (bundle/fish) from source/guide.txt and tools/data/table-map.tsv.
+gen-tables:
+    cd tools && uv run python -m kb.gen_tables ..
+    just link-rulings
+
+# Rewrite the '## Broader ruling' section of every ruling and fish entry from the two graphs.
+link-rulings:
+    cd tools && uv run python -m kb.link_rulings ..
+
 # Check territory/category graphs and rulings; writes eval/ties.md.
 check-graph:
     cd tools && uv run python -m kb.graph ..

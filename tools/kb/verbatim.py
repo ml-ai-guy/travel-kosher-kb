@@ -18,6 +18,8 @@ _BULLET = re.compile(r"^\s*[-*•]\s+")
 _HEBREW = re.compile("[א-ת]")
 _END_PUNCT = ".?!:"
 _CELL = " | "
+# A row that starts or ends with an empty cell is written "| x | y" or "x | y |".
+_LEAD, _TRAIL = "| ", " |"
 
 
 def _source_ids(entry: Entry) -> list[str]:
@@ -36,18 +38,28 @@ def _boundary_match(line: str, ref: str) -> bool:
     i = ref.find(line)
     while i != -1:
         j = i + len(line)
-        starts = i == 0 or ref[:i].endswith(_CELL) or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT)
-        ends = j == len(ref) or ref[j:].startswith(_CELL) or ref[j - 1] in _END_PUNCT
+        starts = (i == 0 or ref[:i].endswith(_CELL) or ref[:i] == _LEAD
+                  or (ref[i - 1] == " " and i > 1 and ref[i - 2] in _END_PUNCT))
+        ends = j == len(ref) or ref[j:].startswith(_CELL) or ref[j:] == _TRAIL or ref[j - 1] in _END_PUNCT
         if starts and ends:
             return True
         i = ref.find(line, i + 1)
     return False
 
 
+def _cells(ref: str) -> list[str]:
+    cells = ref.split(_CELL)
+    if cells[0].startswith(_LEAD):
+        cells[0] = cells[0][len(_LEAD):]
+    if cells[-1].endswith(_TRAIL):
+        cells[-1] = cells[-1][: -len(_TRAIL)]
+    return cells
+
+
 def _in_reference(line: str, ref_lines: list[str]) -> bool:
     if len(tokens(line)) < 3:
         # A short fragment must be a whole line or cell; only a punctuated one may be a whole sentence.
-        if any(line == r or line in r.split(_CELL) for r in ref_lines):
+        if any(line == r or line in _cells(r) for r in ref_lines):
             return True
         if line[-1] not in _END_PUNCT:
             return False

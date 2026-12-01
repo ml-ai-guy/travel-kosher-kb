@@ -1,0 +1,31 @@
+---
+type: Ruling
+title: Bread in Norway
+description: Which bread the guide's bread table lists as kosher in Norway.
+tags: [bread, norway, pat-akum]
+status: draft
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+sources:
+  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 10", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
+category: bread
+territory: norway
+---
+English summary (not the ruling): In Norway the guide lists Molde bakeri, Martin Nordby, Brennåsen, bakehuset and Kristiana Brød bread, to be checked for dairy, and names several loaves that are not kosher.
+
+Also known as: לחם, Bread, פת עכו"ם, פת נוכרי, פת פלטר, פת בעל הבית, פת ישראל, לחמניות, pat akum, pas akum, pat palter, pas palter, pat yisrael, bread rolls, pain, pan, Brot, נורווגיה, Norway, Kingdom of Norway, Molde bakeri, Martin Nordby, Brennåsen, bakehuset, Kristiana Brød, Møllhausen, Krististølsbrød, Bakerns Ferske Gourmetloff, Molde Bakeri Bynes Beste Grovbrød
+
+## Ruling
+
+- המדינה
+  - נורווגיה
+- הלחם הכשר
+  - Molde bakeri, Martin Nordby, Brennåsen, bakehuset, Kristiana Brød
+- הערות
+  - יש לבדוק שהלחמים אינם חלביים. הסוגים הבאים אינם כשרים: Møllhausen, Krististølsbrød, Bakerns Ferske Gourmetloff, Molde Bakeri Bynes Beste Grovbrød.[^guide-2024]
+
+## Applies to
+
+- [Norway](../territories/norway.md)
+- [Bread](../categories/bread.md)
+
+[^guide-2024]: כשרות בחו״ל, עמ׳ 10.

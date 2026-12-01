@@ -333,3 +333,24 @@ Decisions the guide does not state outright (please confirm or correct):
 - **England and Scotland** are not ISO 3166-1 countries. The guide's "אנגליה" (bread, whisky) and "סקוטלנד" (whisky, smoked salmon) are aliases of `united-kingdom`.
 
 Hebrew names: countries from CLDR (Babel `Locale("he")`), without CLDR's trailing parenthetical (so "הונג קונג", "מקאו", "מיאנמר", with "בורמה" as an alias), and with the guide's own spellings added as aliases where they differ (תורכיה, גיאורגיה, צ'כיה, שוויץ, שבדיה, צ'ילה, ג'מייקה, פורטו-ריקו, אנגליה, סקוטלנד, פפואה). Group names are the guide's words on the page given. Continents and global use the CLDR names (אסיה, צפון אמריקה, אוקיאניה, העולם); the guide does not name Asia, North America or Oceania. Africa, Europe and South America use the guide's words, which match CLDR.
+
+## Table place names
+
+How each place named in the bread (p10), milk (p11) and alcohol-summary (p18) tables became territory stems (`tools/data/table-map.tsv`). A single country named plainly (איטליה → `italy`, הודו → `india` …) is not listed. A row naming several places gives one ruling per place, each with the row's whole text.
+
+- p10 "אנגליה" → `united-kingdom` (England is not an ISO 3166-1 country; "אנגליה" is an alias of the United Kingdom).
+- p10 "גרמניה ואוסטריה" → `germany` and `austria`, same text.
+- p10 "דרום ומרכז אמריקה" → the group `central-and-south-america`.
+- p10 "צ'כיה" → `czechia`; "תורכיה" → `turkey`; "גיאורגיה" → `georgia`.
+- p10 Georgia's second row (empty place cell, "לחם לבן …") and Czechia's second and third rows (Dr Schär, Wasa) are continuations: they join `bread-georgia` and `bread-czechia`.
+- p11 "מדינות האיחוד האירופי" → `eu`; "מדינות מזרח אירופה (מלבד מדינות שהיו שייכות לברית המועצות)" → `eastern-europe` (the exception is carried by `milk-former-ussr-europe`); "מדינות אירופאיות שהיו שייכות לברית המועצות" → `former-ussr-europe`; "רוסיה ומדינות חבר העמים" → `russia-and-cis`; "ארצות המזרח" → `far-east`.
+- p11 "ארצות הברית וקנדה" → `united-states` and `canada`.
+- p11 "מקסיקו, מרכז ודרום אמריקה" → `mexico` and `central-and-south-america`.
+- p11 "אוסטרליה, ניו זילנד ופפואה" → `australia`, `new-zealand` and `papua-new-guinea` ("פפואה" read as Papua New Guinea).
+- p18 "בירה נקייה ללא תוספות (אירופה, ארצות הברית, קנדה, אמריקה הלטינית, דרום אפריקה, רוסיה, אוסטרליה, ניו זילנד ופפואה, תורכיה)" → `europe` (the continent), `united-states`, `canada`, `latin-america`, `south-africa`, `russia` (the country, not the CIS group), `australia`, `new-zealand`, `papua-new-guinea`, `turkey`.
+- p18 "בירה מיובאת בהודו, סין, ארצות המזרח, יפן, אפריקה ומדינות ערב" → `india`, `china`, `far-east`, `japan`, `africa` (the continent), `arab-countries`. The Arab countries of Africa get two equal rulings with the same text (listed in `eval/ties.md`).
+- p18 "ויסקי (תוצרת: אנגליה, סקוטלנד, אירלנד, יפן)" and "טקילה (מיוצרת ומבוקבקת במקסיקו בלבד)": the places say where the drink is made, not where the traveller is, so these are `whisky-global` and `tequila-global` and the places stay in the ruling text. **Please confirm.**
+- p18 items with no place, and the whole "חייב השגחה" list, are `<drink>-global`; "בירות עם תוספות וטעמים" is `beer-global`.
+- p29–30 kashering tables have no place: one `<utensil>-global` ruling per row. Glass and earthenware appear in both p29 tables ("סוג הכלי" and "הכלי / הציוד"); each has one ruling holding both rows.
+
+Fish stems (`fish-<first English name>`), pp21–23: the p22 anchovy row's wrapped Spanish line "anchoa europea o aladroque" is part of `fish-anchovy`; the p23 sliver `53 | | |` is skipped. Stems keep the printed English: `fish-sea-crap` ("Sea crap", presumably sea carp), `fish-code-fish` ("Code fish", presumably cod), `fish-victoria-pereche`; "Green mackerel Blue mackerel Golden mackerel" (one cell, no separator) → `fish-green-mackerel`; "Tilapia/ Cichlids" → `fish-tilapia-cichlids` (the p22 "Tilapia" row is `fish-tilapia`). **Question:** should the stems use the corrected spellings (`fish-sea-carp`, `fish-cod`) before merge, since names are permanent?

@@ -1,0 +1,66 @@
+table	row	summary	aka
+bread	1	In Italy the guide lists the bakery bread called panini, after checking that it has no struto (fat) and that the tins are not greased with margarine.	panini; struto
+bread	2	In England the guide lists Kingsmill and Hovis bread under SKA (the Sephardi Beth Din) and KLBD supervision; check the label, since not every loaf is kosher.	Kingsmill; Hovis; SKA; KLBD; England
+bread	3	In Georgia the guide lists shotis puri (also called lavash), baked in a dedicated tandoor-style oven, which can easily be made pat yisrael by lighting its fire.	shotis puri; lavash; pat yisrael
+bread	4	It also lists the plain white loaf, provided it was not reheated in the guest house's or hotel's oven and was not baked by the hosts themselves.	white bread
+bread	5	In Germany and Austria the guide lists Bauern Brot and the rolls called Wasser Brotchen.	Bauern Brot; Wasser Brotchen
+bread	6	In Central and South America the guide lists Bimbo bread, wholemeal only.	Bimbo
+bread	7	In India the guide lists chapati and naan, which may be dairy.	chapati; naan
+bread	8	In Greece the guide lists psomi, the large, brown, hard-crusted loaf sold in bakeries.	psomi
+bread	9	In Jordan the guide lists pitta bread.	pitta; pita
+bread	10	In Egypt the guide lists pitta bread.	pitta; pita
+bread	11	In Mexico the guide lists Bimbo bread, wholemeal only.	Bimbo
+bread	12	In Norway the guide lists Molde bakeri, Martin Nordby, Brennåsen, bakehuset and Kristiana Brød bread, to be checked for dairy, and names several loaves that are not kosher.	Molde bakeri; Martin Nordby; Brennåsen; bakehuset; Kristiana Brød; Møllhausen; Krististølsbrød; Bakerns Ferske Gourmetloff; Molde Bakeri Bynes Beste Grovbrød
+bread	13	In Spain the guide says there is no kosher bread in ordinary shops, because the bread contains animal fat.	
+bread	14	In Poland the guide says there is no kosher bread in ordinary shops, but kosher tortillas called poco loco (blessing hamotzi) are sold.	poco loco
+bread	15	In Portugal the guide says there is no kosher bread in ordinary shops, because the bread contains animal fat.	
+bread	16	In Czechia the guide lists all kinds of Meste macher bread (KG), all kinds of Dr Schär gluten-free bread, and only the listed kinds of Wasa crispbread.	Meste macher; KG
+bread	17		Dr Schär
+bread	18		Wasa; Knäckebrot Köstlich; Roggen dünn; Rustikal; Sesam; Vollkorn; Mjolk
+bread	19	In France the guide lists Baguette non moule and Baguette tradicional.	Baguette non moule; Baguette tradicional
+bread	20	In Croatia the guide lists Spar bread, found in the supermarket chains.	Spar
+bread	21	In Russia any Georgian bread is presumed kosher, on the instruction of the community rabbis.	Georgian bread
+bread	22	In Switzerland the guide lists Ruchbrot and halbweisbrot, found in the Migros and Coop chains.	Ruchbrot; halbweisbrot; migros; coop
+bread	23	In Turkey the guide lists the plain bakery bread called sade ekmek, to be bought in small bakeries rather than supermarket chains.	sade ekmek
+milk	1	In the European Union the guide allows all liquid and UHT milk products without additives, without supervision (chalav stam).	
+milk	2	In Eastern Europe, other than the states that belonged to the Soviet Union, the guide allows all liquid milk products without additives.	
+milk	3	In the European states that belonged to the Soviet Union the guide allows only UHT milk imported from Europe.	
+milk	4	In Russia and the CIS the guide allows only fresh and UHT milk.	
+milk	5	In the United States and Canada the guide allows all liquid and UHT milk products without additives.	
+milk	6	In Mexico and Central and South America the guide allows all liquid and UHT milk products without additives.	
+milk	7	In South Africa the guide allows all liquid and UHT milk products without additives.	
+milk	8	In India the guide allows only imported UHT milk (from Australia, New Zealand, Europe or the United States and Canada).	
+milk	9	In the Far East the guide allows all liquid and UHT milk products without additives that are imported from Europe, Australia or New Zealand.	
+milk	10	In Australia, New Zealand and Papua the guide allows all liquid and UHT milk products without additives.	
+alcohol-kosher	1	The guide lists whisky made in England, Scotland, Ireland or Japan as kosher without supervision.	scotch; Irish whiskey; Japanese whisky
+alcohol-kosher	2	The guide lists bourbon as kosher without supervision.	
+alcohol-kosher	3	The guide lists tequila made and bottled in Mexico only as kosher without supervision.	Hecho en Mexico
+alcohol-kosher	4	The guide lists plain beer without additives as kosher without supervision in Europe, the United States, Canada, Latin America, South Africa, Russia, Australia, New Zealand and Papua, and Turkey.	plain beer
+alcohol-kosher	5	The guide lists imported beer as kosher without supervision in India, China, the Far East, Japan, Africa and the Arab countries.	imported beer
+alcohol-kosher	6	The guide lists rum as kosher without supervision.	
+alcohol-kosher	7	The guide lists gin as kosher without supervision.	
+alcohol-supervision	1	The guide lists liqueur as needing kosher supervision.	
+alcohol-supervision	2	The guide lists vodka as needing kosher supervision.	
+alcohol-supervision	3	The guide lists beer with additives and flavourings as needing kosher supervision.	flavoured beer
+alcohol-supervision	4	The guide lists ouzo and sirtaki as needing kosher supervision.	
+alcohol-supervision	5	The guide lists arak as needing kosher supervision.	
+alcohol-supervision	6	The guide lists brandy and cognac as needing kosher supervision.	
+alcohol-supervision	7	The guide lists aperitifs as needing kosher supervision.	
+kashering-types	1	Earthenware, china and porcelain used for hot food cannot be kashered by boiling (hagalah); for earthenware that held cold food for a few days, some are lenient with hagalah.	hagalah
+kashering-types	2	According to the Shulchan Aruch glassware needs only washing, and according to the Rema it cannot be kashered by boiling; many hold that heat-resistant glass such as Pyrex can be kashered, and one may rely on using glassware for cold food.	Shulchan Aruch; Rema; Pyrex
+kashering-types	3	Metal utensils are kashered by boiling (hagalah) or by heating until glowing (libun).	hagalah; libun
+kashering-types	4	The custom is to be lenient and kasher plastic utensils by boiling, provided they have no cracks.	hagalah
+kashering-types	5	Utensils with handles may be kashered when the handle is firmly attached and there is no crevice where food collects.	
+kashering-practice	1	In practice one may rely on the lenient opinions and use glassware without kashering; Pyrex can be kashered by boiling.	
+kashering-practice	2	In practice earthenware cannot be kashered.	
+kashering-practice	3	A toaster cannot be kashered.	
+kashering-practice	4	A sink is kashered by pouring boiling water over it (irui), and the custom is to be lenient even with an earthenware sink.	irui
+kashering-practice-30	1	Strictly a gas hob needs no kashering; one may be stringent and wrap it in aluminium foil.	aluminium foil
+kashering-practice-30	2	An electric or ceramic hob is treated like a gas hob, which strictly needs no kashering; some are stringent and pour boiling water over it where possible or run it at maximum heat.	
+kashering-practice-30	3	A dishwasher is kashered by running its fullest, hottest programme with a good amount of detergent, after checking that the filters are free of food.	
+kashering-practice-30	4	A microwave is kashered by heating water in a disposable cup until the cavity fills with steam, and by pouring boiling water over the glass plate.	
+kashering-practice-30	5	A frying pan would need heating until glowing (libun); the custom is not to kasher one, and it is better to bring one from home.	libun
+kashering-practice-30	6	Metal cutlery is kashered by boiling (hagalah).	hagalah
+kashering-practice-30	7	Strictly an electric kettle needs no kashering, since it is used only for water; some kasher it by boiling water in it.	
+kashering-practice-30	8	An oven is kashered by heating it at maximum temperature for half an hour, after making sure it is clean; a pyrolytic oven should run its pyrolytic programme.	
+kashering-practice-30	9	A baking tray cannot be kashered, but may be used after covering it on all sides with aluminium foil.	aluminium foil

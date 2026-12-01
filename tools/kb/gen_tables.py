@@ -1,0 +1,383 @@
+"""Generate Ruling entries from the guide's tables and one FishSpecies entry per row of the fish table.
+
+Tables are read from `source/guide.txt` (rows one per line, cells separated by ` | `, header first).
+`tools/data/table-map.tsv` says, for every row of every table, what it becomes:
+
+- kind `row`: a new ruling `<category>-<territory>` for each territory listed (`global` when none);
+- kind `more`: the row is added to the ruling(s) an earlier row already made (a continuation row, or the
+  same utensil in a second kashering table);
+- kind `fish`: a new FishSpecies entry `stem`; kind `fish-more`: added to that entry (a wrapped line);
+- kind `skip`: not a row of the table (an extraction sliver).
+
+Two rows giving one name without `more` is an error, and so is a table row missing from the map.
+English summaries come from `tools/data/table-summaries.tsv`; nothing under `## Ruling` is written by hand.
+"""
+
+import hashlib
+import re
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import yaml
+
+from kb.entries import load_entry
+from kb.extract import read_pages
+from kb.gen_graph import GENERATED, _dedupe, _flow, _guide_source, _q, _rows
+
+# name -> (page, header line, kind). A `pipe` table runs from its header over every following line holding
+# a cell separator; a `list` table runs from its header line to the next list header or the page number.
+TABLES = {
+    "bread": (10, "המדינה | הלחם הכשר | הערות", "pipe"),
+    "milk": (11, "שם המדינה / האזור |", "pipe"),
+    "alcohol-kosher": (18, "כשר ללא השגחה", "list"),
+    "alcohol-supervision": (18, "חייב השגחה", "list"),
+    "fish-21": (21, "שם הדג | שם באנגלית | שם בספרדית | הערות", "pipe"),
+    "fish-22": (22, "שם הדג | שם באנגלית | שם בספרדית | הערות", "pipe"),
+    "fish-23": (23, "שם הדג | שם באנגלית | שם בספרדית | הערות", "pipe"),
+    "kashering-types": (29, "סוג הכלי | האם ניתן להכשיר?", "pipe"),
+    "kashering-practice": (29, "הכלי / הציוד | דרך ההכשרה | הערות", "pipe"),
+    "kashering-practice-30": (30, "הכלי / הציוד | איך מכשירים | הערות", "pipe"),
+}
+# The milk table's header is one cell spanning both columns; it is not repeated over the cells.
+NO_HEADER = {"milk"}
+KINDS = {"row", "more", "fish", "fish-more", "skip"}
+# Extra tags per table.
+TABLE_TAGS = {
+    "bread": ["pat-akum"],
+    "milk": ["chalav-stam"],
+    "alcohol-kosher": ["kosher-without-supervision"],
+    "alcohol-supervision": ["needs-supervision"],
+    "kashering-types": ["kashering"],
+    "kashering-practice": ["kashering"],
+    "kashering-practice-30": ["kashering"],
+}
+DESCRIPTIONS = {
+    "bread": "Which bread the guide's bread table lists as kosher {where}.",
+    "milk": "Which milk the guide's milk table allows without supervision {where}.",
+    "alcohol-kosher": "{cat} on the guide's list of alcoholic drinks that are kosher without supervision{where2}.",
+    "alcohol-supervision": "{cat} on the guide's list of alcoholic drinks that need kosher supervision{where2}.",
+    "kashering-types": "What the guide's kashering tables say about kashering this item: {cat_l}.",
+    "kashering-practice": "What the guide's kashering tables say about kashering this item: {cat_l}.",
+    "kashering-practice-30": "What the guide's kashering tables say about kashering this item: {cat_l}.",
+}
+# Territory titles read after "in the".
+_THE = ("United ", "European ", "Far East", "Netherlands", "Philippines", "Czech ", "Dominican ",
+        "Central African", "Democratic ", "Republic ", "Bahamas", "Gambia", "Maldives", "Marshall ",
+        "Solomon ", "Comoros", "Palestinian ", "Falkland ", "Cayman ", "Russia and")
+FOOT = "[^guide-2024]"
+
+
+def split_cells(line: str) -> list[str]:
+    return [c.strip() for c in line.split("|")]
+
+
+def read_tables(guide: Path) -> dict[str, dict]:
+    """{table name: {page, header cells, rows (cell lists)}} from the reference text."""
+    pages = read_pages(guide)
+    out = {}
+    for name, (page, header, kind) in TABLES.items():
+        lines = [l.strip() for l in pages[page].splitlines()]
+        try:
+            at = lines.index(header)
+        except ValueError:
+            raise ValueError(f"table {name}: header not found on page {page}") from None
+        rows = []
+        for l in lines[at + 1:]:
+            if kind == "pipe":
+                if "|" not in l:
+                    break
+                rows.append(split_cells(l))
+            else:
+                if not l or l.isdigit() or any(l == h for p, h, k in TABLES.values() if p == page and k == "list"):
+                    break
+                rows.append([l])
+        header_cells = [] if name in NO_HEADER else split_cells(header) if kind == "pipe" else [header]
+        out[name] = {"page": page, "header": header_cells, "rows": rows, "kind": kind}
+    return out
+
+
+def footnotes(pages: dict[int, str], page: int, numbers: list[str]) -> list[str]:
+    lines = [l.strip() for l in pages[page].splitlines()]
+    out = []
+    for n in numbers:
+        found = [l for l in lines if l.startswith(f"{n} ") and "|" not in l]
+        if len(found) != 1:
+            raise ValueError(f"footnote {n} on page {page}: found {len(found)} lines")
+        out.append(found[0])
+    return out
+
+
+@dataclass
+class Part:
+    table: str
+    row: int
+    cells: list[str]
+    header: list[str]
+    page: int
+    notes: list[str] = field(default_factory=list)
+
+
+@dataclass
+class Planned:
+    stem: str
+    kind: str  # Ruling | FishSpecies
+    category: str
+    territory: str
+    table: str
+    parts: list[Part] = field(default_factory=list)
+
+    @property
+    def page(self) -> int:
+        return self.parts[0].page
+
+
+def plan_rulings(rows: list[dict], tables: dict, pages=None) -> dict[str, Planned]:
+    """Turn table-map rows into planned entries, in map order; raise on any gap or clash."""
+    seen = set()
+    plan: dict[str, Planned] = {}
+    for r in rows:
+        table, kind = r["table"], r["kind"]
+        if table not in tables:
+            raise ValueError(f"table-map: unknown table {table}")
+        if kind not in KINDS:
+            raise ValueError(f"table-map: {table} row {r['row']}: unknown kind {kind}")
+        n = int(r["row"])
+        if (table, n) in seen:
+            raise ValueError(f"table-map: {table} row {n} mapped twice")
+        seen.add((table, n))
+        t = tables[table]
+        if not 1 <= n <= len(t["rows"]):
+            raise ValueError(f"table-map: {table} has no row {n}")
+        if str(t["page"]) != r["page"]:
+            raise ValueError(f"table-map: {table} row {n}: page {r['page']}, table is on page {t['page']}")
+        if kind == "skip":
+            continue
+        notes = footnotes(pages, t["page"], r["footnotes"].split()) if r.get("footnotes") else []
+        part = Part(table, n, t["rows"][n - 1], t["header"], t["page"], notes)
+        if kind in ("fish", "fish-more"):
+            names = [r["stem"]]
+            if not re.fullmatch(r"fish-[a-z0-9]+(-[a-z0-9]+)*", r["stem"]):
+                raise ValueError(f"table-map: bad fish stem {r['stem']}")
+        else:
+            names = [f"{r['category']}-{x}" for x in (r["territories"].split() or ["global"])]
+        for stem in names:
+            if kind in ("more", "fish-more"):
+                if stem not in plan:
+                    raise ValueError(f"table-map: {table} row {n}: 'more' but no earlier {stem}")
+                plan[stem].parts.append(part)
+                continue
+            if stem in plan:
+                first = plan[stem].parts[0]
+                raise ValueError(f"table-map: {table} row {n} and {first.table} row {first.row} both make {stem}")
+            if kind == "fish":
+                plan[stem] = Planned(stem, "FishSpecies", "fish", "", table, [part])
+            else:
+                plan[stem] = Planned(stem, "Ruling", r["category"], stem[len(r["category"]) + 1:], table, [part])
+    missing = [f"{name} row {i}" for name, t in tables.items() for i in range(1, len(t["rows"]) + 1)
+               if (name, i) not in seen]
+    if missing:
+        raise ValueError(f"table rows not mapped in table-map.tsv: {', '.join(missing)}")
+    return plan
+
+
+# ---------------------------------------------------------------- rendering
+
+
+def _ruling_lines(p: Planned) -> list[str]:
+    """Each cell on its own line, as a list item under its column header when the table has one."""
+    blocks = []
+    for part in p.parts:
+        lines = []
+        for i, cell in enumerate(part.cells):
+            if not cell or cell == "-":
+                continue
+            if part.header and i < len(part.header) and part.header[i]:
+                lines += [f"- {part.header[i]}", f"  - {cell}"]
+            else:
+                lines.append(f"- {cell}")
+        blocks.append(lines)
+    out = []
+    for b in blocks:
+        out += b + [""]
+    notes = [n for part in p.parts for n in part.notes]
+    for n in notes:
+        out += [n, ""]
+    out = out[:-1]
+    out[-1] += FOOT
+    return out
+
+
+def _node(root: Path, folder: str, stem: str) -> tuple[str, str, list[str], list[str]]:
+    """(title, Hebrew name, aliases, broader stems) of a territory or category entry."""
+    e = load_entry(root / folder / f"{stem}.md")
+    aka = re.search(r"^Also known as: (.*)$", e.sections[""], re.M)
+    names = [x.strip() for x in aka.group(1).split(",")] if aka else []
+    heading = "Broader category" if folder == "categories" else "Broader territory"
+    return e.meta["title"], (names[0] if names else ""), names, [x.stem for x in e.links.get(heading, [])]
+
+
+def _category_ancestors(root: Path, stem: str) -> list[str]:
+    out, todo = [], [stem]
+    while todo:
+        for p in _node(root, "categories", todo.pop())[3]:
+            if p not in out:
+                out.append(p)
+                todo.append(p)
+    return out
+
+
+def _in(title: str) -> str:
+    return f"in the {title}" if title.startswith(_THE) else f"in {title}"
+
+
+def _front(title, description, tags, page, digest, extra) -> list[str]:
+    return [
+        "---",
+        f"type: {extra.pop('type')}",
+        f"title: {_q(title)}",
+        f"description: {_q(description)}",
+        f"tags: [{', '.join(tags)}]",
+        "status: draft",
+        f"generated: {GENERATED}",
+        "sources:",
+        f"  - {_flow(_guide_source(str(page), digest))}",
+        *(f"{k}: {v}" for k, v in extra.items()),
+        "---",
+    ]
+
+
+def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str:
+    cat_title, cat_he, cat_names, _ = _node(bundle, "categories", p.category)
+    ter_title, ter_he, ter_names, _ = _node(bundle, "territories", p.territory)
+    glob = p.territory == "global"
+    title = f"{cat_title}, worldwide" if glob else f"{cat_title} {_in(ter_title)}"
+    description = DESCRIPTIONS[p.table].format(
+        where="everywhere" if glob else _in(ter_title), where2="" if glob else f", {_in(ter_title)}",
+        cat=cat_title, cat_l=cat_title.lower())
+    tags = _dedupe([p.category, p.territory, *_category_ancestors(bundle, p.category),
+                    *TABLE_TAGS.get(p.table, [])])
+    summary, aka = [], []
+    for part in p.parts:
+        s, a = summaries.get((part.table, part.row), ("", ""))
+        if s:
+            summary.append(s)
+        aka += [x.strip() for x in a.split(";") if x.strip()]
+    if not summary:
+        raise ValueError(f"{p.stem}: no English summary in table-summaries.tsv")
+    also = _dedupe([cat_he, cat_title, *cat_names, *([] if glob else [ter_he, ter_title, *ter_names[:3]]), *aka])
+    lines = _front(title, description, tags, p.page, digest,
+                   {"type": "Ruling", "category": p.category, "territory": p.territory})
+    lines += [
+        f"English summary (not the ruling): {' '.join(summary)}",
+        "",
+        f"Also known as: {', '.join(also)}",
+        "",
+        "## Ruling",
+        "",
+        *_ruling_lines(p),
+        "",
+        "## Applies to",
+        "",
+        f"- [{ter_title}](../territories/{p.territory}.md)",
+        f"- [{cat_title}](../categories/{p.category}.md)",
+        "",
+        f"{FOOT}: כשרות בחו״ל, עמ׳ {p.page}.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def _names(cell: str) -> list[str]:
+    return [x.strip() for x in re.split(r"[,\\]", cell) if x.strip() and x.strip() != "-"]
+
+
+def fish_title(p: Planned) -> str:
+    return ", ".join(_names(p.parts[0].cells[1]))
+
+
+def render_fish(p: Planned, digest: str) -> str:
+    cells = p.parts[0].cells
+    he, en, es = cells[0], cells[1], cells[2]
+    title = fish_title(p)
+    extra_es = [n for part in p.parts[1:] for c in part.cells for n in _names(c)]
+    also = _dedupe([*_names(he), *_names(en), *_names(es), *extra_es])
+    lines = _front(title, "A fish species the guide lists as kosher, with its Hebrew, English and Spanish names.",
+                   ["fish", "kosher-fish"], p.page, digest, {"type": "FishSpecies"})
+    lines += [
+        f"English summary (not the ruling): {title} is listed in the guide as a kosher fish.",
+        "",
+        f"Also known as: {', '.join(also)}",
+        "",
+        "## Ruling",
+        "",
+        *_ruling_lines(p),
+        "",
+        "## Applies to",
+        "",
+        "- [Fish](../categories/fish.md)",
+        "",
+        f"{FOOT}: כשרות בחו״ל, עמ׳ {p.page}.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def _title_of(text: str) -> tuple[str, str]:
+    m = re.search(r"^title: (.*)$", text, re.M)
+    d = re.search(r"^description: (.*)$", text, re.M)
+    return yaml.safe_load(m.group(1)), yaml.safe_load(d.group(1))
+
+
+def write_index(folder: Path, heading: str) -> None:
+    items = []
+    for f in sorted(folder.glob("*.md")):
+        if f.name == "index.md":
+            continue
+        title, description = _title_of(f.read_text(encoding="utf-8"))
+        items.append((title.casefold(), f.stem, f"* [{title}]({f.name}) - {description}"))
+    lines = [f"# {heading}", "", *(x[2] for x in sorted(items))]
+    (folder / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def write_tables(data, source, bundle) -> dict[str, Planned]:
+    data, source, bundle = Path(data), Path(source), Path(bundle)
+    digest = hashlib.sha256((source / "kashrut-abroad-2024.pdf").read_bytes()).hexdigest()
+    pages = read_pages(source / "guide.txt")
+    tables = read_tables(source / "guide.txt")
+    plan = plan_rulings(_rows(data / "table-map.tsv"), tables, pages)
+    summaries = {(r["table"], int(r["row"])): (r["summary"], r["aka"])
+                 for r in _rows(data / "table-summaries.tsv")}
+    for (table, row) in summaries:
+        if table not in tables or not 1 <= row <= len(tables[table]["rows"]):
+            raise ValueError(f"table-summaries: no {table} row {row}")
+    for folder in ("rulings", "fish"):
+        (bundle / folder).mkdir(parents=True, exist_ok=True)
+    titles = {}
+    for p in plan.values():
+        if p.kind == "FishSpecies":
+            text, folder = render_fish(p, digest), "fish"
+        else:
+            for folder_, stem in (("categories", p.category), ("territories", p.territory)):
+                if not (bundle / folder_ / f"{stem}.md").exists():
+                    raise ValueError(f"{p.stem}: no {folder_} entry {stem}")
+            text, folder = render_ruling(p, bundle, summaries, digest), "rulings"
+        title = _title_of(text)[0]
+        if (folder, title) in titles:
+            raise ValueError(f"{p.stem}: title {title!r} also used by {titles[(folder, title)]}")
+        titles[(folder, title)] = p.stem
+        (bundle / folder / f"{p.stem}.md").write_text(text, encoding="utf-8")
+    write_index(bundle / "rulings", "Rulings")
+    write_index(bundle / "fish", "Fish species")
+    return plan
+
+
+def main(argv=None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    root = Path(argv[0] if argv else "..")
+    plan = write_tables(root / "tools" / "data", root / "source", root / "bundle")
+    fish = sum(p.kind == "FishSpecies" for p in plan.values())
+    print(f"gen-tables: {len(plan) - fish} rulings, {fish} fish species")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
