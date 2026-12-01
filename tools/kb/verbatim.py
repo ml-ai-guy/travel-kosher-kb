@@ -21,8 +21,8 @@ _CELL = " | "
 # A row that starts or ends with an empty cell is written "| x | y" or "x | y |".
 _LEAD, _TRAIL = "| ", " |"
 # A footnote marker glued to sentence punctuation: "החליבה.10". The punctuation must follow a Hebrew word of two
-# letters or more, or a closing bracket or quote, so "א.1" (numbering), "v.2" and "3.5" are not markers.
-_MARKER_END = re.compile(r"(?:(?<=[א-ת][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+$")
+# letters or more, a gershayim abbreviation ('בחו"ל.34'), or a closing bracket or quote, so "א.1" (numbering), "v.2" and "3.5" are not markers.
+_MARKER_END = re.compile(r"(?:(?<=[א-ת][א-ת])|(?<=[א-ת][\"״][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+$")
 
 
 def _source_ids(entry: Entry) -> list[str]:

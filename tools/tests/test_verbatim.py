@@ -211,3 +211,21 @@ def test_latin_version_is_not_a_marker(make_entry):
 def test_marker_after_closing_bracket_or_quote(make_entry):
     assert _errs(make_entry, "אחר כך נמשיך הלאה.", "כך נאמר (בספר).7 אחר כך נמשיך הלאה.") == []
     assert _errs(make_entry, "אחר כך נמשיך הלאה.", 'כך נאמר "בספר".7 אחר כך נמשיך הלאה.') == []
+
+
+_GERSHAYIM_REF = 'דבר זה קורה בחו"ל.34 זו בעיה שכיחה מאוד.'
+
+
+def test_marker_after_gershayim_abbreviation_ends_sentence(make_entry):
+    assert _errs(make_entry, 'דבר זה קורה בחו"ל.34', _GERSHAYIM_REF) == []
+    assert _errs(make_entry, 'דבר זה קורה בחו״ל.34', _GERSHAYIM_REF) == []
+
+
+def test_line_starting_after_gershayim_marker_matches(make_entry):
+    assert _errs(make_entry, "זו בעיה שכיחה מאוד.", _GERSHAYIM_REF) == []
+
+
+def test_gershayim_marker_reported_unused_on_its_own(make_entry):
+    e = make_entry(ruling='דבר זה קורה בחו"ל.34')
+    _, unused = check_verbatim([e], {1: _GERSHAYIM_REF})
+    assert unused == ["זו בעיה שכיחה מאוד."]

@@ -21,8 +21,9 @@ _PUNCT = str.maketrans(
 _TOKEN = re.compile("[א-ת]+|[a-z]+|[0-9]+")
 _HEBREW = re.compile("[א-ת]")
 # A sentence ends at punctuation before whitespace, or at punctuation after a letter followed by a glued
-# footnote marker after a Hebrew word or closing bracket/quote ("החליבה.10 לאור"); "3.5 ליטר", "א.1" do not.
-_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|(?:(?<=[א-ת][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+(?=\s|$)|$)")
+# footnote marker after a Hebrew word, a gershayim abbreviation ('בחו"ל.34') or closing bracket/quote
+# ("החליבה.10 לאור"); "3.5 ליטר", "א.1" do not.
+_SENTENCE = re.compile(r".+?(?:[.?!:](?=\s|$)|(?:(?<=[א-ת][א-ת])|(?<=[א-ת][\"״][א-ת])|(?<=[)\]\"'”’]))[.?!:][0-9]+(?=\s|$)|$)")
 
 
 def _clean(text: str) -> str:

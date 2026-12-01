@@ -61,3 +61,11 @@ def test_sentences_split_after_footnote_marker():
 def test_numbering_is_not_a_footnote_marker():
     assert sentences("סעיף א.1 טוב") == ["סעיף א.1 טוב"]
     assert sentences("כך נאמר (בספר).7 אחר כך") == ["כך נאמר (בספר).7", "אחר כך"]
+
+
+def test_marker_after_gershayim_abbreviation_splits():
+    assert sentences('שכיחה בחו"ל.34 זו בעיה שכיחה') == ['שכיחה בחו"ל.34', "זו בעיה שכיחה"]
+    assert sentences("כדעת הרמ״א.5 ולכן") == ['כדעת הרמ"א.5', "ולכן"]
+    assert sentences('כתב השו"ע:7 "נוטל ידיו"') == ['כתב השו"ע:7', '"נוטל ידיו"']
+    assert sentences("סעיף א.1 טוב") == ["סעיף א.1 טוב"]
+    assert sentences("גרסה v.2 של התוכנה") == ["גרסה v.2 של התוכנה"]
