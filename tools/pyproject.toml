@@ -1,0 +1,13 @@
+[project]
+name = "kb"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["pymupdf", "pyyaml", "babel", "pycountry"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore:builtin type .* has no __module__ attribute:DeprecationWarning"]
