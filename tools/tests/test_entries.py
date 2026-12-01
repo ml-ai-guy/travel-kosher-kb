@@ -43,7 +43,7 @@ def test_one_generated_date_on_every_entry():
     from kb.entries import GENERATED_AT, GENERATED_BY
     from kb import gen_graph, gen_tables
     assert GENERATED_AT == "2026-11-30"
-    assert gen_graph.GENERATED == f'{{by: "{GENERATED_BY}", at: "{GENERATED_AT}"}}'
+    assert gen_graph.GENERATED == f'{{by: "{GENERATED_BY} (gen-graph)", at: "{GENERATED_AT}"}}'
     assert gen_tables.GEN_GENERATED == f'{{by: "{GENERATED_BY} (gen-tables)", at: "{GENERATED_AT}"}}'
     root = Path(__file__).resolve().parents[2] / "bundle"
     for e in load_bundle(root):

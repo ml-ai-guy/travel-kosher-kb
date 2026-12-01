@@ -147,7 +147,7 @@ def test_generated_files_are_up_to_date(tmp_path):
 def test_layout_of_a_country(bundle_by_stem):
     e = bundle_by_stem["portugal"]
     assert e.meta["tags"] == ["territory", "country", "iso-pt"] and e.meta["status"] == "draft"
-    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1", "at": "2026-11-30"}
+    assert e.meta["generated"] == {"by": "agent:travel-kosher-converter/1 (gen-graph)", "at": "2026-11-30"}
     assert e.meta["sources"][0]["id"] == "iso-3166"
     assert "Also known as:" in e.body
 
@@ -251,3 +251,30 @@ def test_chai_outside_india_has_no_ruling(bundle, bundle_by_stem):
     chai = bundle_by_stem["chai"]
     assert [p.stem for p in chai.links["Broader category"]] == ["eating-out"]
     assert [p.stem for p in chai.links["See also"]] == ["tea"]
+
+
+def _write(tmp_path):
+    write_bundle(ROOT / "tools" / "data", tmp_path, ROOT / "source" / "kashrut-abroad-2024.pdf")
+
+
+def test_gen_graph_marks_its_files_and_removes_its_leftovers(tmp_path):
+    from kb.entries import generated_by
+    from kb.gen_graph import GEN_BY
+    _write(tmp_path)
+    assert generated_by(tmp_path / "categories" / "tea.md") == GEN_BY
+    stale = tmp_path / "categories" / "dropped-category.md"
+    stale.write_text((tmp_path / "categories" / "tea.md").read_text(encoding="utf-8"), encoding="utf-8")
+    _write(tmp_path)
+    assert not stale.exists()
+
+
+def test_gen_graph_refuses_to_overwrite_a_hand_written_file(tmp_path):
+    from kb.gen_graph import GEN_BY
+    _write(tmp_path)
+    tea = tmp_path / "categories" / "tea.md"
+    tea.write_text(tea.read_text(encoding="utf-8").replace(GEN_BY, "agent:travel-kosher-converter/1"), encoding="utf-8")
+    hand = tmp_path / "categories" / "hand-written.md"
+    hand.write_text(tea.read_text(encoding="utf-8"), encoding="utf-8")
+    with pytest.raises(ValueError, match="refusing to overwrite"):
+        _write(tmp_path)
+    assert hand.exists()

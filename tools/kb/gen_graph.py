@@ -16,9 +16,11 @@ from pathlib import Path
 import pycountry
 from babel import Locale
 
-from kb.entries import GENERATED_AT, GENERATED_BY
+from kb.entries import GENERATED_AT, GENERATED_BY, entry_files, generated_by
 
-GENERATED = f'{{by: "{GENERATED_BY}", at: "{GENERATED_AT}"}}'
+# The generator's own mark: it writes, overwrites and removes only files carrying it.
+GEN_BY = f"{GENERATED_BY} (gen-graph)"
+GENERATED = f'{{by: "{GEN_BY}", at: "{GENERATED_AT}"}}'
 ISO_SOURCE = {
     "id": "iso-3166",
     "title": "ISO 3166-1 via pycountry and CLDR via Babel",
@@ -337,10 +339,19 @@ def write_bundle(data, out_root, pdf) -> None:
     g = build(data)
     digest = hashlib.sha256(Path(pdf).read_bytes()).hexdigest()
     out_root = Path(out_root)
-    for folder, heading, nodes in (("territories", "Territories", g.territories),
-                                   ("categories", "Categories", g.categories)):
+    folders = (("territories", "Territories", g.territories), ("categories", "Categories", g.categories))
+    # Check every target before writing anything, so a refusal leaves the bundle as it was.
+    for folder, _, nodes in folders:
+        for stem in nodes:
+            target = out_root / folder / f"{stem}.md"
+            if target.exists() and generated_by(target) != GEN_BY:
+                raise ValueError(f"{target}: exists and was not written by gen-graph; refusing to overwrite")
+    for folder, heading, nodes in folders:
         d = out_root / folder
         d.mkdir(parents=True, exist_ok=True)
+        for f in entry_files(d):
+            if f.stem not in nodes and generated_by(f) == GEN_BY:
+                f.unlink()
         index = [f"# {heading}", ""]
         for n in sorted(nodes.values(), key=lambda n: (n.title.casefold(), n.stem)):
             (d / f"{n.stem}.md").write_text(render(g, n, digest), encoding="utf-8")

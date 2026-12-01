@@ -27,7 +27,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from kb.entries import GENERATED_AT, GENERATED_BY, entry_files, load_entry, parse_entry
+from kb.entries import GENERATED_AT, GENERATED_BY, entry_files, generated_by, load_entry, parse_entry
 from kb.extract import read_pages
 from kb.gen_graph import _dedupe, _flow, _guide_source, _q, _rows
 
@@ -396,14 +396,6 @@ def render_fish(p: Planned, summaries: Summaries, digest: str, bundle: Path) -> 
     ]
     return "\n".join(lines) + "\n"
 
-
-def generated_by(path: Path) -> str | None:
-    """The `generated.by` of an entry file, or None when it has none or cannot be read."""
-    try:
-        g = load_entry(path).meta.get("generated")
-    except ValueError:
-        return None
-    return g.get("by") if isinstance(g, dict) else None
 
 
 def write_index(folder: Path, heading: str) -> None:

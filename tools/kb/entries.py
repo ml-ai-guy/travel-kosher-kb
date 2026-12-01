@@ -79,6 +79,15 @@ def load_entry(path) -> Entry:
     return parse_entry(Path(path).read_text(encoding="utf-8"), path)
 
 
+def generated_by(path) -> str | None:
+    """The `generated.by` of an entry file, or None when it has none or cannot be read."""
+    try:
+        g = load_entry(path).meta.get("generated")
+    except ValueError:
+        return None
+    return g.get("by") if isinstance(g, dict) else None
+
+
 def is_hidden(path, root) -> bool:
     """True when the file or any folder between root and it starts with '.' (".DS_Store", "._x.md", ".obsidian/")."""
     return any(part.startswith(".") for part in Path(path).relative_to(root).parts)
