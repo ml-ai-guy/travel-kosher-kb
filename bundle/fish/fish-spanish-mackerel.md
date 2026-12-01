@@ -27,4 +27,12 @@ Also known as: סקומברון, Spanish mackerel, caballa, macarela xarda
 
 - [Fish](../categories/fish.md)
 
+## Broader ruling
+
+- [Fish, worldwide](../rulings/fish-global.md)
+
+## Background
+
+- [Fish: how to identify a kosher fish](../guides/guide-fish-identification.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 23.

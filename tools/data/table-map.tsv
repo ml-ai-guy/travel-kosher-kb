@@ -46,70 +46,70 @@ alcohol-supervision	4	row	ouzo			18		guide-alcohol-overview
 alcohol-supervision	5	row	arak			18		guide-alcohol-overview
 alcohol-supervision	6	row	brandy			18		guide-alcohol-overview
 alcohol-supervision	7	row	aperitif			18		guide-alcohol-overview
-fish-21	1	fish			fish-surgeonfish	21		
-fish-21	2	fish			fish-sturgeon	21		
-fish-21	3	fish			fish-albula	21		
-fish-21	4	fish			fish-anabas	21		
-fish-21	5	fish			fish-black-cod	21		
-fish-21	6	fish			fish-sea-carp	21		
-fish-21	7	fish			fish-herring-smelt	21		
-fish-21	8	fish			fish-indian-driftfish	21		
-fish-21	9	fish			fish-ruff	21		
-fish-21	10	fish			fish-smelt	21		
-fish-21	11	fish			fish-whitebait	21		
-fish-21	12	fish			fish-flagfin	21		
-fish-21	13	fish			fish-spider-fish	21		
-fish-21	14	fish			fish-garfish	21		
-fish-21	15	fish			fish-needlefish	21		
-fish-21	16	fish			fish-brill	21		
-fish-22	1	fish			fish-ocean-whitefish	22		
-fish-22	2	fish			fish-tilefish	22		
-fish-22	3	fish			fish-green-mackerel	22		
-fish-22	4	fish			fish-mackerel-round-scad	22		
-fish-22	5	fish			fish-leerfish	22		
-fish-22	6	fish			fish-yellowtail	22		
-fish-22	7	fish			fish-pompano	22		
-fish-22	8	fish			fish-moonfish	22		
-fish-22	9	fish			fish-sucker	22		
-fish-22	10	fish			fish-rock-bass	22		
-fish-22	11	fish			fish-sunfish	22		
-fish-22	12	fish			fish-black-bass	22		
-fish-22	13	fish			fish-smallmouth-bass	22		
-fish-22	14	fish			fish-milkfish	22		
-fish-22	15	fish			fish-fingerfin	22		
-fish-22	16	fish			fish-wolf-herring	22		
-fish-22	17	fish			fish-tilapia	22		
-fish-22	18	fish			fish-st-peters-fish	22		
-fish-22	19	fish			fish-shad	22		
-fish-22	20	fish			fish-silver-carp	22		
-fish-22	21	fish			fish-flying-gurnard	22		
-fish-22	22	fish			fish-anchovy	22		
+fish-21	1	fish			fish-surgeonfish	21		guide-fish-identification
+fish-21	2	fish			fish-sturgeon	21		guide-fish-identification
+fish-21	3	fish			fish-albula	21		guide-fish-identification
+fish-21	4	fish			fish-anabas	21		guide-fish-identification
+fish-21	5	fish			fish-black-cod	21		guide-fish-identification
+fish-21	6	fish			fish-sea-carp	21		guide-fish-identification
+fish-21	7	fish			fish-herring-smelt	21		guide-fish-identification
+fish-21	8	fish			fish-indian-driftfish	21		guide-fish-identification
+fish-21	9	fish			fish-ruff	21		guide-fish-identification
+fish-21	10	fish			fish-smelt	21		guide-fish-identification
+fish-21	11	fish			fish-whitebait	21		guide-fish-identification
+fish-21	12	fish			fish-flagfin	21		guide-fish-identification
+fish-21	13	fish			fish-spider-fish	21		guide-fish-identification
+fish-21	14	fish			fish-garfish	21		guide-fish-identification
+fish-21	15	fish			fish-needlefish	21		guide-fish-identification
+fish-21	16	fish			fish-brill	21		guide-fish-identification
+fish-22	1	fish			fish-ocean-whitefish	22		guide-fish-identification
+fish-22	2	fish			fish-tilefish	22		guide-fish-identification
+fish-22	3	fish			fish-green-mackerel	22		guide-fish-identification
+fish-22	4	fish			fish-mackerel-round-scad	22		guide-fish-identification
+fish-22	5	fish			fish-leerfish	22		guide-fish-identification
+fish-22	6	fish			fish-yellowtail	22		guide-fish-identification
+fish-22	7	fish			fish-pompano	22		guide-fish-identification
+fish-22	8	fish			fish-moonfish	22		guide-fish-identification
+fish-22	9	fish			fish-sucker	22		guide-fish-identification
+fish-22	10	fish			fish-rock-bass	22		guide-fish-identification
+fish-22	11	fish			fish-sunfish	22		guide-fish-identification
+fish-22	12	fish			fish-black-bass	22		guide-fish-identification
+fish-22	13	fish			fish-smallmouth-bass	22		guide-fish-identification
+fish-22	14	fish			fish-milkfish	22		guide-fish-identification
+fish-22	15	fish			fish-fingerfin	22		guide-fish-identification
+fish-22	16	fish			fish-wolf-herring	22		guide-fish-identification
+fish-22	17	fish			fish-tilapia	22		guide-fish-identification
+fish-22	18	fish			fish-st-peters-fish	22		guide-fish-identification
+fish-22	19	fish			fish-shad	22		guide-fish-identification
+fish-22	20	fish			fish-silver-carp	22		guide-fish-identification
+fish-22	21	fish			fish-flying-gurnard	22		guide-fish-identification
+fish-22	22	fish			fish-anchovy	22		guide-fish-identification
 fish-22	23	fish-more			fish-anchovy	22		
-fish-23	1	fish			fish-pike	23		
-fish-23	2	fish			fish-cod	23		
-fish-23	3	fish			fish-merlan	23		
-fish-23	4	fish			fish-goldeye	23		
-fish-23	5	fish			fish-dab	23		
-fish-23	6	fish			fish-sailfish	23		
-fish-23	7	fish			fish-victoria-perch	23		
-fish-23	8	fish			fish-whiting	23		
-fish-23	9	fish			fish-bass	23		
-fish-23	10	fish			fish-white-bass	23		
-fish-23	11	fish			fish-whitefish	23		
-fish-23	12	fish			fish-trout	23		
-fish-23	13	fish			fish-red-drum	23		
-fish-23	14	fish			fish-queenfish	23		
-fish-23	15	fish			fish-spanish-mackerel	23		
-fish-23	16	fish			fish-tuna	23		
-fish-23	17	fish			fish-buffalo-fish	23		
-fish-23	18	fish			fish-red-snapper	23		
-fish-23	19	fish			fish-snapper	23		
-fish-23	20	fish			fish-marlin	23	53	
-fish-23	21	fish			fish-redfin	23		
-fish-23	22	fish			fish-redfish	23		
-fish-23	23	fish			fish-grouper	23		
-fish-23	24	fish			fish-tilapia-cichlids	23		
-fish-23	25	fish			fish-atlantic-salmon	23		
+fish-23	1	fish			fish-pike	23		guide-fish-identification
+fish-23	2	fish			fish-cod	23		guide-fish-identification
+fish-23	3	fish			fish-merlan	23		guide-fish-identification
+fish-23	4	fish			fish-goldeye	23		guide-fish-identification
+fish-23	5	fish			fish-dab	23		guide-fish-identification
+fish-23	6	fish			fish-sailfish	23		guide-fish-identification
+fish-23	7	fish			fish-victoria-perch	23		guide-fish-identification
+fish-23	8	fish			fish-whiting	23		guide-fish-identification
+fish-23	9	fish			fish-bass	23		guide-fish-identification
+fish-23	10	fish			fish-white-bass	23		guide-fish-identification
+fish-23	11	fish			fish-whitefish	23		guide-fish-identification
+fish-23	12	fish			fish-trout	23		guide-fish-identification
+fish-23	13	fish			fish-red-drum	23		guide-fish-identification
+fish-23	14	fish			fish-queenfish	23		guide-fish-identification
+fish-23	15	fish			fish-spanish-mackerel	23		guide-fish-identification
+fish-23	16	fish			fish-tuna	23		guide-fish-identification
+fish-23	17	fish			fish-buffalo-fish	23		guide-fish-identification
+fish-23	18	fish			fish-red-snapper	23		guide-fish-identification
+fish-23	19	fish			fish-snapper	23		guide-fish-identification
+fish-23	20	fish			fish-marlin	23	53	guide-fish-identification
+fish-23	21	fish			fish-redfin	23		guide-fish-identification
+fish-23	22	fish			fish-redfish	23		guide-fish-identification
+fish-23	23	fish			fish-grouper	23		guide-fish-identification
+fish-23	24	fish			fish-tilapia-cichlids	23		guide-fish-identification
+fish-23	25	fish			fish-atlantic-salmon	23		guide-fish-identification
 fish-23	26	skip				23		
 kashering-types	1	row	earthenware			29	67 68	
 kashering-types	2	row	glassware			29	69 70	

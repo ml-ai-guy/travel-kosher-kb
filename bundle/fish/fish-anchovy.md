@@ -28,4 +28,12 @@ Also known as: אנשובי, Anchovy, boquerón, bocarte, anchoa europea o aladr
 
 - [Fish](../categories/fish.md)
 
+## Broader ruling
+
+- [Fish, worldwide](../rulings/fish-global.md)
+
+## Background
+
+- [Fish: how to identify a kosher fish](../guides/guide-fish-identification.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 22.

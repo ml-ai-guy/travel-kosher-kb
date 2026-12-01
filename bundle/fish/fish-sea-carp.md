@@ -27,4 +27,12 @@ Also known as: קרפיון, Sea carp, carp, Sea crap, Crapa
 
 - [Fish](../categories/fish.md)
 
+## Broader ruling
+
+- [Fish, worldwide](../rulings/fish-global.md)
+
+## Background
+
+- [Fish: how to identify a kosher fish](../guides/guide-fish-identification.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 21.

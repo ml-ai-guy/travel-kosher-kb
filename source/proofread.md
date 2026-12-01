@@ -32,6 +32,10 @@ Check the page image (`source/pages/pNN.png`, made by `just extract`) against ea
 - Throughout: where the print has an en dash in a Hebrew-Latin compound (`ב–Airbnb`, `ה–CRC1`, `מרץ–אפריל`) the PDF text layer has a hyphen; the hyphen is kept.
 - p25 fn 57 `קה; שו"ת` normalises the printed `קה ;שו"ת`; p29 fn 71 keeps the printed `צב ; חלקת`.
 
+## Questions for the Rabbi (content, not word order)
+
+- p19 fn 44, fn 46 vs p21 table: the species table lists sturgeon (חדקן, Acipenser) among kosher fish with the note "לא כל המינים כשרים", while fn 46 says "החדקן (Acipencer) שנחשב דג טמא" and fn 44 gives it as an example of a fish without the kosher sign. Is sturgeon (and its caviar) forbidden, or are some species kosher? `fish-sturgeon` currently tells travellers the guide is inconsistent and to follow the stricter footnotes until this is settled.
+
 ## Every table row and every line mixing Hebrew with Latin text, by page
 
 ### Page 2

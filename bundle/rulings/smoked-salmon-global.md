@@ -1,0 +1,38 @@
+---
+type: Ruling
+title: "Smoked salmon, worldwide"
+description: "Smoked-salmon slices with no other additions may be eaten when vacuum-packed and produced in Norway, Scotland or Chile; cold smoking is not cooking, so there is no bishul nochri problem; on the basic-products list smoked salmon usually comes with supervision or a kosher symbol."
+tags: [smoked-salmon, global, fish]
+status: draft
+generated: {by: "agent:travel-kosher-converter/1", at: "2026-12-01"}
+sources:
+  - {id: guide-2024, title: "כשרות בחו״ל, 2024 edition, page 20", resource: "urn:sha256:797da3268f46451e49acc5fe4f4f0bd32560a198f148ac89f2c3cf487bdbe6e7"}
+category: smoked-salmon
+territory: global
+---
+English summary (not the ruling): In the view of the overwhelming majority of authorities cold smoking is not cooking, so there is no problem of bishul nochri (footnote 51), and therefore vacuum-packed smoked salmon without additions is permitted. The chapter's summary is narrower: one may eat slices of smoked salmon with no other additions at all when they come vacuum-packed and are produced in Norway, Scotland or Chile. (The worldwide fish ruling explains why a skinless fillet may be relied on only when it is a fish known by that name, such as salmon.)
+
+Also known as: סלמון מעושן, salmon meushan, smoked salmon, lox, saumon fumé, salmón ahumado, Räucherlachs, salmone affumicato, עישון קר, cold smoking, fumage à froid, ahumado en frío, Kalträuchern, אריזת ואקום, vacuum pack, sous vide, envasado al vacío, vakuumverpackt, נורווגיה, Norway, סקוטלנד, Scotland, Scottish salmon, צ'ילה, Chile, בישול נוכרי, bishul nochri
+
+## Ruling
+
+לדעת הרוב המוחלט של הפוסקים עישון קר אינו נחשב בישול וממילא אין בעיה של בישול נוכרי,51 ולכן סלמון מעושן באריזת ואקום ללא תוספות מותר.
+
+מותר לצרוך פרוסות סלמון מעושן ללא שום תוספות אחרות כאשר הוא מגיע באריזת ואקום, ומיוצר בנורווגיה, סקוטלנד או צ'ילה.
+
+51 שו"ע יו"ד קיג.[^guide-2024]
+
+## Applies to
+
+- [Global](../territories/global.md)
+- [Smoked salmon](../categories/smoked-salmon.md)
+
+## Broader ruling
+
+- [Fish, worldwide](fish-global.md)
+
+## Background
+
+- [Fish: how to identify a kosher fish](../guides/guide-fish-identification.md)
+
+[^guide-2024]: כשרות בחו״ל, עמ׳ 20.

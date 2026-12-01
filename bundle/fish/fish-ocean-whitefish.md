@@ -25,4 +25,12 @@ Also known as: רעפנון, Ocean whitefish, Rape, Faneca, Merluza, Lenguado, M
 
 - [Fish](../categories/fish.md)
 
+## Broader ruling
+
+- [Fish, worldwide](../rulings/fish-global.md)
+
+## Background
+
+- [Fish: how to identify a kosher fish](../guides/guide-fish-identification.md)
+
 [^guide-2024]: כשרות בחו״ל, עמ׳ 22.

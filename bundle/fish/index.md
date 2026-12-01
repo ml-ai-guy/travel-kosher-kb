@@ -12,7 +12,7 @@
 * [Dab and halibut](fish-dab.md) - Dab and halibut: a fish on the guide's kosher-fish list.
 * [Fingerfin](fish-fingerfin.md) - Fingerfin: a fish on the guide's kosher-fish list; it has several subspecies, all kosher.
 * [Flagfin](fish-flagfin.md) - Flagfin: a fish on the guide's kosher-fish list; also called Aulopus; its scales are in the middle of the body on the side, under the dorsal fin.
-* [Flying gurnard](fish-flying-gurnard.md) - Flying gurnard: a fish on the guide's kosher-fish list; it has scales but its status is disputed.
+* [Flying gurnard](fish-flying-gurnard.md) - Flying gurnard or flying fish: on the guide's kosher-fish list; it has scales but its status is disputed; the chapter adds that flying fish are generally considered kosher.
 * [Garfish](fish-garfish.md) - Garfish: a fish on the guide's kosher-fish list.
 * [Goldeye and mooneye](fish-goldeye.md) - Goldeye and mooneye: a fish on the guide's kosher-fish list.
 * [Green, blue and golden mackerel](fish-green-mackerel.md) - Green, blue and golden mackerel: a fish on the guide's kosher-fish list; some are strict and forbid them, but they have scales of about a millimetre and rabbis in the United States permitted them.
@@ -21,7 +21,7 @@
 * [Indian driftfish](fish-indian-driftfish.md) - Indian driftfish: a fish on the guide's kosher-fish list.
 * [Leerfish](fish-leerfish.md) - Leerfish: a fish on the guide's kosher-fish list.
 * [Mackerel scad (round scad)](fish-mackerel-round-scad.md) - Mackerel scad (round scad): a fish on the guide's kosher-fish list.
-* [Marlin](fish-marlin.md) - Marlin: a fish on the guide's kosher-fish list; it was in doubt and was recently ruled kosher by Rabbi Elyashiv and on the CRC lists, but while Rabbi Levinger permits it the OU forbids it.
+* [Marlin](fish-marlin.md) - Marlin: on the guide's kosher-fish list; it was in doubt and was recently ruled kosher by Rabbi Elyashiv and on the CRC lists, but while Rabbi Levinger permits it the OU forbids it; the chapter adds that blue marlin, once forbidden, is generally permitted today except by the Edah Charedit.
 * [Merlan](fish-merlan.md) - Merlan: a fish on the guide's kosher-fish list.
 * [Milkfish](fish-milkfish.md) - Milkfish: a fish on the guide's kosher-fish list.
 * [Moonfish](fish-moonfish.md) - Moonfish: a fish on the guide's kosher-fish list.
@@ -47,7 +47,7 @@
 * [Spanish mackerel](fish-spanish-mackerel.md) - Spanish mackerel: a fish on the guide's kosher-fish list; its scales are very small.
 * [Spider fish](fish-spider-fish.md) - Spider fish: a fish on the guide's kosher-fish list; a kind of sardine; its scales are in the middle of the body under the dorsal fin.
 * [St. Peter's fish](fish-st-peters-fish.md) - St. Peter's fish: a fish on the guide's kosher-fish list; also called Tristam.
-* [Sturgeon](fish-sturgeon.md) - Sturgeon: a fish on the guide's kosher-fish list; not every species is kosher.
+* [Sturgeon](fish-sturgeon.md) - Sturgeon: the guide is internally inconsistent; the species table lists it with 'not every species is kosher', but footnote 46 calls the sturgeon (Acipenser) a non-kosher fish; check with a rabbi before relying on the table.
 * [Sucker](fish-sucker.md) - Sucker: a fish on the guide's kosher-fish list; also called Buffalo fish; its scales are in the middle of the sides of the body.
 * [Sunfish](fish-sunfish.md) - Sunfish: a fish on the guide's kosher-fish list.
 * [Surgeonfish](fish-surgeonfish.md) - Surgeonfish: a fish on the guide's kosher-fish list; the young have no scales.

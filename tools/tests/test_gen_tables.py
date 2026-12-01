@@ -371,7 +371,7 @@ def test_fish_background_column_writes_links(tmp_path):
     from kb import gen_tables
     from kb.entries import load_entry
 
-    data, bundle = _tmp_data(tmp_path, background={("fish-21", "2"): "getting-started"})
+    data, bundle = _tmp_data(tmp_path, background={("fish-21", "2"): "getting-started", ("fish-23", "16"): ""})
     gen_tables.write_tables(data, ROOT / "source", bundle)
     e = load_entry(bundle / "fish" / "fish-sturgeon.md")
     assert e.links["Background"][0].name == "getting-started.md"
