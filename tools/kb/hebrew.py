@@ -21,10 +21,8 @@ _PUNCT = str.maketrans(
 # Latin letters include the accented ones (Latin-1 and Latin Extended-A/B: å, ø, ñ, é, ł …) so a Spanish or
 # Nordic word stays one token.
 _TOKEN = re.compile("[א-ת]+|[a-zß-öø-ÿĀ-ɏ]+|[0-9]+")
-_HEBREW = re.compile("[א-ת]")
-# A sentence ends at punctuation before whitespace, or at punctuation after a letter followed by a glued
-# footnote marker after a Hebrew word, a gershayim abbreviation ('בחו"ל.34') or closing bracket/quote
-# ("החליבה.10 לאור"); "3.5 ליטר", "א.1" do not.
+HEBREW = re.compile("[א-ת]")
+# A sentence ends at punctuation before whitespace, or at punctuation followed by a glued footnote marker.
 # A footnote marker glued to sentence punctuation: "החליבה.10". The punctuation must follow a Hebrew word of two
 # letters or more, a gershayim abbreviation ('בחו"ל.34'), or a closing bracket or quote, so "א.1" (numbering),
 # "v.2" and "3.5" are not markers. Shared with the verbatim check.
@@ -40,9 +38,7 @@ def _clean(text: str) -> str:
 
 def tokens(text: str) -> list[str]:
     """Runs of Hebrew letters, lower-cased Latin letters, or digits."""
-    text = unicodedata.normalize("NFKC", text)
-    text = _MARKS.sub("", text).lower()
-    return _TOKEN.findall(text)
+    return _TOKEN.findall(_clean(text).lower())
 
 
 def normalise(text: str) -> str:
@@ -55,6 +51,6 @@ def sentences(text: str) -> list[str]:
         line = " ".join(line.split())
         for m in _SENTENCE.finditer(line):
             piece = m.group().strip()
-            if _HEBREW.search(piece):
+            if HEBREW.search(piece):
                 out.append(piece)
     return out

@@ -6,7 +6,7 @@ import sys
 
 from kb.entries import Entry, load_bundle
 from kb.extract import read_pages
-from kb.hebrew import MARKER, normalise, sentences, tokens
+from kb.hebrew import HEBREW, MARKER, normalise, sentences, tokens
 
 GUIDE = "guide-2024"
 # entry type -> section holding text copied from the guide
@@ -15,7 +15,6 @@ _FOOTNOTE_REF = re.compile(r"\[\^[^\]]+\]")
 
 
 _BULLET = re.compile(r"^\s*[-*•]\s+")
-_HEBREW = re.compile("[א-ת]")
 _END_PUNCT = ".?!:"
 _CELL = " | "
 # A row that starts or ends with an empty cell is written "| x | y" or "x | y |".
@@ -106,7 +105,7 @@ def _verify(entries, ref_pages):
                 continue
             # Every copied line counts as used (a Latin-only table cell too); only Hebrew lines are checked.
             used.append(line)
-            if not _HEBREW.search(line):
+            if not HEBREW.search(line):
                 continue
             if not _in_reference(line, ref_lines):
                 errors.append(f"{stem}: not in the guide: {line}")
@@ -122,18 +121,21 @@ def _unused(page: str, used: list[str]) -> list[str]:
     used line at cell or sentence boundaries (a cell of only '-' is empty); other lines are split into sentences, each used when it is
     contained in a used line.
     """
+    # One haystack of the used lines: a normalised sentence has no newline, so a substring of it is a
+    # substring of one used line.
+    hay = "\n".join(used)
     out = []
     for raw in page.splitlines():
         line = normalise(raw)
         if "|" in line:
-            if not _HEBREW.search(line):
+            if not HEBREW.search(line):
                 continue
             # A cell with no letter or digit ('-' for a missing fish name) is empty.
             cells = [c.strip() for c in line.split("|") if tokens(c)]
             if not all(any(_boundary_match(c, u) for u in used) for c in cells):
                 out.append(line)
             continue
-        out += [s for s in sentences(raw) if not any(normalise(s) in u for u in used)]
+        out += [s for s in sentences(raw) if normalise(s) not in hay]
     return out
 
 

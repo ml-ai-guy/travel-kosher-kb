@@ -6,7 +6,7 @@ import sys
 from collections import deque
 from pathlib import Path
 
-from kb.entries import load_entry
+from kb.entries import entry_files, load_entry
 
 
 class CycleError(ValueError):
@@ -61,11 +61,8 @@ class Graph:
 
 
 def _splits(stem: str, categories, territories) -> list[tuple[str, str]]:
-    found = []
-    for i, ch in enumerate(stem):
-        if ch == "-" and stem[:i] in categories and stem[i + 1:] in territories:
-            found.append((stem[:i], stem[i + 1:]))
-    return found
+    return [(stem[:i], stem[i + 1:]) for i, ch in enumerate(stem)
+            if ch == "-" and stem[:i] in categories and stem[i + 1:] in territories]
 
 
 def split_ruling(stem: str, categories, territories) -> tuple[str, str]:
@@ -107,10 +104,21 @@ def broader_rulings(stem, category, territory, split_map, cat_graph, terr_graph)
 
 
 # Every file under bundle/ (index.md included) has a lowercase stem of letters, digits and hyphens.
+# Hidden files (".DS_Store" and the like) are not part of the bundle and are not checked.
 FILENAME = re.compile(r"[a-z0-9-]+\.md")
 
 # A FishSpecies entry's broader ruling is the ruling for fish worldwide.
 FISH = ("fish", "global")
+
+
+def coords(entry, split_map, categories, territories) -> tuple[str, str] | None:
+    """The (category, territory) an entry's broader rulings are computed from, or None for other entries."""
+    kind = entry.meta.get("type")
+    if kind == "Ruling":
+        return split_map.get(entry.path.stem)
+    if kind == "FishSpecies" and FISH[0] in categories and FISH[1] in territories:
+        return FISH
+    return None
 
 
 def _norm(path) -> str:
@@ -121,12 +129,10 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
     root = Path(root)
     errors: list[str] = []
     for p in sorted(root.rglob("*")):
-        if p.is_file() and not FILENAME.fullmatch(p.name):
+        if p.is_file() and not p.name.startswith(".") and not FILENAME.fullmatch(p.name):
             errors.append(f"{p.relative_to(root)}: file name must match {FILENAME.pattern}")
     entries = []
-    for p in sorted(root.rglob("*.md")):
-        if p.name == "index.md":
-            continue
+    for p in entry_files(root):
         try:
             entries.append(load_entry(p))
         except ValueError as e:
@@ -156,7 +162,7 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
 
     cat_graph = Graph.from_entries(entries, "Category", "Broader category")
     terr_graph = Graph.from_entries(entries, "Territory", "Broader territory")
-    files = {(t, e.path.stem): e for e in entries for t in [e.meta.get("type")]}
+    files = {(e.meta.get("type"), e.path.stem): e for e in entries}
     cyclic = False
     for label, graph, type_name in (("category", cat_graph, "Category"), ("territory", terr_graph, "Territory")):
         reported = set()
@@ -191,14 +197,10 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
     ties: list[tuple[str, str, list[str]]] = []
     if not cyclic:
         for e in entries:
-            stem, kind = e.path.stem, e.meta.get("type")
-            if kind == "Ruling" and stem in split_map:
-                c, t = split_map[stem]
-            elif kind == "FishSpecies" and FISH[0] in cats and FISH[1] in terrs:
-                c, t = FISH
-            else:
+            ct = coords(e, split_map, cats, terrs)
+            if ct is None:
                 continue
-            want = broader_rulings(stem, c, t, split_map, cat_graph, terr_graph)
+            want = broader_rulings(e.path.stem, *ct, split_map, cat_graph, terr_graph)
             got = sorted(p.stem for p in e.links.get("Broader ruling", []))
             if got != want:
                 errors.append(f"{name(e)}: 'Broader ruling' links {got} differ from the computed {want} "

@@ -29,11 +29,11 @@ M49_SOURCE = {
     "title": "UN M49 regions; Hebrew names from CLDR via Babel",
     "resource": "https://unstats.un.org/unsd/methodology/m49/",
 }
-# Antarctica is its own ISO 3166-1 entry and its own continent: it links straight to global.
 # Israel is in no continent and has no parent at all (R25): the guide rules on travel abroad, so no ruling,
 # `-global` included, may reach Israel through the graph.
-NO_CONTINENT = {"AQ", "IL"}
 NO_PARENT = {"IL"}
+# Antarctica is in no continent either; it links straight to global.
+NO_CONTINENT = {"AQ"} | NO_PARENT
 # Stem prefixes kept for other entry types; no territory or category may start with one.
 RESERVED_PREFIXES = ("guide-", "fish-", "ingredient-", "symbol-", "brand-", "product-")
 
@@ -81,7 +81,7 @@ def _rows(path: Path) -> list[dict[str, str]]:
 
 
 def _list(cell: str, sep: str = ";") -> list[str]:
-    return [x.strip() for x in cell.split(sep) if x.strip()] if sep != " " else cell.split()
+    return [x.strip() for x in cell.split(sep) if x.strip()]
 
 
 def _dedupe(items) -> list[str]:
@@ -195,7 +195,7 @@ def build(data) -> BuiltGraph:
             if g in set().union(*(_ancestors(terr, h) for h in direct if h != g)):
                 raise ValueError(f"{code}: listed in {g} and in a narrower group inside it")
         reached = set().union(*(_ancestors(terr, p) | {p} for p in terr[stem].parents))
-        if len(reached & set(continents)) != (code not in NO_CONTINENT):
+        if len(reached & set(continents)) != (0 if code in NO_CONTINENT else 1):
             raise ValueError(f"{code} reaches continents {sorted(reached & set(continents))}")
         for p in terr[stem].parents:
             terr[p].members.append(stem)

@@ -27,9 +27,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-import yaml
-
-from kb.entries import GENERATED_AT, GENERATED_BY, load_entry
+from kb.entries import GENERATED_AT, GENERATED_BY, entry_files, load_entry, parse_entry
 from kb.extract import read_pages
 from kb.gen_graph import _dedupe, _flow, _guide_source, _q, _rows
 
@@ -65,6 +63,8 @@ _THE = ("United ", "European ", "Far East", "Netherlands", "Philippines", "Czech
         "Central African", "Democratic ", "Republic ", "Bahamas", "Gambia", "Maldives", "Marshall ",
         "Solomon ", "Comoros", "Palestinian ", "Falkland ", "Cayman ")
 FOOT = "[^guide-2024]"
+# Entry kind -> the bundle folder gen-tables writes it to.
+FOLDERS = {"Ruling": "rulings", "FishSpecies": "fish"}
 # The generator's own mark: it writes, overwrites and removes only files carrying it.
 GEN_BY = f"{GENERATED_BY} (gen-tables)"
 GEN_GENERATED = f'{{by: "{GEN_BY}", at: "{GENERATED_AT}"}}'
@@ -260,15 +260,13 @@ def _in(title: str) -> str:
     return f"in the {title}" if title.startswith(_THE) else f"in {title}"
 
 
-def _front(title, description, tags, page, digest, extra) -> list[str]:
-    """page: one page number, or a list of them."""
-    pages = page if isinstance(page, list) else [page]
+def _front(kind: str, title, description, tags, pages: list[int], digest, extra: dict) -> list[str]:
     source = _guide_source(_pages_text(pages), digest)
     if len(pages) > 1:
         source["title"] = source["title"].replace(" page ", " pages ")
     return [
         "---",
-        f"type: {extra.pop('type')}",
+        f"type: {kind}",
         f"title: {_q(title)}",
         f"description: {_q(description)}",
         f"tags: [{', '.join(tags)}]",
@@ -281,11 +279,17 @@ def _front(title, description, tags, page, digest, extra) -> list[str]:
     ]
 
 
-def _texts(p: Planned, summaries: dict) -> tuple[str, str, list[str], str]:
+@dataclass
+class Summaries:
+    rows: dict  # (table, row) -> line of table-summaries.tsv
+    own: dict  # stem -> line of table-extra-summaries.tsv
+
+
+def _texts(p: Planned, summaries: Summaries) -> tuple[str, str, list[str], str]:
     """(description, summary, extra aliases, title) for an entry from its rows in table-summaries.tsv, then
-    from its own line in table-extra-summaries.tsv (under the key (stem, 0))."""
-    rows = [summaries.get((part.table, part.row), {}) for part in p.parts]
-    own = summaries.get((p.stem, 0))
+    from its own line in table-extra-summaries.tsv."""
+    rows = [summaries.rows.get((part.table, part.row), {}) for part in p.parts]
+    own = summaries.own.get(p.stem)
     if own:
         rows = [{**own, "summary": ""}, *rows, {"summary": own["summary"], "aka": own["aka"]}]
     description = next((r["description"] for r in rows if r.get("description")), "")
@@ -297,7 +301,7 @@ def _texts(p: Planned, summaries: dict) -> tuple[str, str, list[str], str]:
     return description, summary, aka, title
 
 
-def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str:
+def render_ruling(p: Planned, bundle: Path, summaries: Summaries, digest: str) -> str:
     cat_title, cat_he, cat_names, _ = _node(bundle, "categories", p.category)
     ter_title, ter_he, ter_names, _ = _node(bundle, "territories", p.territory)
     glob = p.territory == "global"
@@ -306,8 +310,8 @@ def render_ruling(p: Planned, bundle: Path, summaries: dict, digest: str) -> str
     tags = _dedupe([p.category, p.territory, *_category_ancestors(bundle, p.category),
                     *TABLE_TAGS.get(p.table, [])])
     also = _dedupe([cat_he, cat_title, *cat_names, *([] if glob else [ter_he, ter_title, *ter_names[:3]]), *aka])
-    lines = _front(title, description, tags, p.pages, digest,
-                   {"type": "Ruling", "category": p.category, "territory": p.territory})
+    lines = _front("Ruling", title, description, tags, p.pages, digest,
+                   {"category": p.category, "territory": p.territory})
     lines += [
         f"English summary (not the ruling): {summary}",
         "",
@@ -349,14 +353,14 @@ def fish_title(p: Planned) -> str:
     return ", ".join(_names(p.parts[0].cells[1]))
 
 
-def render_fish(p: Planned, summaries: dict, digest: str, bundle: Path) -> str:
+def render_fish(p: Planned, summaries: Summaries, digest: str, bundle: Path) -> str:
     cells = p.parts[0].cells
     he, en, es = cells[0], cells[1], cells[2]
     description, summary, aka, title = _texts(p, summaries)
     title = title or fish_title(p)
     extra_es = [n for part in p.parts[1:] for c in part.cells for n in _names(c)]
     also = _dedupe([*_names(he), title, *aka, *_names(en), *_names(es), *extra_es])
-    lines = _front(title, description, ["fish", "kosher-fish"], p.pages, digest, {"type": "FishSpecies"})
+    lines = _front("FishSpecies", title, description, ["fish", "kosher-fish"], p.pages, digest, {})
     lines += [
         f"English summary (not the ruling): {summary} {FISH_CAVEAT}",
         "",
@@ -376,12 +380,6 @@ def render_fish(p: Planned, summaries: dict, digest: str, bundle: Path) -> str:
     return "\n".join(lines) + "\n"
 
 
-def _title_of(text: str) -> tuple[str, str]:
-    m = re.search(r"^title: (.*)$", text, re.M)
-    d = re.search(r"^description: (.*)$", text, re.M)
-    return yaml.safe_load(m.group(1)), yaml.safe_load(d.group(1))
-
-
 def generated_by(path: Path) -> str | None:
     """The `generated.by` of an entry file, or None when it has none or cannot be read."""
     try:
@@ -393,10 +391,9 @@ def generated_by(path: Path) -> str | None:
 
 def write_index(folder: Path, heading: str) -> None:
     items = []
-    for f in sorted(folder.glob("*.md")):
-        if f.name == "index.md":
-            continue
-        title, description = _title_of(f.read_text(encoding="utf-8"))
+    for f in entry_files(folder):
+        meta = load_entry(f).meta
+        title, description = meta["title"], meta["description"]
         items.append((title.casefold(), f.stem, f"* [{title}]({f.name}) - {description}"))
     lines = [f"# {heading}", "", *(x[2] for x in sorted(items))]
     (folder / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -414,38 +411,37 @@ def write_tables(data, source, bundle) -> dict[str, Planned]:
         if not r["page"].isdigit() or int(r["page"]) not in pages:
             raise ValueError(f"table-extra-lines: {r['stem']}: bad page {r['page']}")
         plan[r["stem"]].extra.append((int(r["page"]), r["text"]))
-    summaries = {(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}
+    summaries = Summaries({(r["table"], int(r["row"])): r for r in _rows(data / "table-summaries.tsv")}, {})
     for r in _rows(data / "table-extra-summaries.tsv"):
         if r["stem"] not in plan:
             raise ValueError(f"table-extra-summaries: {r['stem']} is not a ruling or fish entry made from a table")
-        summaries[(r["stem"], 0)] = r
-    for (table, row) in summaries:
-        if row == 0:
-            continue
+        summaries.own[r["stem"]] = r
+    for (table, row) in summaries.rows:
         if table not in tables or not 1 <= row <= len(tables[table]["rows"]):
             raise ValueError(f"table-summaries: no {table} row {row}")
-    for folder in ("rulings", "fish"):
+    for folder in FOLDERS.values():
         (bundle / folder).mkdir(parents=True, exist_ok=True)
     titles = {}
     for p in plan.values():
         if p.kind == "FishSpecies":
-            text, folder = render_fish(p, summaries, digest, bundle), "fish"
+            text = render_fish(p, summaries, digest, bundle)
         else:
-            for folder_, stem in (("categories", p.category), ("territories", p.territory)):
-                if not (bundle / folder_ / f"{stem}.md").exists():
-                    raise ValueError(f"{p.stem}: no {folder_} entry {stem}")
-            text, folder = render_ruling(p, bundle, summaries, digest), "rulings"
-        title = _title_of(text)[0]
+            for node_folder, stem in (("categories", p.category), ("territories", p.territory)):
+                if not (bundle / node_folder / f"{stem}.md").exists():
+                    raise ValueError(f"{p.stem}: no {node_folder} entry {stem}")
+            text = render_ruling(p, bundle, summaries, digest)
+        folder = FOLDERS[p.kind]
         target = bundle / folder / f"{p.stem}.md"
+        title = parse_entry(text, target).meta["title"]
         if target.exists() and generated_by(target) != GEN_BY:
             raise ValueError(f"{target}: exists and was not written by gen-tables; refusing to overwrite")
         if (folder, title) in titles:
             raise ValueError(f"{p.stem}: title {title!r} also used by {titles[(folder, title)]}")
         titles[(folder, title)] = p.stem
         target.write_text(text, encoding="utf-8")
-    for folder in ("rulings", "fish"):
-        for f in (bundle / folder).glob("*.md"):
-            if f.name != "index.md" and f.stem not in plan and generated_by(f) == GEN_BY:
+    for folder in FOLDERS.values():
+        for f in entry_files(bundle / folder):
+            if f.stem not in plan and generated_by(f) == GEN_BY:
                 f.unlink()
     write_index(bundle / "rulings", "Rulings")
     write_index(bundle / "fish", "Fish species")

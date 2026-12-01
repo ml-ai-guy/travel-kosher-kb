@@ -169,6 +169,12 @@ def test_filenames_must_be_lowercase_stems(fixture_bundle):
     assert len(bad) == 2 and any("Bad_Name.md" in m for m in bad) and any("notes.txt" in m for m in bad)
 
 
+def test_hidden_files_are_not_checked(fixture_bundle):
+    (fixture_bundle / "territories" / ".DS_Store").write_bytes(b"\x00\x00\x00\x01Bud1")
+    errors, _ = check_graph(fixture_bundle)
+    assert not [m for m in errors if "file name" in m]
+
+
 def test_marker_pattern_is_defined_once():
     from kb import hebrew, verbatim
     assert hebrew.MARKER in verbatim._MARKER_END.pattern and hebrew.MARKER in hebrew._SENTENCE.pattern

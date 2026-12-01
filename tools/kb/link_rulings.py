@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 from kb.entries import FRONTMATTER, load_bundle
-from kb.graph import FISH, Graph, broader_rulings, split_ruling
+from kb.graph import Graph, broader_rulings, coords, split_ruling
 
 HEADING = "## Broader ruling"
 _FOOTDEF = re.compile(r"^\[\^[^\]]+\]:")
@@ -71,14 +71,10 @@ def link_all(bundle) -> int:
     split_map = {s: split_ruling(s, cats, terrs) for s in rulings}
     changed = 0
     for e in entries:
-        kind = e.meta.get("type")
-        if kind == "Ruling":
-            c, t = split_map[e.path.stem]
-        elif kind == "FishSpecies" and FISH[0] in cats and FISH[1] in terrs:
-            c, t = FISH
-        else:
+        ct = coords(e, split_map, cats, terrs)
+        if ct is None:
             continue
-        stems = broader_rulings(e.path.stem, c, t, split_map, cat_graph, terr_graph)
+        stems = broader_rulings(e.path.stem, *ct, split_map, cat_graph, terr_graph)
         links = []
         for s in stems:
             rel = Path(os.path.relpath(rulings[s].path, e.path.parent)).as_posix()

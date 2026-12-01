@@ -58,9 +58,10 @@ def _links(path: Path, sections: dict[str, str]) -> dict[str, list[Path]]:
     return out
 
 
-def load_entry(path) -> Entry:
+def parse_entry(text: str, path) -> Entry:
+    """Parse an entry's text; `path` names it in errors and resolves its relative links."""
     path = Path(path)
-    m = FRONTMATTER.match(path.read_text(encoding="utf-8"))
+    m = FRONTMATTER.match(text)
     if not m:
         raise ValueError(f"{path}: no YAML frontmatter")
     try:
@@ -74,5 +75,14 @@ def load_entry(path) -> Entry:
     return Entry(path, entry_id(path), meta, body, sections, _links(path, sections))
 
 
+def load_entry(path) -> Entry:
+    return parse_entry(Path(path).read_text(encoding="utf-8"), path)
+
+
+def entry_files(root) -> list[Path]:
+    """Every entry file under root, sorted: the Markdown files other than the folder indexes."""
+    return [p for p in sorted(Path(root).rglob("*.md")) if p.name != "index.md"]
+
+
 def load_bundle(root) -> list[Entry]:
-    return [load_entry(p) for p in sorted(Path(root).rglob("*.md")) if p.name != "index.md"]
+    return [load_entry(p) for p in entry_files(root)]
