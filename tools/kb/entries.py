@@ -12,6 +12,8 @@ FRONTMATTER = re.compile(r"\A(---\n(.*?)\n---[ \t]*(?:\n|\Z))(.*)\Z", re.S)
 # The one `generated` mark of the converter: generators write it, hand-written entries carry it too.
 GENERATED_BY = "agent:travel-kosher-converter/1"
 GENERATED_AT = "2026-11-30"
+# What a KosherSymbol entry may say in `ruling_state`; an answering agent reads the field.
+RULING_STATES = ("pending", "relied-on", "relied-on-with-conditions", "not-relied-on")
 _HEADING = re.compile(r"^## (.+?)\s*$")
 _LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 

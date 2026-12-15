@@ -71,3 +71,13 @@ def test_check_flags_stale_broader_ruling(fixture_bundle):
     p = fixture_bundle / "rulings/milk-portugal.md"
     p.write_text(p.read_text().replace("(milk-eu.md)", "(milk-global.md)"))
     assert any("milk-portugal.md" in e and "Broader ruling" in e for e in check_graph(fixture_bundle)[0])
+
+
+def test_kosher_symbol_needs_a_known_ruling_state(fixture_bundle):
+    symbol = fixture_bundle / "symbols/symbol-x.md"
+    symbol.parent.mkdir()
+    text = "---\ntype: KosherSymbol\ntitle: X\nruling_state: {}\n---\nSummary.\n"
+    symbol.write_text(text.format("relied-on"), encoding="utf-8")
+    assert check_graph(fixture_bundle)[0] == []
+    symbol.write_text(text.format("relied_on"), encoding="utf-8")
+    assert "ruling_state must be one of" in check_graph(fixture_bundle)[0][0]
