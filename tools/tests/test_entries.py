@@ -39,7 +39,7 @@ def test_entry_id_collapses_every_non_alphanumeric_run():
     assert entry_id(Path("x/a.b--c_d.md")) == "A_B_C_D"
 
 
-def test_one_generated_date_on_every_entry():
+def test_one_generated_date_on_every_converter_entry():
     from kb.entries import GENERATED_AT, GENERATED_BY
     from kb import gen_graph, gen_tables
     assert GENERATED_AT == "2026-11-30"
@@ -47,7 +47,9 @@ def test_one_generated_date_on_every_entry():
     assert gen_tables.GEN_GENERATED == f'{{by: "{GENERATED_BY} (gen-tables)", at: "{GENERATED_AT}"}}'
     root = Path(__file__).resolve().parents[2] / "bundle"
     for e in load_bundle(root):
-        assert e.meta["generated"]["at"] == GENERATED_AT, e.path
+        # Entries written later, by a person or another agent, carry their own date.
+        if (e.meta.get("generated") or {}).get("by", "").startswith(GENERATED_BY):
+            assert e.meta["generated"]["at"] == GENERATED_AT, e.path
 
 
 def test_frontmatter_pattern_is_shared():

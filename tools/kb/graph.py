@@ -6,7 +6,7 @@ import sys
 from collections import deque
 from pathlib import Path
 
-from kb.entries import entry_files, is_hidden, load_entry
+from kb.entries import RULING_STATES, entry_files, is_hidden, load_entry
 
 
 class CycleError(ValueError):
@@ -146,6 +146,10 @@ def check_graph(root) -> tuple[list[str], list[tuple[str, str, list[str]]]]:
         if e.id in seen:
             errors.append(f"{name(e)}: duplicate entry ID {e.id} (also {seen[e.id].relative_to(root)})")
         seen.setdefault(e.id, e.path)
+
+    for e in entries:
+        if e.meta.get("type") == "KosherSymbol" and e.meta.get("ruling_state") not in RULING_STATES:
+            errors.append(f"{name(e)}: ruling_state must be one of {', '.join(RULING_STATES)}, not {e.meta.get('ruling_state')!r}")
 
     by_path = {_norm(e.path): e for e in entries}
     for e in entries:
