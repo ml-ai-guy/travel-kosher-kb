@@ -21,7 +21,7 @@ Also known as: DEMO-A, Demo A, DA, DA DEMO, Demo Alef Board, the letters DA insi
 ## How to recognise it
 
 - Printed text: the letters DA, and under them the word DEMO.
-- Shape: a hexagon drawn as a single line, with the letters inside. One colour.
+- Shape: a hexagon drawn as a single line, with the letters inside. Single colour.
 - Usual place on the package: bottom left of the label, beside the barcode.
 
 ## Do not confuse with
