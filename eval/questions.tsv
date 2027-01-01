@@ -1,0 +1,45 @@
+id	kind	question	expected_stem
+h01	hebrew	איזה לחם אפשר לאכול בספרד?	bread-spain
+h02	hebrew	אפשר לשתות חלב בפורטוגל?	milk-eu
+h03	hebrew	האם מותר לשתות בירה ביפן?	beer-japan
+h04	hebrew	מה הדין בחמאה בארצות הברית?	butter-united-states
+h05	hebrew	איך מכשירים את המטבח בדירת נופש?	kitchen-kashering-global|guide-kashering-holiday-kitchen
+h06	hebrew	מותר לעלות במעלית במלון בשבת?	shabbat-elevator-global
+h07	hebrew	איך יודעים אם דג כשר?	fish-global|guide-fish-identification
+h08	hebrew	האם וודקה צריכה הכשר?	vodka-global
+h09	hebrew	מה מותר לאכול בארוחת הבוקר במלון?	hotel-breakfast-global
+h10	hebrew	מותר לשתות צ'אי בהודו?	chai-india
+e01	english	Is Lurpak butter bought in Denmark kosher without certification?	butter-europe
+e02	english	Can I drink milk labelled "lait entier UHT" bought in France?	milk-eu
+e03	english	Spanish bread label: "pan de molde, contiene manteca de cerdo"	bread-spain
+e04	english	German beer labelled "Hefeweizen, Brauerei" bought in Munich	beer-europe
+e05	english	Japanese can labelled "ビール" bought in Tokyo	beer-japan
+e06	english	Is whisky aged in sherry casks allowed?	whisky-global
+e07	english	Tequila with "mixto" on the label	tequila-global
+e08	english	Can I use the electric kettle in my hotel room?	electric-kettle-global|hotel-coffee-kit-global
+e09	english	Smoked salmon from a supermarket in Norway, no supervision	smoked-salmon-global
+e10	english	Bread in Italy with "Emulgatore E471" in the ingredients	bread-italy
+l01	lookup	milk in Portugal	milk-eu
+l02	lookup	bread in Spain	bread-spain
+l03	lookup	beer in Germany	beer-europe
+l04	lookup	butter in Canada	butter-canada
+l05	lookup	milk in China	milk-china
+l06	lookup	bread in Georgia	bread-georgia
+l07	lookup	tortilla in Mexico	tortilla-latin-america
+l08	lookup	beer in Egypt	beer-africa|beer-arab-countries
+l09	lookup	milk in Estonia	milk-eu|milk-former-ussr-europe
+l10	lookup	milk in Turkey
+k01	keyword	חלב	milk|guide-dairy-milk
+k02	keyword	בחלב	milk|guide-dairy-milk
+k03	keyword	החלב	milk|guide-dairy-milk
+k04	keyword	גבינה	cheese|guide-dairy-cheese|cheese-global
+k05	keyword	הגבינה	cheese|guide-dairy-cheese|cheese-global
+k06	keyword	גבינות	cheese|guide-dairy-cheese|cheese-global
+k07	keyword	בירה	beer|guide-alcohol-beer|beer-global
+k08	keyword	הבירה	beer|guide-alcohol-beer|beer-global
+k09	keyword	חלב בפורטוגל	milk-eu
+k10	keyword	חו״ל	getting-started|guide-intro-keeping-kosher-abroad
+k11	keyword	חו"ל	getting-started|guide-intro-keeping-kosher-abroad
+k12	keyword	Chazon Ish milk	guide-dairy-milk|milk-eu
+k13	keyword	food coloring jam	jam-global
+k14	keyword	milk	milk|guide-dairy-milk

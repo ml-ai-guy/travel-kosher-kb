@@ -89,6 +89,11 @@ check-graph:
 filenames:
     cd tools && uv run python -m kb.filenames ..
 
+# Ask the published instance every question in eval/questions.tsv; writes eval/results.md.
+# KB_MCP_URL overrides the test instance; KB_MCP_TOKEN is sent as a bearer token when set.
+eval:
+    cd tools && uv run python -m kb.evalrun ..
+
 okf-check:
     just okf check bundle --base origin/main
 
