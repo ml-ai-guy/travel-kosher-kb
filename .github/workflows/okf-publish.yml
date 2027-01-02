@@ -1,9 +1,16 @@
 # Phase 219 (KPUB-04; D-02, D-11, D-12): publish this repository's bundle to the platform.
 #
-# A maintainer starts this workflow by hand (Actions tab -> okf-publish -> Run workflow). It runs
-# the engine's `publish` subcommand, which checks the bundle with the same rules as the PR check,
-# uploads it through a short-lived role session and stops at "awaiting approval": an administrator
-# on the platform approves the staged version. Nothing here goes live by itself.
+# There are two ways to start this workflow: by hand (Actions tab -> okf-publish -> Run workflow),
+# or by a push to `main` that touches `bundle/`, `okf/` or `.okf/publish.toml`. The push works only
+# where the repository variable OKF_PUBLISH_ON_ACCEPT is `true`; elsewhere the job is skipped. The
+# path list covers the bundle roots `bundle` and `okf` because a path filter cannot read a
+# variable, so a repository with any other root publishes by hand. A run in progress finishes, and
+# the newest waiting run follows with everything accepted until then.
+#
+# It runs the engine's `publish` subcommand, which checks the bundle with the same rules as the PR
+# check, uploads it through a short-lived role session and stops at "awaiting approval": an
+# administrator on the platform still approves the staged version. Nothing here goes live by
+# itself.
 #
 # What it runs: the SEEDED engine (SC3). The engine step restores the pinned, checksum-verified
 # binary from the default branch's cache (`cache-mode: read`, seed it first with the Seed
@@ -37,6 +44,12 @@ name: okf-publish
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'bundle/**'
+      - 'okf/**'
+      - '.okf/publish.toml'
 
 permissions:
   contents: read
@@ -49,6 +62,7 @@ concurrency:
 
 jobs:
   okf-publish:
+    if: github.event_name != 'push' || vars.OKF_PUBLISH_ON_ACCEPT == 'true'
     runs-on: ${{ vars.OKF_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 30
     environment: publish

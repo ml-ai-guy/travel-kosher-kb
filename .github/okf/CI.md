@@ -14,7 +14,7 @@ Terms: the *default branch* is the branch the repository's Pull Requests merge i
 | `okf-seed-engine` | push to the default branch, twice a week, manual | The **only** workflow that holds the engine read token. Downloads the pinned engine from the release repository, verifies it against the lock and saves it to the Actions cache. Runs inside the `okf-engine-seed` environment. |
 | `okf-bundle-view` | after a successful `okf-seed-engine` on the default branch, manual | Builds the bundle view (a static page with the documents, links and trust tiers, metadata only) and keeps it as the `bundle-view` artifact for 30 days. |
 | `okf-pages` | manual only, off by default | Optionally publishes the bundle view to GitHub Pages. Does nothing unless you opt in (section 8). |
-| `okf-publish` | manual only | Publishes the bundle to the platform with the seeded engine's `publish` subcommand and stops at "awaiting approval" (section 5a). Runs inside the `publish` environment. |
+| `okf-publish` | manual, and a push to `main` that touches `bundle/`, `okf/` or `.okf/publish.toml`, only where the repository variable `OKF_PUBLISH_ON_ACCEPT` is `true` | Publishes the bundle to the platform with the seeded engine's `publish` subcommand and stops at "awaiting approval" (section 5a). Runs inside the `publish` environment. |
 | `okf-template-sync` | weekly, manual (optional `tag`) | Opens or updates ONE pull request from the branch `okf-template-sync` that brings this repository's template-owned files (the ones `.okf/template-manifest` lists) to the newest `okf-kb-template-v<semver>` tag of the public template repository, deletes files a later manifest dropped and appends new CODEOWNERS rules; your bundle, `.okf/maintainers`, `.okf/publish.toml`, `.okf/profile.json`, `.okf/agent.toml`, `README.md` and CODEOWNERS owners are never touched. When the engine pin moves, a second job seeds the candidate pin and re-runs the pull request's `okf-check` until it is green. It never approves or merges. Runs in the `okf-maintenance` environment on the maintenance App's token, only where `OKF_MAINTENANCE_ENABLED` is `true`, and only on the default branch. |
 | `okf-doctor` | weekly, manual | Reads back the repository settings the bootstrap applies (`scripts/okf-doctor.sh --variables-from-env`) and keeps exactly one open issue labelled `okf:drift`, created by the maintenance App: drift opens it or updates it in place, a clean run comments and closes it. The job fails while drift remains. Same opt-in, environment and default-branch guard as the sync; its token can read settings and write issues, nothing else. |
 
@@ -174,6 +174,31 @@ Set it up once per repository:
 4. **Seed the engine** (section 3): the publish restores the same cache entry as the PR check and fails closed on a miss.
 
 5. **Run the workflow** from the Actions tab (okf-publish, Run workflow) on the default branch, then read the run summary.
+
+### Publishing after an accepted change (off by default)
+
+When you turn this on, `okf-publish` starts by itself after a pull request is merged into `main` and it touches `bundle/`, `okf/` or `.okf/publish.toml`. The run is the same as a manual one. It also stops at "awaiting approval", and an administrator still approves. Do steps 1 to 4 first.
+
+Turn it on:
+
+```bash
+gh variable set OKF_PUBLISH_ON_ACCEPT --body true --repo <owner>/<repo>
+```
+
+Turn it off:
+
+```bash
+gh variable delete OKF_PUBLISH_ON_ACCEPT --repo <owner>/<repo>
+```
+
+- It is a **repository** variable. Do not set it on the `publish` environment: GitHub reads the condition before the job enters its environment, so the automatic start would stay off.
+- An organization variable of the same name that reaches the repository counts too. To turn it off here in that case, set the repository variable to `false`: the repository value wins.
+- While the value is not `true`, a matching push shows a skipped `okf-publish` run. That is expected and is no failure. Starting the workflow by hand works in both cases.
+- It covers only the branch `main` and only the bundle roots `bundle` and `okf`, because a path filter cannot read a variable. With any other `bundle_root`, or another default branch name, publish by hand after you accept a change. Do not edit the path list: the workflow is template-owned and the next sync overwrites it.
+- For changes accepted close together, a run in progress finishes. The newest waiting run follows with everything accepted until then. The runs between them are cancelled, and nothing is lost.
+- A matching push takes the waiting place also where the variable is not set. A manual run that was waiting behind another run is cancelled then: start it again.
+
+### The result of a run
 
 The Publish step's exit code is the engine's:
 
