@@ -21,7 +21,7 @@ Also known as: DEMO-B, Demo B, DB, DB DEMO, Demo Bet Board, the letters DB insid
 ## How to recognise it
 
 - Printed text: the letters DB, and under them the word DEMO.
-- Shape: a square drawn as a single line, with the letters inside. One colour.
+- Shape: a square drawn as a single line, with the letters inside. A single colour.
 - Usual place on the package: bottom left of the label, beside the barcode.
 
 ## Do not confuse with
